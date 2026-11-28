@@ -1,0 +1,112 @@
+1
+00:00:00,250 --> 00:00:01,755
+Where did my message go?
+
+2
+00:00:01,975 --> 00:00:02,880
+This is Go
+
+3
+00:00:02,880 --> 00:00:04,690
+Part 31, goroutines.
+
+4
+00:00:04,910 --> 00:00:05,908
+Put the word go
+
+5
+00:00:05,908 --> 00:00:07,105
+before a call, and
+
+6
+00:00:07,105 --> 00:00:08,036
+it runs at the
+
+7
+00:00:08,036 --> 00:00:09,233
+same time as main.
+
+8
+00:00:09,953 --> 00:00:11,452
+But main did not wait.
+
+9
+00:00:11,672 --> 00:00:13,320
+It printed main done and
+
+10
+00:00:13,320 --> 00:00:15,105
+ended, and when main ends,
+
+11
+00:00:15,105 --> 00:00:16,890
+every goroutine stops too.
+
+12
+00:00:17,610 --> 00:00:18,318
+The fix is
+
+13
+00:00:18,318 --> 00:00:19,239
+a wait group.
+
+14
+00:00:19,459 --> 00:00:21,306
+Add one for each goroutine,
+
+15
+00:00:21,306 --> 00:00:23,154
+call done when it finishes,
+
+16
+00:00:23,154 --> 00:00:24,865
+and wait blocks until all
+
+17
+00:00:24,865 --> 00:00:25,480
+are done.
+
+18
+00:00:26,200 --> 00:00:27,840
+Now all three workers print.
+
+19
+00:00:28,060 --> 00:00:29,769
+Look, worker three came first!
+
+20
+00:00:29,989 --> 00:00:31,538
+Goroutines run in any
+
+21
+00:00:31,538 --> 00:00:32,939
+order, but all done
+
+22
+00:00:32,939 --> 00:00:34,046
+is always last.
+
+23
+00:00:34,766 --> 00:00:36,766
+Next is Part 32, channels.
+
+24
+00:00:36,986 --> 00:00:38,616
+Quick one: does main wait
+
+25
+00:00:38,616 --> 00:00:40,247
+for goroutines by itself?
+
+26
+00:00:40,467 --> 00:00:41,128
+Wait or no
+
+27
+00:00:41,128 --> 00:00:42,120
+wait, pick one!
+
+28
+00:00:42,340 --> 00:00:43,843
+Follow CareerWithCode.
+
