@@ -1,0 +1,108 @@
+1
+00:00:00,250 --> 00:00:01,527
+Excel crashed again?
+
+2
+00:00:01,747 --> 00:00:02,757
+Try pandas!
+
+3
+00:00:02,977 --> 00:00:05,186
+This is Data Analytics, Part
+
+4
+00:00:05,186 --> 00:00:06,922
+12: read CSV and head.
+
+5
+00:00:07,142 --> 00:00:08,575
+Here is our sales file.
+
+6
+00:00:09,295 --> 00:00:10,222
+Three steps.
+
+7
+00:00:10,442 --> 00:00:12,135
+Import pandas as p d.
+
+8
+00:00:12,355 --> 00:00:13,890
+Read the CSV file.
+
+9
+00:00:14,110 --> 00:00:14,997
+Then peek at the
+
+10
+00:00:14,997 --> 00:00:16,162
+first rows with head.
+
+11
+00:00:16,882 --> 00:00:18,232
+d f equals p
+
+12
+00:00:18,232 --> 00:00:19,920
+d dot read CSV,
+
+13
+00:00:19,920 --> 00:00:21,494
+sales dot CSV.
+
+14
+00:00:21,714 --> 00:00:22,329
+Print d f
+
+15
+00:00:22,329 --> 00:00:23,353
+dot head three.
+
+16
+00:00:23,573 --> 00:00:24,937
+We get the first three
+
+17
+00:00:24,937 --> 00:00:26,486
+rows, numbered from zero.
+
+18
+00:00:27,206 --> 00:00:28,278
+Want the size?
+
+19
+00:00:28,498 --> 00:00:29,955
+d f dot shape gives
+
+20
+00:00:29,955 --> 00:00:32,101
+seven rows and four columns.
+
+21
+00:00:32,321 --> 00:00:33,509
+Head with no number
+
+22
+00:00:33,509 --> 00:00:34,510
+shows five rows.
+
+23
+00:00:35,230 --> 00:00:36,255
+To see the first
+
+24
+00:00:36,255 --> 00:00:37,280
+rows, do you use
+
+25
+00:00:37,280 --> 00:00:38,113
+head or tail?
+
+26
+00:00:38,333 --> 00:00:39,712
+Pick one in the comments!
+
+27
+00:00:39,932 --> 00:00:42,378
+Follow CareerWithCode for Part 13.
+
