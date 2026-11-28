@@ -2,7 +2,7 @@
  "_note": "Updated automatically after every post. Edit next_part to jump a series forward/back.",
  "series": {
   "go": {
-   "next_part": 31,
+   "next_part": 32,
    "posted": [
     "Part 1: Hello World and package main",
     "Part 2: Variables: var vs :=",
@@ -33,7 +33,8 @@
     "Part 27: Type switches",
     "Part 28: Errors as values",
     "Part 29: Custom errors and errors.Is",
-    "Part 30: panic and recover"
+    "Part 30: panic and recover",
+    "Part 31: Goroutines"
    ]
   },
   "python": {
@@ -96,26 +97,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-10-20 16:00",
-   "slot": "educational",
-   "title": "Why does parseInt(0.0000005) give 5 in JavaScript? #shorts",
-   "tone": "myth-buster",
-   "hook_format": "question",
-   "style": "handwritten",
-   "video": "2026-10-20_1600_educational-js-parseint-tiny-number.mp4",
-   "status": "queued: github action (yt, ig, fb) for 16:00 IST"
-  },
-  {
-   "date": "2026-10-21 10:00",
-   "slot": "go",
-   "title": "Go has NO while loop?! | Go Part 8 #shorts",
-   "tone": "friendly teacher",
-   "hook_format": "bold-claim",
-   "style": "handwritten",
-   "video": "2026-10-21_1000_go-p08-for-only-loop.mp4",
-   "status": "scheduled: metricool 401763858 (fallback: yt, ig, fb; direct: none) for 10:00 IST"
-  },
   {
    "date": "2026-10-21 16:00",
    "slot": "educational",
@@ -1418,6 +1399,22 @@
    "facebook": "28437002962640092",
    "instagram": "skipped",
    "first_comments": "youtube: UgykquO4houwtAfVWw94AaABAg; fb first comment: no Zapier action"
+  },
+  {
+   "date": "2026-11-28",
+   "slot": "go",
+   "time": "21:30",
+   "title": "Go Part 31: Goroutines #shorts",
+   "tone": "friendly teacher",
+   "hook_format": "question",
+   "video": "2026-11-28_2130_go-p31-goroutines.mp4",
+   "spec": "specs/2026-11-28_2130_go-p31-goroutines.json",
+   "duration_s": 44.3,
+   "status": "posted 21:30 IST",
+   "youtube": "K0mqGSJKdB0",
+   "facebook": "1928195655255804",
+   "instagram": "skipped",
+   "first_comments": "youtube: UgzxDa3sxUMs5nbk5eF4AaABAg; fb first comment: no Zapier action"
   }
  ],
  "inspiring": {

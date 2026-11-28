@@ -1,0 +1,32 @@
+{
+ "voice": "am_michael", "speed": 1.0, "theme": "light", "still_scene": 3,
+ "title_yt": "Go Part 31: Goroutines #shorts",
+ "scenes": [
+  {"title": [{"text": "Where did it go?", "box": "red"}, {"text": "goroutines"}, {"text": "Go Part 31", "box": "yellow"}],
+   "image": {"type": "code", "file": "main.go",
+             "lines": ["func say(msg string) {", "  fmt.Println(msg)", "}", "", "func main() {", "  go say(\"hi from goroutine\")", "  fmt.Println(\"main done\")", "}"],
+             "highlight": [5], "output": ["main done"]},
+   "face": "thinking", "palette": "blue",
+   "say": "Where did my message go? This is Go Part 31, goroutines. Put the word go before a call, and it runs at the same time as main."},
+  {"title": [{"text": "main quits", "box": "red"}, {"text": "= all stop"}],
+   "image": {"type": "flow", "steps": [["main starts", "launches say"], ["say starts", "in background"], ["main prints", "main done"], ["main ends", "goroutine killed"]]},
+   "face": "worried", "palette": "orange",
+   "say": "But main did not wait. It printed main done and ended, and when main ends, every goroutine stops too."},
+  {"title": [{"text": "WaitGroup", "box": "yellow"}, {"text": "wait for all"}],
+   "image": {"type": "code", "file": "main.go",
+             "lines": ["var wg sync.WaitGroup", "for i := 1; i <= 3; i++ {", "  wg.Add(1)", "  go func(id int) {", "    defer wg.Done()", "    fmt.Println(\"worker\", id)", "  }(i)", "}", "wg.Wait()", "fmt.Println(\"all done\")"],
+             "highlight": [2, 4, 8]},
+   "face": "thinking", "palette": "purple",
+   "say": "The fix is a wait group. Add one for each goroutine, call done when it finishes, and wait blocks until all are done."},
+  {"title": [{"text": "Real output", "box": "yellow"}, {"text": "any order!"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["$ go run main.go"],
+             "output": ["worker 3", "worker 1", "worker 2", "all done"]},
+   "face": "happy", "palette": "blue",
+   "say": "Now all three workers print. Look, worker three came first! Goroutines run in any order, but all done is always last."},
+  {"title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 31", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check", "items": ["go f() runs f at the same time", "main ends = goroutines stop", "WaitGroup: Add, Done, Wait", "Order is not fixed"]},
+   "banner": "Next: Part 32 - Channels", "note": "Wait or no wait?\nPick 1!",
+   "face": "happy", "palette": "orange",
+   "say": "Next is Part 32, channels. Quick one: does main wait for goroutines by itself? Wait or no wait, pick one! Follow CareerWithCode."}
+ ]
+}
