@@ -1,0 +1,182 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 3,
+ "scenes": [
+  {
+   "title": [
+    {
+     "text": "Excel crashed again?",
+     "box": "red"
+    },
+    {
+     "text": "pandas!"
+    },
+    {
+     "text": "Data Analytics 12",
+     "box": "yellow"
+    }
+   ],
+   "image": {
+    "type": "table",
+    "file": "sales.csv",
+    "cols": [
+     "day",
+     "city",
+     "product",
+     "sales"
+    ],
+    "rows": [
+     [
+      "Mon",
+      "Pune",
+      "Tea",
+      "250"
+     ],
+     [
+      "Mon",
+      "Delhi",
+      "Coffee",
+      "400"
+     ],
+     [
+      "Tue",
+      "Mumbai",
+      "Tea",
+      "300"
+     ],
+     [
+      "Tue",
+      "Pune",
+      "Coffee",
+      "350"
+     ]
+    ]
+   },
+   "face": "worried",
+   "palette": "blue",
+   "say": "Excel crashed again? Try pandas! This is Data Analytics, Part 12: read CSV and head. Here is our sales file."
+  },
+  {
+   "title": [
+    {
+     "text": "3 easy steps",
+     "box": "yellow"
+    },
+    {
+     "text": "file to table"
+    }
+   ],
+   "image": {
+    "type": "flow",
+    "steps": [
+     [
+      "import pandas",
+      "as pd"
+     ],
+     [
+      "pd.read_csv()",
+      "load the file"
+     ],
+     [
+      "df.head()",
+      "peek at top rows"
+     ]
+    ]
+   },
+   "face": "happy",
+   "palette": "orange",
+   "say": "Three steps. Import pandas as p d. Read the CSV file. Then peek at the first rows with head."
+  },
+  {
+   "title": [
+    {
+     "text": "Real code",
+     "box": "yellow"
+    },
+    {
+     "text": "real output"
+    }
+   ],
+   "image": {
+    "type": "code",
+    "file": "main.py",
+    "lines": [
+     "import pandas as pd",
+     "df = pd.read_csv(\"sales.csv\")",
+     "print(df.head(3))"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "output": [
+     "   day    city product  sales",
+     "0  Mon    Pune     Tea    250",
+     "1  Mon   Delhi  Coffee    400",
+     "2  Tue  Mumbai     Tea    300"
+    ]
+   },
+   "face": "thinking",
+   "palette": "purple",
+   "say": "d f equals p d dot read CSV, sales dot CSV. Print d f dot head three. We get the first three rows, numbered from zero."
+  },
+  {
+   "title": [
+    {
+     "text": "How big is it?",
+     "box": "yellow"
+    },
+    {
+     "text": "df.shape"
+    }
+   ],
+   "image": {
+    "type": "code",
+    "file": "main.py",
+    "lines": [
+     "print(df.shape)",
+     "print(len(df))"
+    ],
+    "highlight": [
+     0
+    ],
+    "output": [
+     "(7, 4)",
+     "7"
+    ]
+   },
+   "face": "happy",
+   "palette": "blue",
+   "say": "Want the size? d f dot shape gives seven rows and four columns. Head with no number shows five rows."
+  },
+  {
+   "title": [
+    {
+     "text": "Recap",
+     "box": "yellow"
+    },
+    {
+     "text": "Part 12",
+     "color": "yellow"
+    }
+   ],
+   "image": {
+    "type": "check",
+    "kind": "check",
+    "items": [
+     "import pandas as pd",
+     "read_csv loads the file",
+     "head() shows top 5 rows",
+     "shape = rows, columns"
+    ]
+   },
+   "banner": "Next: Part 13 - info() and describe()",
+   "note": "head or tail?\nPick 1!",
+   "face": "happy",
+   "palette": "orange",
+   "say": "To see the first rows, do you use head or tail? Pick one in the comments! Follow CareerWithCode for Part 13."
+  }
+ ]
+}

@@ -46,7 +46,7 @@
    ]
   },
   "data_analytics": {
-   "next_part": 12,
+   "next_part": 13,
    "posted": [
     "Part 1: What is Data Analytics? (the 4 steps)",
     "Part 2: Types of data: numbers, text, dates, categories",
@@ -58,7 +58,8 @@
     "Part 8: Cleaning data: duplicates and blanks",
     "Part 9: SQL for analysts: SELECT and WHERE",
     "Part 10: SQL GROUP BY",
-    "Part 11: SQL JOIN basics"
+    "Part 11: SQL JOIN basics",
+    "Part 12: pandas: read_csv and head()"
    ]
   }
  },
@@ -97,16 +98,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-10-21 16:00",
-   "slot": "educational",
-   "title": "Myth: [[0]*3]*3 makes a 3x3 grid in Python? Nope #shorts",
-   "tone": "myth-buster",
-   "hook_format": "myth-vs-fact",
-   "style": "handwritten",
-   "video": "2026-10-21_1600_educational-python-list-multiply-shared.mp4",
-   "status": "scheduled: metricool 401975944 (fallback: yt, ig, fb; direct: none) for 16:00 IST"
-  },
   {
    "date": "2026-10-22 10:00",
    "slot": "go",
@@ -1415,6 +1406,22 @@
    "facebook": "1928195655255804",
    "instagram": "skipped",
    "first_comments": "youtube: UgzxDa3sxUMs5nbk5eF4AaABAg; fb first comment: no Zapier action"
+  },
+  {
+   "date": "2026-11-28",
+   "slot": "data_analytics",
+   "time": "22:00",
+   "title": "Data Analytics Part 12: pandas read_csv and head() #shorts",
+   "tone": "playful & relatable",
+   "hook_format": "common-mistake",
+   "video": "2026-11-28_2200_data_analytics-p12-pandas-read-csv-head.mp4",
+   "spec": "specs/2026-11-28_2200_data_analytics-p12-pandas-read-csv-head.json",
+   "duration_s": 42.8,
+   "status": "posted 22:00 IST",
+   "youtube": "4ikk0VgVKCw",
+   "facebook": "1180253167707101",
+   "instagram": "skipped",
+   "first_comments": "youtube: Ugzze-mCIRICHXIHO2F4AaABAg; fb first comment: no Zapier action"
   }
  ],
  "inspiring": {
