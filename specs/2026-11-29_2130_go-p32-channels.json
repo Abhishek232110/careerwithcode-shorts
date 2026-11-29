@@ -1,0 +1,31 @@
+{
+ "voice": "am_michael", "speed": 1.0, "theme": "light", "still_scene": 2,
+ "title_yt": "Go Part 32: Channels #shorts",
+ "scenes": [
+  {"title": [{"text": "Goroutines talk?", "box": "red"}, {"text": "use channels"}, {"text": "Go Part 32", "box": "yellow"}],
+   "image": {"type": "code", "file": "main.go",
+             "lines": ["ch := make(chan string)", "go func() {", "  ch <- \"pizza ready\"", "}()", "msg := <-ch", "fmt.Println(msg)"],
+             "highlight": [0], "output": ["pizza ready"]},
+   "face": "happy", "palette": "blue",
+   "say": "Goroutines can talk to each other! This is Go Part 32, channels. Make a channel with make, chan string."},
+  {"title": [{"text": "Send and get", "box": "yellow"}, {"text": "the arrow"}],
+   "image": {"type": "flow", "steps": [["goroutine", "ch <- sends"], ["channel", "carries the value"], ["main", "<-ch receives"], ["prints", "pizza ready"]]},
+   "face": "thinking", "palette": "orange",
+   "say": "The arrow shows the direction. The goroutine sends pizza ready into the channel. Main receives it and prints it."},
+  {"title": [{"text": "It waits!", "box": "red"}, {"text": "no WaitGroup"}],
+   "image": {"type": "check", "kind": "steps", "items": ["main reaches <-ch", "main blocks and waits", "goroutine sends", "main gets the value"]},
+   "face": "worried", "palette": "purple",
+   "say": "Here is the magic. Receiving blocks, so main waits until the value arrives. No wait group needed."},
+  {"title": [{"text": "Many values", "box": "yellow"}, {"text": "range + close"}],
+   "image": {"type": "code", "file": "main.go",
+             "lines": ["nums := make(chan int)", "go func() {", "  for i := 1; i <= 3; i++ {", "    nums <- i * 10", "  }", "  close(nums)", "}()", "for n := range nums {", "  fmt.Println(\"got\", n)", "}"],
+             "highlight": [5, 7], "output": ["got 10", "got 20", "got 30"]},
+   "face": "thinking", "palette": "blue",
+   "say": "Send many values, then close the channel. A range loop reads each one and stops when the channel is closed."},
+  {"title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 32", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check", "items": ["make(chan T) creates it", "ch <- v sends", "v := <-ch receives and waits", "close + range for many"]},
+   "banner": "Next: Part 33 - Buffered channels", "note": "Send or receive?\nPick 1!",
+   "face": "happy", "palette": "orange",
+   "say": "Next is Part 33, buffered channels. Quick one: arrow before ch, is that send or receive? Pick one! Follow CareerWithCode."}
+ ]
+}

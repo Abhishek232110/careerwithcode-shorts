@@ -2,7 +2,7 @@
  "_note": "Updated automatically after every post. Edit next_part to jump a series forward/back.",
  "series": {
   "go": {
-   "next_part": 32,
+   "next_part": 33,
    "posted": [
     "Part 1: Hello World and package main",
     "Part 2: Variables: var vs :=",
@@ -34,7 +34,8 @@
     "Part 28: Errors as values",
     "Part 29: Custom errors and errors.Is",
     "Part 30: panic and recover",
-    "Part 31: Goroutines"
+    "Part 31: Goroutines",
+    "Part 32: Channels"
    ]
   },
   "python": {
@@ -98,16 +99,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-10-22 16:00",
-   "slot": "educational",
-   "title": "Why does map(parseInt) give NaN in JavaScript? #shorts",
-   "tone": "myth-buster",
-   "hook_format": "question",
-   "style": "handwritten",
-   "video": "2026-10-22_1600_educational-js-map-parseint-nan.mp4",
-   "status": "not posted: not connected in Zapier (YouTube connection reaches CuriosityBox UCtJ6818H8WuXS071samDcPA, not UCZ6m5Lh_vmFjOLL_RAHNTxw; Facebook connection lists only page 1380858578445805, not 926523670552408); instagram skipped (not in Zapier)"
-  },
   {
    "date": "2026-10-23 10:00",
    "slot": "go",
@@ -1429,6 +1420,22 @@
    "facebook": "1131517186327571",
    "instagram": "skipped",
    "first_comments": "youtube: Ugzdvrq4gX1f-N1p7fp4AaABAg; fb first comment: no Zapier action"
+  },
+  {
+   "date": "2026-11-29",
+   "slot": "go",
+   "time": "21:30",
+   "title": "Go Part 32: Channels #shorts",
+   "tone": "friendly teacher",
+   "hook_format": "bold-claim",
+   "video": "2026-11-29_2130_go-p32-channels.mp4",
+   "spec": "specs/2026-11-29_2130_go-p32-channels.json",
+   "duration_s": 39.1,
+   "status": "posted 21:30 IST",
+   "youtube": "M-IelpqA-QM",
+   "facebook": "1131366946455524",
+   "instagram": "skipped",
+   "first_comments": "youtube: Ugx9O2EOjKn-XgvRQTF4AaABAg; fb first comment: no Zapier action"
   }
  ],
  "inspiring": {
