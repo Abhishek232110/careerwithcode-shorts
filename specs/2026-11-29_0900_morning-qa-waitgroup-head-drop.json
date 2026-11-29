@@ -1,0 +1,72 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 1,
+ "title_yt": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+ "scenes": [
+  {
+   "title": [{"text": "3 questions", "box": "red"}, {"text": "Get all 3?"}, {"text": "Morning Quiz", "box": "yellow"}],
+   "image": {"type": "check", "kind": "steps", "items": ["Go: goroutines", "Data: pandas head()", "Interview: DELETE vs DROP"]},
+   "face": "happy", "palette": "orange",
+   "say": "Three questions. Can you get all three? Morning quiz!"
+  },
+  {
+   "title": [{"text": "Q1 Go", "box": "yellow"}, {"text": "How many lines?"}],
+   "image": {"type": "code", "file": "main.go", "lines": [
+     "var wg sync.WaitGroup",
+     "for i := 1; i <= 3; i++ {",
+     "  wg.Add(1)",
+     "  go func(id int) {",
+     "    defer wg.Done()",
+     "    fmt.Println(\"worker\", id)",
+     "  }(i)",
+     "}",
+     "wg.Wait()",
+     "fmt.Println(\"all done\")"], "highlight": [3, 8]},
+   "face": "thinking", "palette": "blue",
+   "say": "Question one. Three goroutines and a wait group. How many lines print? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 1", "box": "yellow"}, {"text": "4 lines"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["$ go run main.go"], "output": ["worker 3", "worker 1", "worker 2", "all done"]},
+   "face": "happy", "palette": "purple",
+   "say": "Four lines. Wait blocks until all three workers finish, then all done prints last. The worker order can change."
+  },
+  {
+   "title": [{"text": "Q2 Data", "box": "yellow"}, {"text": "What prints?"}],
+   "image": {"type": "code", "file": "main.py", "lines": [
+     "# sales.csv has 7 rows",
+     "import pandas as pd",
+     "df = pd.read_csv(\"sales.csv\")",
+     "print(len(df.head()))"], "highlight": [3]},
+   "face": "thinking", "palette": "orange",
+   "say": "Question two. The file has seven rows. What does length of d f dot head print? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 2", "box": "yellow"}, {"text": "5, not 7"}],
+   "image": {"type": "code", "file": "main.py", "lines": ["print(len(df))", "print(len(df.head()))"], "highlight": [1], "output": ["7", "5"]},
+   "face": "happy", "palette": "blue",
+   "say": "Five. Head with no number gives the first five rows only. The full data frame still has seven."
+  },
+  {
+   "title": [{"text": "Q3 Interview", "box": "red"}, {"text": "Table gone?"}],
+   "image": {"type": "code", "file": "query.sql", "lines": [
+     "-- A",
+     "DELETE FROM orders;",
+     "",
+     "-- B",
+     "DROP TABLE orders;"], "highlight": [1, 4]},
+   "face": "thinking", "palette": "purple",
+   "say": "Interview question. Delete from orders, or drop table orders. Which one removes the whole table? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 3", "box": "yellow"}, {"text": "DROP"}],
+   "image": {"type": "check", "kind": "check", "items": ["Q1: 4 lines", "Q2: 5 rows", "Q3: DROP removes the table", "DELETE keeps an empty table"]},
+   "banner": "Follow CareerWithCode",
+   "note": "How many?\n1, 2 or 3?",
+   "face": "happy", "palette": "orange",
+   "say": "Drop! Delete empties the rows but keeps the table. Drop removes the table itself. How many did you get? One, two or three? Follow CareerWithCode!"
+  }
+ ]
+}

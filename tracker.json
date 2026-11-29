@@ -99,16 +99,6 @@
  },
  "log": [
   {
-   "date": "2026-10-22 10:00",
-   "slot": "go",
-   "title": "Still counting with i++ in Go? | Go Part 9 #shorts",
-   "tone": "friendly teacher",
-   "hook_format": "question",
-   "style": "handwritten",
-   "video": "2026-10-22_1000_go-p09-range-loops.mp4",
-   "status": "not posted: not connected in Zapier (YouTube connection reaches CuriosityBox UCtJ6818H8WuXS071samDcPA, not UCZ6m5Lh_vmFjOLL_RAHNTxw; Facebook connection lists only page 1380858578445805, not 926523670552408); instagram skipped (not in Zapier)"
-  },
-  {
    "date": "2026-10-22 16:00",
    "slot": "educational",
    "title": "Why does map(parseInt) give NaN in JavaScript? #shorts",
@@ -1422,6 +1412,23 @@
    "facebook": "1180253167707101",
    "instagram": "skipped",
    "first_comments": "youtube: Ugzze-mCIRICHXIHO2F4AaABAg; fb first comment: no Zapier action"
+  },
+  {
+   "date": "2026-11-29",
+   "slot": "morning-qa",
+   "time": "09:00",
+   "title": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+   "video": "2026-11-29_0900_morning-qa-waitgroup-head-drop.mp4",
+   "spec": "specs/2026-11-29_0900_morning-qa-waitgroup-head-drop.json",
+   "duration_s": 53.5,
+   "go_part": "Part 31: Goroutines (3 workers + WaitGroup: 4 lines)",
+   "da_part": "Part 12: pandas read_csv and head() (7-row csv, len(df.head()) = 5)",
+   "interview": "DELETE vs DROP TABLE: DROP removes the table",
+   "status": "posted 09:00 IST on YouTube and Facebook (first try each)",
+   "youtube": "BEnVb2Im8UI",
+   "facebook": "1131517186327571",
+   "instagram": "skipped",
+   "first_comments": "youtube: Ugzdvrq4gX1f-N1p7fp4AaABAg; fb first comment: no Zapier action"
   }
  ],
  "inspiring": {
@@ -1577,6 +1584,13 @@
     "da_part": "Part 11: SQL JOIN basics",
     "interview": "Two defers in Go: which runs first?",
     "status": "posted YouTube + Facebook 09:00 IST"
+   },
+   {
+    "date": "2026-11-29",
+    "go_part": "Part 31: Goroutines",
+    "da_part": "Part 12: pandas: read_csv and head()",
+    "interview": "DELETE vs DROP TABLE: which removes the whole table?",
+    "status": "posted YouTube + Facebook 09:00 IST"
    }
   ],
   "interview_asked": [
@@ -1600,7 +1614,8 @@
    "Excel A1 vs $A$1: which stays fixed when copied?",
    "getName vs GetName in Go: which is public (exported)?",
    "Excel COUNT vs COUNTA: which counts text cells too?",
-   "Two defers in Go: which runs first?"
+   "Two defers in Go: which runs first?",
+   "DELETE vs DROP TABLE: which removes the whole table?"
   ]
  }
 }
