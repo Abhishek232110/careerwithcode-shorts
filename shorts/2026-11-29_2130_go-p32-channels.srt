@@ -1,0 +1,104 @@
+1
+00:00:00,250 --> 00:00:01,374
+Goroutines can talk
+
+2
+00:00:01,374 --> 00:00:02,203
+to each other!
+
+3
+00:00:02,423 --> 00:00:03,209
+This is Go
+
+4
+00:00:03,209 --> 00:00:04,624
+Part 32, channels.
+
+5
+00:00:04,844 --> 00:00:05,868
+Make a channel with
+
+6
+00:00:05,868 --> 00:00:06,838
+make, chan string.
+
+7
+00:00:07,558 --> 00:00:09,168
+The arrow shows the direction.
+
+8
+00:00:09,388 --> 00:00:10,860
+The goroutine sends pizza
+
+9
+00:00:10,860 --> 00:00:12,215
+ready into the channel.
+
+10
+00:00:12,435 --> 00:00:13,310
+Main receives it
+
+11
+00:00:13,310 --> 00:00:14,075
+and prints it.
+
+12
+00:00:14,795 --> 00:00:16,068
+Here is the magic.
+
+13
+00:00:16,288 --> 00:00:18,385
+Receiving blocks, so main waits
+
+14
+00:00:18,385 --> 00:00:20,009
+until the value arrives.
+
+15
+00:00:20,229 --> 00:00:21,604
+No wait group needed.
+
+16
+00:00:22,324 --> 00:00:23,760
+Send many values, then
+
+17
+00:00:23,760 --> 00:00:24,935
+close the channel.
+
+18
+00:00:25,155 --> 00:00:26,596
+A range loop reads each
+
+19
+00:00:26,596 --> 00:00:27,974
+one and stops when the
+
+20
+00:00:27,974 --> 00:00:29,102
+channel is closed.
+
+21
+00:00:29,822 --> 00:00:30,748
+Next is Part
+
+22
+00:00:30,748 --> 00:00:32,447
+33, buffered channels.
+
+23
+00:00:32,667 --> 00:00:34,425
+Quick one: arrow before ch,
+
+24
+00:00:34,425 --> 00:00:35,988
+is that send or receive?
+
+25
+00:00:36,208 --> 00:00:36,888
+Pick one!
+
+26
+00:00:37,108 --> 00:00:38,611
+Follow CareerWithCode.
+
