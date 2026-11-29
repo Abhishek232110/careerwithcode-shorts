@@ -1,0 +1,213 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 2,
+ "scenes": [
+  {
+   "title": [
+    {
+     "text": "Hidden blanks?",
+     "box": "red"
+    },
+    {
+     "text": "check first!"
+    },
+    {
+     "text": "Data Analytics 13",
+     "box": "yellow"
+    }
+   ],
+   "image": {
+    "type": "table",
+    "file": "sales.csv",
+    "cols": [
+     "day",
+     "city",
+     "sales"
+    ],
+    "rows": [
+     [
+      "Mon",
+      "Pune",
+      "250"
+     ],
+     [
+      "Mon",
+      "Delhi",
+      "400"
+     ],
+     [
+      "Tue",
+      "Mumbai",
+      "300"
+     ],
+     [
+      "Tue",
+      "Pune",
+      ""
+     ],
+     [
+      "Wed",
+      "Delhi",
+      "350"
+     ],
+     [
+      "Wed",
+      "Mumbai",
+      "500"
+     ]
+    ],
+    "bad": [
+     [
+      3,
+      2
+     ]
+    ],
+    "bad_label": "BLANK"
+   },
+   "face": "worried",
+   "palette": "blue",
+   "say": "Is your data hiding blanks? This is Data Analytics, Part 13: info and describe. Look, one sales cell is empty."
+  },
+  {
+   "title": [
+    {
+     "text": "df.info()",
+     "box": "yellow"
+    },
+    {
+     "text": "columns + types"
+    }
+   ],
+   "image": {
+    "type": "code",
+    "file": "main.py",
+    "lines": [
+     "import pandas as pd",
+     "df = pd.read_csv(\"sales.csv\")",
+     "df.info()"
+    ],
+    "highlight": [
+     2
+    ],
+    "output": [
+     "RangeIndex: 6 entries, 0 to 5",
+     " 0   day     6 non-null      str",
+     " 1   city    6 non-null      str",
+     " 2   sales   5 non-null      float64"
+    ]
+   },
+   "face": "thinking",
+   "palette": "orange",
+   "say": "d f dot info lists every column and its type. Six rows, but sales has only five non null values. There is our blank!"
+  },
+  {
+   "title": [
+    {
+     "text": "df.describe()",
+     "box": "yellow"
+    },
+    {
+     "text": "quick stats"
+    }
+   ],
+   "image": {
+    "type": "code",
+    "file": "main.py",
+    "lines": [
+     "print(df.describe().round(1))"
+    ],
+    "highlight": [
+     0
+    ],
+    "output": [
+     "       sales",
+     "count    5.0",
+     "mean   360.0",
+     "std     96.2",
+     "min    250.0",
+     "25%    300.0",
+     "50%    350.0",
+     "75%    400.0",
+     "max    500.0"
+    ]
+   },
+   "face": "happy",
+   "palette": "purple",
+   "say": "d f dot describe gives quick stats for number columns. Count five, mean three sixty, min two fifty, max five hundred."
+  },
+  {
+   "title": [
+    {
+     "text": "Read the stats",
+     "box": "yellow"
+    },
+    {
+     "text": "mean vs median"
+    }
+   ],
+   "image": {
+    "type": "chart",
+    "title": "describe() of sales",
+    "highlight": 2,
+    "bars": [
+     [
+      "min",
+      250
+     ],
+     [
+      "25%",
+      300
+     ],
+     [
+      "50%",
+      350
+     ],
+     [
+      "mean",
+      360
+     ],
+     [
+      "75%",
+      400
+     ],
+     [
+      "max",
+      500
+     ]
+    ]
+   },
+   "face": "thinking",
+   "palette": "blue",
+   "say": "The median, fifty percent, is three fifty. The mean is three sixty. They are close, so no crazy outliers."
+  },
+  {
+   "title": [
+    {
+     "text": "Recap",
+     "box": "yellow"
+    },
+    {
+     "text": "Part 13",
+     "color": "yellow"
+    }
+   ],
+   "image": {
+    "type": "check",
+    "kind": "check",
+    "items": [
+     "info() = columns, types",
+     "non-null count finds blanks",
+     "describe() = quick stats",
+     "compare mean and 50%"
+    ]
+   },
+   "banner": "Next: Part 14 - filtering rows",
+   "note": "info or describe?\nPick 1!",
+   "face": "happy",
+   "palette": "orange",
+   "say": "To find blanks, info or describe? Pick one in the comments! Follow CareerWithCode for Part 14."
+  }
+ ]
+}
