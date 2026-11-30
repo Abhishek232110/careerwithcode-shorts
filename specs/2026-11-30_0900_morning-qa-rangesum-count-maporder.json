@@ -1,0 +1,73 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 1,
+ "title_yt": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+ "scenes": [
+  {
+   "title": [{"text": "3 questions", "box": "red"}, {"text": "Get all 3?"}, {"text": "Morning Quiz", "box": "yellow"}],
+   "image": {"type": "check", "kind": "steps", "items": ["Go: channels", "Data: describe()", "Interview: map order"]},
+   "face": "happy", "palette": "orange",
+   "say": "Three questions. Can you get all three? Morning quiz!"
+  },
+  {
+   "title": [{"text": "Q1 Go", "box": "yellow"}, {"text": "What prints?"}],
+   "image": {"type": "code", "file": "main.go", "lines": [
+     "ch := make(chan int)",
+     "go func() {",
+     "  for i := 1; i <= 3; i++ {",
+     "    ch <- i * i",
+     "  }",
+     "  close(ch)",
+     "}()",
+     "sum := 0",
+     "for n := range ch {",
+     "  sum += n",
+     "}",
+     "fmt.Println(sum)"], "highlight": [3, 8]},
+   "face": "thinking", "palette": "blue",
+   "say": "Question one. A goroutine sends one, two and three squared into a channel. Main adds them up. What prints? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 1", "box": "yellow"}, {"text": "14"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["$ go run main.go", "# 1 + 4 + 9"], "output": ["14"]},
+   "face": "happy", "palette": "purple",
+   "say": "Fourteen. One plus four plus nine. Range reads every value and stops when the channel is closed."
+  },
+  {
+   "title": [{"text": "Q2 Data", "box": "yellow"}, {"text": "6 rows, count?"}],
+   "image": {"type": "table", "file": "sales.csv", "cols": ["day", "city", "sales"],
+     "rows": [["Mon", "Pune", "250"], ["Mon", "Delhi", "400"], ["Tue", "Mumbai", "300"], ["Tue", "Pune", ""], ["Wed", "Delhi", "350"], ["Wed", "Mumbai", "500"]],
+     "bad": [[3, 2]], "bad_label": "BLANK"},
+   "face": "thinking", "palette": "orange",
+   "say": "Question two. Six rows, one sales cell is blank. In d f dot describe, is the sales count six or five? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 2", "box": "yellow"}, {"text": "5, not 6"}],
+   "image": {"type": "code", "file": "main.py", "lines": ["print(len(df))", "print(df.describe().loc[\"count\", \"sales\"])"], "highlight": [1], "output": ["6", "5.0"]},
+   "face": "happy", "palette": "blue",
+   "say": "Five. Count only counts filled cells. Blanks are skipped, so always compare count with the number of rows."
+  },
+  {
+   "title": [{"text": "Q3 Interview", "box": "red"}, {"text": "Same order?"}],
+   "image": {"type": "code", "file": "main.go", "lines": [
+     "ages := map[string]int{",
+     "  \"Asha\": 21, \"Ravi\": 24, \"Neha\": 22,",
+     "}",
+     "for name := range ages {",
+     "  fmt.Print(name, \" \")",
+     "}"], "highlight": [3]},
+   "face": "thinking", "palette": "purple",
+   "say": "Interview question. You loop over a Go map. Is the order fixed or random? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 3", "box": "yellow"}, {"text": "Random"}],
+   "image": {"type": "check", "kind": "check", "items": ["Q1: 14", "Q2: count is 5", "Q3: map order is random", "Need order? sort the keys"]},
+   "banner": "Follow CareerWithCode",
+   "note": "How many?\n1, 2 or 3?",
+   "face": "happy", "palette": "orange",
+   "say": "Random! Go does not promise any map order. If you need order, sort the keys first. How many did you get? One, two or three? Follow CareerWithCode!"
+  }
+ ]
+}

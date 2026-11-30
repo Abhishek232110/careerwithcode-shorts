@@ -1443,6 +1443,20 @@
    "facebook": "1167189172669245",
    "instagram": "skipped",
    "first_comments": "youtube: UgxtJzlJJu5CR8WM8u54AaABAg; fb first comment: no Zapier action"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "morning-qa",
+   "time": "09:00",
+   "title": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+   "video": "2026-11-30_0900_morning-qa-rangesum-count-maporder.mp4",
+   "spec": "specs/2026-11-30_0900_morning-qa-rangesum-count-maporder.json",
+   "duration_s": 56.4,
+   "status": "posted 09:00 IST",
+   "youtube": "Arfu0z5qFPo",
+   "facebook": "1058323270611720",
+   "instagram": "skipped",
+   "first_comments": "youtube: Ugx-NUPTvlpvWg7ZrTt4AaABAg; fb first comment: no Zapier action"
   }
  ],
  "inspiring": {
@@ -1605,6 +1619,13 @@
     "da_part": "Part 12: pandas: read_csv and head()",
     "interview": "DELETE vs DROP TABLE: which removes the whole table?",
     "status": "posted YouTube + Facebook 09:00 IST"
+   },
+   {
+    "date": "2026-11-30",
+    "go_part": "Part 32: Channels",
+    "da_part": "Part 13: pandas: info() and describe()",
+    "interview": "Go map loop: is the order fixed or random?",
+    "status": "posted YouTube + Facebook 09:00 IST"
    }
   ],
   "interview_asked": [
@@ -1629,7 +1650,8 @@
    "getName vs GetName in Go: which is public (exported)?",
    "Excel COUNT vs COUNTA: which counts text cells too?",
    "Two defers in Go: which runs first?",
-   "DELETE vs DROP TABLE: which removes the whole table?"
+   "DELETE vs DROP TABLE: which removes the whole table?",
+   "Go map loop: is the order fixed or random?"
   ]
  }
 }
