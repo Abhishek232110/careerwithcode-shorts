@@ -2,7 +2,7 @@
  "_note": "Updated automatically after every post. Edit next_part to jump a series forward/back.",
  "series": {
   "go": {
-   "next_part": 33,
+   "next_part": 34,
    "posted": [
     "Part 1: Hello World and package main",
     "Part 2: Variables: var vs :=",
@@ -35,7 +35,8 @@
     "Part 29: Custom errors and errors.Is",
     "Part 30: panic and recover",
     "Part 31: Goroutines",
-    "Part 32: Channels"
+    "Part 32: Channels",
+    "Part 33: Buffered channels"
    ]
   },
   "python": {
@@ -100,25 +101,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-10-23 20:00",
-   "slot": "educational",
-   "title": "Myth: COUNT(email) counts every row in SQL? Nope #shorts",
-   "tone": "myth-buster / surprising",
-   "hook_format": "myth-vs-fact",
-   "video": "2026-10-23_2000_educational-sql-count-skips-null.mp4",
-   "status": "not posted: not connected in Zapier (YouTube connection reaches CuriosityBox UCtJ6818H8WuXS071samDcPA, not UCZ6m5Lh_vmFjOLL_RAHNTxw; Facebook connection lists only page 1380858578445805, not 926523670552408); instagram skipped (not in Zapier)"
-  },
-  {
-   "date": "2026-10-24 10:00",
-   "slot": "go",
-   "title": "Can a Go function return two values? | Go Part 11 #shorts",
-   "tone": "friendly teacher",
-   "hook_format": "question",
-   "style": "handwritten",
-   "video": "2026-10-24_1000_go-p11-multiple-returns.mp4",
-   "status": "not posted: not connected in Zapier (YouTube connection reaches CuriosityBox UCtJ6818H8WuXS071samDcPA, not UCZ6m5Lh_vmFjOLL_RAHNTxw; Facebook connection lists only page 1380858578445805, not 926523670552408); instagram skipped (not in Zapier)"
-  },
   {
    "date": "2026-10-24 20:00",
    "slot": "educational",
@@ -1457,6 +1439,22 @@
    "facebook": "1058323270611720",
    "instagram": "skipped",
    "first_comments": "youtube: Ugx-NUPTvlpvWg7ZrTt4AaABAg; fb first comment: no Zapier action"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "go",
+   "time": "21:30",
+   "title": "Go Part 33: Buffered channels #shorts",
+   "tone": "friendly teacher",
+   "hook_format": "question",
+   "video": "2026-11-30_2130_go-p33-buffered-channels.mp4",
+   "spec": "specs/2026-11-30_2130_go-p33-buffered-channels.json",
+   "duration_s": 42.0,
+   "status": "posted 21:30 IST",
+   "youtube": "xu06FSFzqTs",
+   "facebook": "2732842870479573",
+   "instagram": "skipped",
+   "first_comments": "youtube: UgwLkWBvYZwUMgrFeFh4AaABAg; fb first comment: no Zapier action"
   }
  ],
  "inspiring": {

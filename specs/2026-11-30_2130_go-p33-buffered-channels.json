@@ -1,0 +1,169 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 1,
+ "title_yt": "Go Part 33: Buffered channels #shorts",
+ "scenes": [
+  {
+   "title": [
+    {
+     "text": "Send, no waiting?",
+     "box": "red"
+    },
+    {
+     "text": "buffered chan"
+    },
+    {
+     "text": "Go Part 33",
+     "box": "yellow"
+    }
+   ],
+   "image": {
+    "type": "code",
+    "file": "main.go",
+    "lines": [
+     "ch := make(chan string, 2)",
+     "fmt.Println(cap(ch))"
+    ],
+    "highlight": [
+     0
+    ],
+    "output": [
+     "2"
+    ]
+   },
+   "face": "happy",
+   "palette": "purple",
+   "say": "Can you send with nobody listening? Yes! This is Go Part 33, buffered channels. Give make a size, like two. Cap prints two."
+  },
+  {
+   "title": [
+    {
+     "text": "Fill the box",
+     "box": "yellow"
+    },
+    {
+     "text": "len and cap"
+    }
+   ],
+   "image": {
+    "type": "code",
+    "file": "main.go",
+    "lines": [
+     "ch := make(chan string, 2)",
+     "ch <- \"tea\"",
+     "ch <- \"coffee\"",
+     "fmt.Println(len(ch), cap(ch))",
+     "fmt.Println(<-ch)",
+     "fmt.Println(<-ch)"
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "output": [
+     "2 2",
+     "tea",
+     "coffee"
+    ]
+   },
+   "face": "thinking",
+   "palette": "blue",
+   "say": "We send tea and coffee with no goroutine at all. They wait in the buffer. Len is two, cap is two, and they come out in order."
+  },
+  {
+   "title": [
+    {
+     "text": "How it works",
+     "box": "yellow"
+    },
+    {
+     "text": "a queue"
+    }
+   ],
+   "image": {
+    "type": "flow",
+    "steps": [
+     [
+      "send",
+      "goes in a slot"
+     ],
+     [
+      "buffer",
+      "holds up to cap"
+     ],
+     [
+      "receive",
+      "takes the oldest"
+     ],
+     [
+      "order",
+      "first in, first out"
+     ]
+    ]
+   },
+   "face": "happy",
+   "palette": "orange",
+   "say": "Think of it as a small queue. Sends fill the slots. Receives take the oldest value first."
+  },
+  {
+   "title": [
+    {
+     "text": "Box is full!",
+     "box": "red"
+    },
+    {
+     "text": "3rd send"
+    }
+   ],
+   "image": {
+    "type": "code",
+    "file": "main.go",
+    "lines": [
+     "ch := make(chan string, 2)",
+     "ch <- \"tea\"",
+     "ch <- \"coffee\"",
+     "ch <- \"juice\""
+    ],
+    "highlight": [
+     3
+    ],
+    "output": [
+     "fatal error: all goroutines",
+     "are asleep - deadlock!"
+    ]
+   },
+   "face": "worried",
+   "palette": "purple",
+   "say": "But a third send blocks, because the box is full. Nobody receives, so Go stops with a deadlock."
+  },
+  {
+   "title": [
+    {
+     "text": "Recap",
+     "box": "yellow"
+    },
+    {
+     "text": "Part 33",
+     "color": "yellow"
+    }
+   ],
+   "image": {
+    "type": "check",
+    "kind": "check",
+    "items": [
+     "make(chan T, n) has n slots",
+     "send waits only when full",
+     "receive waits only when empty",
+     "len = used, cap = size"
+    ]
+   },
+   "banner": "Next: Part 34 - select statement",
+   "note": "Does it block?\nYes or no - pick 1!",
+   "face": "happy",
+   "palette": "orange",
+   "say": "Next is Part 34, the select statement. Quick one: cap two, one value inside, does a send block? Yes or no, pick one! Follow CareerWithCode."
+  }
+ ]
+}
