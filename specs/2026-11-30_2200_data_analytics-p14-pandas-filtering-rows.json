@@ -1,0 +1,52 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 1,
+ "scenes": [
+  {
+   "title": [{"text": "Only big sales?", "box": "red"}, {"text": "one line!"}, {"text": "Data Analytics 14", "box": "yellow"}],
+   "image": {"type": "table", "file": "sales.csv", "cols": ["day", "city", "sales"],
+    "rows": [["Mon","Pune","250"],["Mon","Delhi","400"],["Tue","Mumbai","300"],["Tue","Pune","450"],["Wed","Delhi","350"],["Wed","Mumbai","500"]],
+    "good_rows": [1, 3, 5]},
+   "face": "thinking", "palette": "blue",
+   "say": "Want only the big sales? One line does it! This is Data Analytics, Part 14: filtering rows in pandas."
+  },
+  {
+   "title": [{"text": "Step 1", "box": "yellow"}, {"text": "True or False"}],
+   "image": {"type": "code", "file": "main.py",
+    "lines": ["import pandas as pd", "df = pd.read_csv(\"sales.csv\")", "print(df[\"sales\"] > 350)"],
+    "highlight": [2],
+    "output": ["0    False", "1     True", "2    False", "3     True", "4    False", "5     True"]},
+   "face": "happy", "palette": "orange",
+   "say": "First, ask a question. Sales greater than three fifty gives True or False for every row."
+  },
+  {
+   "title": [{"text": "Step 2", "box": "yellow"}, {"text": "keep the Trues"}],
+   "image": {"type": "code", "file": "main.py",
+    "lines": ["big = df[df[\"sales\"] > 350]", "print(big)"],
+    "highlight": [0],
+    "output": ["   day    city  sales", "1  Mon   Delhi    400", "3  Tue    Pune    450", "5  Wed  Mumbai    500"]},
+   "face": "happy", "palette": "purple",
+   "say": "Put that inside square brackets. pandas keeps only the True rows. Three rows left: four hundred, four fifty, five hundred."
+  },
+  {
+   "title": [{"text": "Two rules?", "box": "yellow"}, {"text": "use &"}],
+   "image": {"type": "code", "file": "main.py",
+    "lines": ["pune = df[(df[\"city\"] == \"Pune\")", "          & (df[\"sales\"] > 300)]", "print(pune)"],
+    "highlight": [1],
+    "output": ["   day  city  sales", "3  Tue  Pune    450"]},
+   "face": "thinking", "palette": "blue",
+   "say": "Two rules? Join them with the and sign, and wrap each rule in brackets. Pune and above three hundred gives one row."
+  },
+  {
+   "title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 14", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check",
+    "items": ["df[\"sales\"] > 350 = True/False", "df[ rule ] keeps True rows", "& joins two rules", "brackets around each rule"]},
+   "banner": "Next: Part 15 - groupby",
+   "note": "AND or OR?\nPick 1!",
+   "face": "happy", "palette": "orange",
+   "say": "To need both rules, and or or? Pick one in the comments! Follow CareerWithCode for Part 15, groupby."
+  }
+ ]
+}

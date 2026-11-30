@@ -48,7 +48,7 @@
    ]
   },
   "data_analytics": {
-   "next_part": 14,
+   "next_part": 15,
    "posted": [
     "Part 1: What is Data Analytics? (the 4 steps)",
     "Part 2: Types of data: numbers, text, dates, categories",
@@ -62,7 +62,8 @@
     "Part 10: SQL GROUP BY",
     "Part 11: SQL JOIN basics",
     "Part 12: pandas: read_csv and head()",
-    "Part 13: pandas: info() and describe()"
+    "Part 13: pandas: info() and describe()",
+    "Part 14: pandas: filtering rows"
    ]
   }
  },
@@ -101,15 +102,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-10-24 20:00",
-   "slot": "educational",
-   "title": "Why is bool(\"False\") True in Python? #shorts",
-   "tone": "myth-buster / surprising",
-   "hook_format": "question",
-   "video": "2026-10-24_2000_educational-python-bool-false-string.mp4",
-   "status": "not posted: not connected in Zapier (YouTube connection reaches CuriosityBox UCtJ6818H8WuXS071samDcPA, not UCZ6m5Lh_vmFjOLL_RAHNTxw; Facebook connection lists only page 1380858578445805, not 926523670552408); instagram skipped (not in Zapier)"
-  },
   {
    "date": "2026-10-25 10:00",
    "slot": "go",
@@ -1455,6 +1447,22 @@
    "facebook": "2732842870479573",
    "instagram": "skipped",
    "first_comments": "youtube: UgwLkWBvYZwUMgrFeFh4AaABAg; fb first comment: no Zapier action"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "data_analytics",
+   "time": "22:00",
+   "title": "Data Analytics Part 14: pandas filtering rows #shorts",
+   "tone": "friendly teacher",
+   "hook_format": "question",
+   "video": "2026-11-30_2200_data_analytics-p14-pandas-filtering-rows.mp4",
+   "spec": "specs/2026-11-30_2200_data_analytics-p14-pandas-filtering-rows.json",
+   "duration_s": 39.8,
+   "status": "posted 22:00 IST",
+   "youtube": "uH2vs_J6rog",
+   "facebook": "1818226179462013",
+   "instagram": "skipped",
+   "first_comments": "youtube: Ugxd_5MYVCc2B2_STfB4AaABAg; fb first comment: no Zapier action"
   }
  ],
  "inspiring": {
