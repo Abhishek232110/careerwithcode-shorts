@@ -1,0 +1,96 @@
+1
+00:00:00,250 --> 00:00:01,826
+Want only the big sales?
+
+2
+00:00:02,046 --> 00:00:03,141
+One line does it!
+
+3
+00:00:03,361 --> 00:00:05,535
+This is Data Analytics, Part
+
+4
+00:00:05,535 --> 00:00:07,786
+14: filtering rows in pandas.
+
+5
+00:00:08,506 --> 00:00:09,917
+First, ask a question.
+
+6
+00:00:10,137 --> 00:00:11,755
+Sales greater than three
+
+7
+00:00:11,755 --> 00:00:13,035
+fifty gives True or
+
+8
+00:00:13,035 --> 00:00:14,383
+False for every row.
+
+9
+00:00:15,103 --> 00:00:17,055
+Put that inside square brackets.
+
+10
+00:00:17,275 --> 00:00:18,414
+pandas keeps only
+
+11
+00:00:18,414 --> 00:00:19,352
+the True rows.
+
+12
+00:00:19,572 --> 00:00:21,631
+Three rows left: four hundred,
+
+13
+00:00:21,631 --> 00:00:23,347
+four fifty, five hundred.
+
+14
+00:00:24,067 --> 00:00:24,983
+Two rules?
+
+15
+00:00:25,203 --> 00:00:26,377
+Join them with the
+
+16
+00:00:26,377 --> 00:00:27,551
+and sign, and wrap
+
+17
+00:00:27,551 --> 00:00:28,986
+each rule in brackets.
+
+18
+00:00:29,206 --> 00:00:30,481
+Pune and above three
+
+19
+00:00:30,481 --> 00:00:31,883
+hundred gives one row.
+
+20
+00:00:32,603 --> 00:00:33,864
+To need both rules,
+
+21
+00:00:33,864 --> 00:00:34,527
+and or or?
+
+22
+00:00:34,747 --> 00:00:36,126
+Pick one in the comments!
+
+23
+00:00:36,346 --> 00:00:38,149
+Follow CareerWithCode for
+
+24
+00:00:38,149 --> 00:00:39,374
+Part 15, groupby.
+
