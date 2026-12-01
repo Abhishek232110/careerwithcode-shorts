@@ -1,0 +1,46 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 1,
+ "scenes": [
+  {
+   "title": [{"text": "Which city wins?", "box": "red"}, {"text": "one line!"}, {"text": "Data Analytics 15", "box": "yellow"}],
+   "image": {"type": "table", "file": "sales.csv", "cols": ["day", "city", "sales"],
+    "rows": [["Mon","Pune","250"],["Mon","Delhi","400"],["Tue","Mumbai","300"],["Tue","Pune","450"],["Wed","Delhi","350"],["Wed","Mumbai","500"]]},
+   "face": "thinking", "palette": "blue",
+   "say": "Which city sold the most? One line tells you! This is Data Analytics, Part 15: groupby in pandas."
+  },
+  {
+   "title": [{"text": "The idea", "box": "yellow"}, {"text": "split, add, join"}],
+   "image": {"type": "flow", "steps": [["Split", "rows by city"], ["Add", "sales in each group"], ["Join", "into one small table"]]},
+   "face": "happy", "palette": "orange",
+   "say": "groupby does three things. It splits the rows by city, adds up the sales in each group, and joins the answers into one small table."
+  },
+  {
+   "title": [{"text": "Total", "box": "yellow"}, {"text": "per city"}],
+   "image": {"type": "code", "file": "main.py",
+    "lines": ["import pandas as pd", "df = pd.read_csv(\"sales.csv\")", "print(df.groupby(\"city\")[\"sales\"].sum())"],
+    "highlight": [2],
+    "output": ["city", "Delhi     750", "Mumbai    800", "Pune      700"]},
+   "face": "happy", "palette": "purple",
+   "say": "Write df dot groupby city, pick the sales column, then dot sum. Delhi seven fifty, Mumbai eight hundred, Pune seven hundred."
+  },
+  {
+   "title": [{"text": "Mumbai wins!", "box": "yellow"}],
+   "image": {"type": "chart", "title": "Total sales by city", "highlight": 1,
+    "bars": [["Delhi", 750], ["Mumbai", 800], ["Pune", 700]]},
+   "face": "happy", "palette": "blue",
+   "say": "Put it on a chart and the answer pops out. Mumbai sold the most. Swap sum for mean to get the average instead."
+  },
+  {
+   "title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 15", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check",
+    "items": ["groupby(\"city\") splits rows", "[\"sales\"] picks the column", ".sum() adds each group", ".mean() gives the average"]},
+   "banner": "Next: Part 16 - Missing values",
+   "note": "Sum or mean?\nPick 1!",
+   "face": "happy", "palette": "orange",
+   "say": "For the average sale per city, sum or mean? Pick one in the comments! Follow CareerWithCode for Part 16, missing values."
+  }
+ ]
+}
