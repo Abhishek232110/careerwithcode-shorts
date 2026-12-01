@@ -1463,6 +1463,21 @@
    "facebook": "1818226179462013",
    "instagram": "skipped",
    "first_comments": "youtube: Ugxd_5MYVCc2B2_STfB4AaABAg; fb first comment: no Zapier action"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "morning-qa",
+   "time": "09:00",
+   "title": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+   "video": "2026-12-01_0900_morning-qa-bufcap-filter-between.mp4",
+   "spec": "specs/2026-12-01_0900_morning-qa-bufcap-filter-between.json",
+   "duration_s": 55.6,
+   "status": "posted 09:00 IST",
+   "youtube": "NX2yOI9-68g",
+   "facebook": "4706384953022784",
+   "instagram": "skipped",
+   "first_comments": "youtube: Ugw7bNv2NkSR7fnSmix4AaABAg; fb first comment: no Zapier action",
+   "note": "1st YouTube try rejected: '>' in description"
   }
  ],
  "inspiring": {
@@ -1632,6 +1647,13 @@
     "da_part": "Part 13: pandas: info() and describe()",
     "interview": "Go map loop: is the order fixed or random?",
     "status": "posted YouTube + Facebook 09:00 IST"
+   },
+   {
+    "date": "2026-12-01",
+    "go_part": "Part 33: Buffered channels",
+    "da_part": "Part 14: pandas: filtering rows",
+    "interview": "SQL BETWEEN 10 AND 20: are both ends included?",
+    "status": "posted YouTube + Facebook 09:00 IST"
    }
   ],
   "interview_asked": [
@@ -1657,7 +1679,8 @@
    "Excel COUNT vs COUNTA: which counts text cells too?",
    "Two defers in Go: which runs first?",
    "DELETE vs DROP TABLE: which removes the whole table?",
-   "Go map loop: is the order fixed or random?"
+   "Go map loop: is the order fixed or random?",
+   "SQL BETWEEN 10 AND 20: are both ends included?"
   ]
  }
 }
