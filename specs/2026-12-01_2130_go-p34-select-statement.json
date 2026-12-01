@@ -1,0 +1,69 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 1,
+ "title_yt": "Go Part 34: select statement #shorts",
+ "scenes": [
+  {
+   "title": [{"text": "Tea or coffee first?", "box": "red"}, {"text": "select"}, {"text": "Go Part 34", "box": "yellow"}],
+   "image": {"type": "code", "file": "main.go", "lines": [
+     "select {",
+     "case m := <-tea:",
+     "    fmt.Println(m)",
+     "case m := <-coffee:",
+     "    fmt.Println(m)",
+     "}"], "highlight": [0], "output": ["coffee ready"]},
+   "face": "happy", "palette": "blue",
+   "say": "Tea or coffee, which comes first? This is Go Part 34, the select statement. Select waits on many channels at once. Coffee was ready first, so that case runs."
+  },
+  {
+   "title": [{"text": "How it works", "box": "yellow"}, {"text": "first ready wins"}],
+   "image": {"type": "flow", "steps": [
+     ["wait", "on every case"],
+     ["ready", "one channel sends"],
+     ["run", "only that case"],
+     ["tie", "Go picks at random"]]},
+   "face": "thinking", "palette": "orange",
+   "say": "Select blocks until one case is ready. Then it runs only that case. If two are ready together, Go picks one at random."
+  },
+  {
+   "title": [{"text": "Don't wait!", "box": "yellow"}, {"text": "default case"}],
+   "image": {"type": "code", "file": "main.go", "lines": [
+     "ch := make(chan string)",
+     "select {",
+     "case m := <-ch:",
+     "    fmt.Println(m)",
+     "default:",
+     "    fmt.Println(\"nothing yet\")",
+     "}"], "highlight": [4], "output": ["nothing yet"]},
+   "face": "happy", "palette": "purple",
+   "say": "Add a default case and select never waits. The channel is empty, so default runs and prints nothing yet."
+  },
+  {
+   "title": [{"text": "Too slow?", "box": "red"}, {"text": "timeout"}],
+   "image": {"type": "code", "file": "main.go", "lines": [
+     "select {",
+     "case m := <-slow:",
+     "    fmt.Println(m)",
+     "case <-time.After(time.Second):",
+     "    fmt.Println(\"timeout!\")",
+     "}"], "highlight": [3], "output": ["timeout!"]},
+   "face": "worried", "palette": "blue",
+   "say": "Nobody sends on slow. Time dot After fires after one second, so we print timeout instead of waiting forever."
+  },
+  {
+   "title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 34", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check", "items": [
+     "select waits on many channels",
+     "first ready case runs",
+     "tie? Go picks at random",
+     "default = never block",
+     "time.After = timeout"]},
+   "banner": "Next: Part 35 - sync.WaitGroup",
+   "note": "Empty channel + default:\nwait or default? Pick 1!",
+   "face": "happy", "palette": "orange",
+   "say": "Next is Part 35, sync dot WaitGroup. Quick one: empty channel with a default case. Wait or default? Pick one! Follow CareerWithCode."
+  }
+ ]
+}

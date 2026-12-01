@@ -2,7 +2,7 @@
  "_note": "Updated automatically after every post. Edit next_part to jump a series forward/back.",
  "series": {
   "go": {
-   "next_part": 34,
+   "next_part": 35,
    "posted": [
     "Part 1: Hello World and package main",
     "Part 2: Variables: var vs :=",
@@ -36,7 +36,8 @@
     "Part 30: panic and recover",
     "Part 31: Goroutines",
     "Part 32: Channels",
-    "Part 33: Buffered channels"
+    "Part 33: Buffered channels",
+    "Part 34: select statement"
    ]
   },
   "python": {
@@ -102,25 +103,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-10-25 10:00",
-   "slot": "go",
-   "title": "This Go return has no values. It works! | Go Part 12 #shorts",
-   "tone": "friendly teacher",
-   "hook_format": "bold-claim",
-   "style": "handwritten",
-   "video": "2026-10-25_1000_go-p12-named-returns.mp4",
-   "status": "not posted: not connected in Zapier (YouTube connection reaches CuriosityBox UCtJ6818H8WuXS071samDcPA, not UCZ6m5Lh_vmFjOLL_RAHNTxw; Facebook connection lists only page 1380858578445805, not 926523670552408); instagram skipped (not in Zapier)"
-  },
-  {
-   "date": "2026-10-25 20:00",
-   "slot": "educational",
-   "title": "Myth: -7 // 2 is -3 in Python? Nope #shorts",
-   "tone": "myth-buster / surprising",
-   "hook_format": "myth-vs-fact",
-   "video": "2026-10-25_2000_educational-python-floor-division-negative.mp4",
-   "status": "not posted: not connected in Zapier (YouTube connection reaches CuriosityBox UCtJ6818H8WuXS071samDcPA, not UCZ6m5Lh_vmFjOLL_RAHNTxw; Facebook connection lists only page 1380858578445805, not 926523670552408); instagram skipped (not in Zapier)"
-  },
   {
    "date": "2026-10-26 10:00",
    "slot": "go",
@@ -1478,6 +1460,22 @@
    "instagram": "skipped",
    "first_comments": "youtube: Ugw7bNv2NkSR7fnSmix4AaABAg; fb first comment: no Zapier action",
    "note": "1st YouTube try rejected: '>' in description"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "go",
+   "time": "21:30",
+   "title": "Go Part 34: select statement #shorts",
+   "tone": "friendly teacher",
+   "hook_format": "comparison",
+   "video": "2026-12-01_2130_go-p34-select-statement.mp4",
+   "spec": "specs/2026-12-01_2130_go-p34-select-statement.json",
+   "duration_s": 45.5,
+   "status": "posted 21:30 IST",
+   "youtube": "mlR9Z_RiSSU",
+   "facebook": "4724862007830939",
+   "instagram": "skipped",
+   "first_comments": "youtube: UgyZuKdGEyaq3BG-aIZ4AaABAg; fb first comment: no Zapier action"
   }
  ],
  "inspiring": {
