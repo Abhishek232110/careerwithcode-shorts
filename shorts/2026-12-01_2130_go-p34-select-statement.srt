@@ -1,0 +1,120 @@
+1
+00:00:00,250 --> 00:00:01,132
+Tea or coffee,
+
+2
+00:00:01,132 --> 00:00:02,265
+which comes first?
+
+3
+00:00:02,485 --> 00:00:03,562
+This is Go Part
+
+4
+00:00:03,562 --> 00:00:05,358
+34, the select statement.
+
+5
+00:00:05,578 --> 00:00:06,790
+Select waits on many
+
+6
+00:00:06,790 --> 00:00:07,821
+channels at once.
+
+7
+00:00:08,041 --> 00:00:09,502
+Coffee was ready first,
+
+8
+00:00:09,502 --> 00:00:10,646
+so that case runs.
+
+9
+00:00:11,366 --> 00:00:12,818
+Select blocks until one
+
+10
+00:00:12,818 --> 00:00:13,702
+case is ready.
+
+11
+00:00:13,922 --> 00:00:14,677
+Then it runs
+
+12
+00:00:14,677 --> 00:00:15,622
+only that case.
+
+13
+00:00:15,842 --> 00:00:17,457
+If two are ready together,
+
+14
+00:00:17,457 --> 00:00:18,887
+Go picks one at random.
+
+15
+00:00:19,607 --> 00:00:20,789
+Add a default case
+
+16
+00:00:20,789 --> 00:00:22,299
+and select never waits.
+
+17
+00:00:22,519 --> 00:00:23,871
+The channel is empty,
+
+18
+00:00:23,871 --> 00:00:25,095
+so default runs and
+
+19
+00:00:25,095 --> 00:00:26,319
+prints nothing yet.
+
+20
+00:00:27,039 --> 00:00:28,502
+Nobody sends on slow.
+
+21
+00:00:28,722 --> 00:00:30,443
+Time dot After fires after
+
+22
+00:00:30,443 --> 00:00:31,965
+one second, so we print
+
+23
+00:00:31,965 --> 00:00:34,282
+timeout instead of waiting forever.
+
+24
+00:00:35,002 --> 00:00:36,455
+Next is Part 35,
+
+25
+00:00:36,455 --> 00:00:38,180
+sync dot WaitGroup.
+
+26
+00:00:38,400 --> 00:00:39,818
+Quick one: empty channel
+
+27
+00:00:39,818 --> 00:00:40,999
+with a default case.
+
+28
+00:00:41,219 --> 00:00:42,386
+Wait or default?
+
+29
+00:00:42,606 --> 00:00:43,285
+Pick one!
+
+30
+00:00:43,505 --> 00:00:45,009
+Follow CareerWithCode.
+
