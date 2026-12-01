@@ -1,0 +1,100 @@
+1
+00:00:00,250 --> 00:00:01,742
+Which city sold the most?
+
+2
+00:00:01,962 --> 00:00:03,141
+One line tells you!
+
+3
+00:00:03,361 --> 00:00:05,504
+This is Data Analytics, Part
+
+4
+00:00:05,504 --> 00:00:07,188
+15: groupby in pandas.
+
+5
+00:00:07,908 --> 00:00:09,485
+groupby does three things.
+
+6
+00:00:09,705 --> 00:00:11,241
+It splits the rows by
+
+7
+00:00:11,241 --> 00:00:12,922
+city, adds up the sales
+
+8
+00:00:12,922 --> 00:00:14,676
+in each group, and joins
+
+9
+00:00:14,676 --> 00:00:16,577
+the answers into one small
+
+10
+00:00:16,577 --> 00:00:17,016
+table.
+
+11
+00:00:17,736 --> 00:00:19,164
+Write df dot groupby
+
+12
+00:00:19,164 --> 00:00:20,593
+city, pick the sales
+
+13
+00:00:20,593 --> 00:00:22,092
+column, then dot sum.
+
+14
+00:00:22,312 --> 00:00:24,410
+Delhi seven fifty, Mumbai eight
+
+15
+00:00:24,410 --> 00:00:26,305
+hundred, Pune seven hundred.
+
+16
+00:00:27,025 --> 00:00:27,979
+Put it on a chart
+
+17
+00:00:27,979 --> 00:00:29,327
+and the answer pops out.
+
+18
+00:00:29,547 --> 00:00:30,952
+Mumbai sold the most.
+
+19
+00:00:31,172 --> 00:00:32,341
+Swap sum for mean to
+
+20
+00:00:32,341 --> 00:00:33,744
+get the average instead.
+
+21
+00:00:34,464 --> 00:00:35,898
+For the average sale per
+
+22
+00:00:35,898 --> 00:00:36,974
+city, sum or mean?
+
+23
+00:00:37,194 --> 00:00:38,573
+Pick one in the comments!
+
+24
+00:00:38,793 --> 00:00:41,140
+Follow CareerWithCode for Part
+
+25
+00:00:41,140 --> 00:00:42,626
+16, missing values.
+
