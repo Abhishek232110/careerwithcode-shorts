@@ -1,0 +1,65 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 1,
+ "title_yt": "Go Part 35: sync.WaitGroup #shorts",
+ "scenes": [
+  {
+   "title": [{"text": "Where did my", "box": "red"}, {"text": "goroutines go?"}, {"text": "Go Part 35", "box": "yellow"}],
+   "image": {"type": "code", "file": "main.go", "lines": [
+     "for i := 1; i <= 3; i++ {",
+     "    go fmt.Println(\"worker\", i)",
+     "}",
+     "fmt.Println(\"main done\")"], "highlight": [1], "output": ["main done"]},
+   "face": "worried", "palette": "blue",
+   "say": "Where did my goroutines go? This is Go Part 35, sync dot WaitGroup. We start three workers, but only main done prints. Main ended before they ran."
+  },
+  {
+   "title": [{"text": "The fix", "box": "yellow"}, {"text": "WaitGroup"}],
+   "image": {"type": "code", "file": "main.go", "lines": [
+     "var wg sync.WaitGroup",
+     "for i := 1; i <= 3; i++ {",
+     "    wg.Add(1)",
+     "    go func(id int) {",
+     "        defer wg.Done()",
+     "        fmt.Println(\"worker\", id, \"done\")",
+     "    }(i)",
+     "}",
+     "wg.Wait()",
+     "fmt.Println(\"all done\")"], "highlight": [8], "output": ["worker 3 done", "worker 1 done", "worker 2 done", "all done"]},
+   "face": "happy", "palette": "purple",
+   "say": "A WaitGroup counts running goroutines. Now all three workers finish, and then all done prints. The order can change each run."
+  },
+  {
+   "title": [{"text": "3 methods", "box": "yellow"}, {"text": "that's all"}],
+   "image": {"type": "flow", "steps": [
+     ["wg.Add(1)", "counter + 1"],
+     ["wg.Done()", "counter - 1"],
+     ["wg.Wait()", "block until 0"]]},
+   "face": "thinking", "palette": "orange",
+   "say": "Add one before each goroutine. Call Done when it finishes, with defer. Wait blocks until the counter is zero."
+  },
+  {
+   "title": [{"text": "Common mistake", "box": "red"}, {"text": "Add inside go"}],
+   "image": {"type": "check", "kind": "cross", "items": [
+     "wg.Add(1) inside the goroutine",
+     "forgetting wg.Done()",
+     "copying wg into a func"]},
+   "face": "worried", "palette": "blue",
+   "say": "Don't call Add inside the goroutine, Wait may not see it. Forget Done, and Wait hangs forever. Pass a pointer, never a copy."
+  },
+  {
+   "title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 35", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check", "items": [
+     "main does not wait by itself",
+     "Add before go",
+     "defer wg.Done()",
+     "wg.Wait() until zero"]},
+   "banner": "Next: Part 36 - sync.Mutex",
+   "note": "Who blocks until zero?\nDone or Wait? Pick 1!",
+   "face": "happy", "palette": "orange",
+   "say": "Next is Part 36, sync dot Mutex. Quick one: who blocks until the counter is zero? Done or Wait? Pick one! Follow CareerWithCode."
+  }
+ ]
+}

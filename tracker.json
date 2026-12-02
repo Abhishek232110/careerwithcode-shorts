@@ -2,7 +2,7 @@
  "_note": "Updated automatically after every post. Edit next_part to jump a series forward/back.",
  "series": {
   "go": {
-   "next_part": 35,
+   "next_part": 36,
    "posted": [
     "Part 1: Hello World and package main",
     "Part 2: Variables: var vs :=",
@@ -37,7 +37,8 @@
     "Part 31: Goroutines",
     "Part 32: Channels",
     "Part 33: Buffered channels",
-    "Part 34: select statement"
+    "Part 34: select statement",
+    "Part 35: sync.WaitGroup"
    ]
   },
   "python": {
@@ -104,25 +105,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-10-26 20:00",
-   "slot": "educational",
-   "title": "Why is Math.min() bigger than Math.max() in JS? #shorts",
-   "tone": "myth-buster / surprising",
-   "hook_format": "question",
-   "video": "2026-10-26_2000_educational-js-math-max-empty.mp4",
-   "status": "posted 2026-10-27 via Zapier: YouTube cJd-56BQl1w, Facebook 2374972649917597; instagram skipped"
-  },
-  {
-   "date": "2026-10-27 10:00",
-   "slot": "go",
-   "title": "Which line prints first? Go defer | Go Part 14 #shorts",
-   "tone": "friendly teacher",
-   "hook_format": "quiz",
-   "style": "handwritten",
-   "video": "2026-10-27_1000_go-p14-defer.mp4",
-   "status": "posted: YouTube d__XKQa8zLQ (UCZ6m5Lh_vmFjOLL_RAHNTxw), Facebook 1953301259387770 (page 926523670552408); instagram skipped"
-  },
   {
    "date": "2026-10-27 20:00",
    "slot": "educational",
@@ -1497,6 +1479,22 @@
    "facebook": "2415863042280118",
    "instagram": "skipped",
    "first_comments": "youtube: UgxK3bW483D66FbD_Wh4AaABAg; fb first comment: no Zapier action"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "go",
+   "time": "21:30",
+   "title": "Go Part 35: sync.WaitGroup #shorts",
+   "tone": "friendly teacher",
+   "hook_format": "common-mistake",
+   "video": "2026-12-02_2130_go-p35-sync-waitgroup.mp4",
+   "spec": "specs/2026-12-02_2130_go-p35-sync-waitgroup.json",
+   "duration_s": 47.0,
+   "status": "posted 21:30 IST",
+   "youtube": "hYP2dJ3gYaE",
+   "facebook": "2205522703659271",
+   "instagram": "skipped",
+   "first_comments": "youtube: UgzsG47t_Ip6cQouTu54AaABAg; fb first comment: no Zapier action"
   }
  ],
  "inspiring": {
