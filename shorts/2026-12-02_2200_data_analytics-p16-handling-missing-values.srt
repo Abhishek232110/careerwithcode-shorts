@@ -1,0 +1,100 @@
+1
+00:00:00,250 --> 00:00:01,650
+Blank cells can quietly
+
+2
+00:00:01,650 --> 00:00:02,685
+ruin your answer!
+
+3
+00:00:02,905 --> 00:00:05,017
+This is Data Analytics, Part
+
+4
+00:00:05,017 --> 00:00:07,128
+16: handling missing values.
+
+5
+00:00:07,848 --> 00:00:09,126
+First, count the blanks.
+
+6
+00:00:09,346 --> 00:00:10,386
+df dot isna,
+
+7
+00:00:10,386 --> 00:00:11,512
+then dot sum.
+
+8
+00:00:11,732 --> 00:00:13,040
+The sales column has
+
+9
+00:00:13,040 --> 00:00:14,281
+two missing values.
+
+10
+00:00:15,001 --> 00:00:16,537
+Now you have two choices.
+
+11
+00:00:16,757 --> 00:00:18,661
+dropna removes those rows.
+
+12
+00:00:18,881 --> 00:00:20,179
+fillna puts a value in
+
+13
+00:00:20,179 --> 00:00:21,477
+the blanks, like zero.
+
+14
+00:00:22,197 --> 00:00:23,494
+But look at the average.
+
+15
+00:00:23,714 --> 00:00:24,734
+After dropna it
+
+16
+00:00:24,734 --> 00:00:25,754
+is three fifty.
+
+17
+00:00:25,974 --> 00:00:27,270
+Fill with zero and it
+
+18
+00:00:27,270 --> 00:00:28,874
+falls to two thirty three.
+
+19
+00:00:29,094 --> 00:00:30,042
+A blank is not
+
+20
+00:00:30,042 --> 00:00:30,855
+a zero sale!
+
+21
+00:00:31,575 --> 00:00:32,582
+For these sales,
+
+22
+00:00:32,582 --> 00:00:33,401
+drop or fill?
+
+23
+00:00:33,621 --> 00:00:35,000
+Pick one in the comments!
+
+24
+00:00:35,220 --> 00:00:37,654
+Follow CareerWithCode for Part 17,
+
+25
+00:00:37,654 --> 00:00:39,444
+choosing the right chart.
+

@@ -1,0 +1,47 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 1,
+ "scenes": [
+  {
+   "title": [{"text": "Blanks can lie!", "box": "red"}, {"text": "spot them"}, {"text": "Data Analytics 16", "box": "yellow"}],
+   "image": {"type": "table", "file": "sales.csv", "cols": ["day", "city", "sales"],
+    "rows": [["Mon","Pune","250"],["Mon","Delhi",""],["Tue","Mumbai","300"],["Tue","Pune",""],["Wed","Delhi","350"],["Wed","Mumbai","500"]],
+    "bad": [[1, 2], [3, 2]], "bad_label": "MISSING"},
+   "face": "worried", "palette": "blue",
+   "say": "Blank cells can quietly ruin your answer! This is Data Analytics, Part 16: handling missing values."
+  },
+  {
+   "title": [{"text": "Count them", "box": "yellow"}, {"text": "isna + sum"}],
+   "image": {"type": "code", "file": "main.py",
+    "lines": ["import pandas as pd", "df = pd.read_csv(\"sales.csv\")", "print(df.isna().sum())"],
+    "highlight": [2],
+    "output": ["day      0", "city     0", "sales    2"]},
+   "face": "thinking", "palette": "purple",
+   "say": "First, count the blanks. df dot isna, then dot sum. The sales column has two missing values."
+  },
+  {
+   "title": [{"text": "Two choices", "box": "yellow"}, {"text": "drop or fill"}],
+   "image": {"type": "flow", "steps": [["dropna()", "removes the 2 blank rows"], ["fillna(0)", "puts 0 in the blanks"], ["Check", "the mean after each"]]},
+   "face": "happy", "palette": "orange",
+   "say": "Now you have two choices. dropna removes those rows. fillna puts a value in the blanks, like zero."
+  },
+  {
+   "title": [{"text": "Zero is risky!", "box": "red"}],
+   "image": {"type": "chart", "title": "Average sales", "highlight": 1,
+    "bars": [["dropna", 350], ["fillna(0)", 233]]},
+   "face": "worried", "palette": "blue",
+   "say": "But look at the average. After dropna it is three fifty. Fill with zero and it falls to two thirty three. A blank is not a zero sale!"
+  },
+  {
+   "title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 16", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check",
+    "items": ["isna().sum() counts blanks", "dropna() removes rows", "fillna() fills the blanks", "Check the mean after"]},
+   "banner": "Next: Part 17 - Choosing the right chart",
+   "note": "Drop or fill?\nPick 1!",
+   "face": "happy", "palette": "orange",
+   "say": "For these sales, drop or fill? Pick one in the comments! Follow CareerWithCode for Part 17, choosing the right chart."
+  }
+ ]
+}
