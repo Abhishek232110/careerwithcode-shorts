@@ -1483,6 +1483,20 @@
    "facebook": "1532810642229544",
    "instagram": "skipped",
    "first_comments": "youtube: UgzC9QbsGI47mrhp4Bl4AaABAg; fb first comment: no Zapier action"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "morning-qa",
+   "time": "09:00",
+   "title": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+   "video": "2026-12-02_0900_morning-qa-select-mean-strlen.mp4",
+   "spec": "specs/2026-12-02_0900_morning-qa-select-mean-strlen.json",
+   "duration_s": 58.2,
+   "status": "posted 09:00 IST",
+   "youtube": "6UmaYiCDxoo",
+   "facebook": "2415863042280118",
+   "instagram": "skipped",
+   "first_comments": "youtube: UgxK3bW483D66FbD_Wh4AaABAg; fb first comment: no Zapier action"
   }
  ],
  "inspiring": {
@@ -1659,6 +1673,13 @@
     "da_part": "Part 14: pandas: filtering rows",
     "interview": "SQL BETWEEN 10 AND 20: are both ends included?",
     "status": "posted YouTube + Facebook 09:00 IST"
+   },
+   {
+    "date": "2026-12-02",
+    "go_part": "Part 34: select statement",
+    "da_part": "Part 15: pandas: groupby",
+    "interview": "len(\"café\") in Go: bytes or letters?",
+    "status": "posted YouTube + Facebook 09:00 IST"
    }
   ],
   "interview_asked": [
@@ -1685,7 +1706,8 @@
    "Two defers in Go: which runs first?",
    "DELETE vs DROP TABLE: which removes the whole table?",
    "Go map loop: is the order fixed or random?",
-   "SQL BETWEEN 10 AND 20: are both ends included?"
+   "SQL BETWEEN 10 AND 20: are both ends included?",
+   "len(\"café\") in Go: bytes or letters?"
   ]
  }
 }

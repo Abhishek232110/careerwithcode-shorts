@@ -1,0 +1,67 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 1,
+ "title_yt": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+ "scenes": [
+  {
+   "title": [{"text": "3 questions", "box": "red"}, {"text": "Get all 3?"}, {"text": "Morning Quiz", "box": "yellow"}],
+   "image": {"type": "check", "kind": "steps", "items": ["Go: select statement", "Data: groupby", "Interview: Go string length"]},
+   "face": "happy", "palette": "orange",
+   "say": "Three questions. Can you get all three? Morning quiz!"
+  },
+  {
+   "title": [{"text": "Q1 Go", "box": "yellow"}, {"text": "What prints?"}],
+   "image": {"type": "code", "file": "main.go", "lines": [
+     "ch := make(chan string, 1)",
+     "ch <- \"hi\"",
+     "select {",
+     "case m := <-ch:",
+     "    fmt.Println(m)",
+     "default:",
+     "    fmt.Println(\"empty\")",
+     "}"], "highlight": [3]},
+   "face": "thinking", "palette": "blue",
+   "say": "Question one. A buffered channel already holds hi. Select has a receive case and a default. What prints? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 1", "box": "yellow"}, {"text": "hi"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["$ go run main.go", "# a ready case beats default"], "output": ["hi"]},
+   "face": "happy", "palette": "purple",
+   "say": "It prints hi. Default only runs when no case is ready. Here the channel has a value, so the receive wins."
+  },
+  {
+   "title": [{"text": "Q2 Data", "box": "yellow"}, {"text": "Delhi average?"}],
+   "image": {"type": "code", "file": "main.py", "lines": [
+     "# Delhi sales: 400 and 350",
+     "avg = df.groupby(\"city\")[\"sales\"].mean()",
+     "print(avg[\"Delhi\"])"], "highlight": [1]},
+   "face": "thinking", "palette": "orange",
+   "say": "Question two. Delhi has two sales, four hundred and three fifty. We group by city and take the mean. What prints for Delhi? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 2", "box": "yellow"}, {"text": "375.0"}],
+   "image": {"type": "chart", "title": "Average sales by city", "highlight": 0,
+    "bars": [["Delhi", 375], ["Mumbai", 400], ["Pune", 350]]},
+   "face": "happy", "palette": "blue",
+   "say": "Three seventy five point zero. Mean adds the group and divides by two. Sum would have given seven fifty."
+  },
+  {
+   "title": [{"text": "Q3 Interview", "box": "red"}, {"text": "Bytes or letters?"}],
+   "image": {"type": "code", "file": "main.go", "lines": [
+     "s := \"café\"",
+     "fmt.Println(len(s))"], "highlight": [1]},
+   "face": "thinking", "palette": "purple",
+   "say": "Interview question. In Go, the word cafe has four letters, with an accent on the e. What does len print? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 3", "box": "yellow"}, {"text": "5, not 4"}],
+   "image": {"type": "check", "kind": "check", "items": ["Q1: hi (ready case wins)", "Q2: 375.0", "Q3: 5, len counts bytes", "é takes 2 bytes in UTF-8"]},
+   "banner": "Follow CareerWithCode",
+   "note": "How many?\n1, 2 or 3?",
+   "face": "happy", "palette": "orange",
+   "say": "Five! Len counts bytes, not letters, and the accented e takes two bytes. How many did you get? One, two or three? Follow CareerWithCode!"
+  }
+ ]
+}
