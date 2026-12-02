@@ -1,0 +1,120 @@
+1
+00:00:00,250 --> 00:00:01,948
+Where did my goroutines go?
+
+2
+00:00:02,168 --> 00:00:03,473
+This is Go Part
+
+3
+00:00:03,473 --> 00:00:05,476
+35, sync dot WaitGroup.
+
+4
+00:00:05,696 --> 00:00:07,508
+We start three workers, but
+
+5
+00:00:07,508 --> 00:00:08,985
+only main done prints.
+
+6
+00:00:09,205 --> 00:00:10,970
+Main ended before they ran.
+
+7
+00:00:11,690 --> 00:00:13,984
+A WaitGroup counts running goroutines.
+
+8
+00:00:14,204 --> 00:00:16,084
+Now all three workers finish,
+
+9
+00:00:16,084 --> 00:00:17,705
+and then all done prints.
+
+10
+00:00:17,925 --> 00:00:18,704
+The order can
+
+11
+00:00:18,704 --> 00:00:19,662
+change each run.
+
+12
+00:00:20,382 --> 00:00:22,303
+Add one before each goroutine.
+
+13
+00:00:22,523 --> 00:00:23,429
+Call Done when it
+
+14
+00:00:23,429 --> 00:00:24,550
+finishes, with defer.
+
+15
+00:00:24,770 --> 00:00:26,070
+Wait blocks until the
+
+16
+00:00:26,070 --> 00:00:27,061
+counter is zero.
+
+17
+00:00:27,781 --> 00:00:29,170
+Don't call Add inside
+
+18
+00:00:29,170 --> 00:00:30,691
+the goroutine, Wait may
+
+19
+00:00:30,691 --> 00:00:31,419
+not see it.
+
+20
+00:00:31,639 --> 00:00:32,662
+Forget Done, and
+
+21
+00:00:32,662 --> 00:00:33,876
+Wait hangs forever.
+
+22
+00:00:34,096 --> 00:00:35,110
+Pass a pointer,
+
+23
+00:00:35,110 --> 00:00:35,989
+never a copy.
+
+24
+00:00:36,709 --> 00:00:38,280
+Next is Part 36,
+
+25
+00:00:38,280 --> 00:00:39,752
+sync dot Mutex.
+
+26
+00:00:39,972 --> 00:00:41,530
+Quick one: who blocks until
+
+27
+00:00:41,530 --> 00:00:42,684
+the counter is zero?
+
+28
+00:00:42,904 --> 00:00:43,913
+Done or Wait?
+
+29
+00:00:44,133 --> 00:00:44,813
+Pick one!
+
+30
+00:00:45,033 --> 00:00:46,536
+Follow CareerWithCode.
+
