@@ -1,0 +1,69 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 1,
+ "title_yt": "Go Part 36: sync.Mutex #shorts",
+ "scenes": [
+  {
+   "title": [{"text": "Why not 1000?", "box": "red"}, {"text": "Go Part 36", "box": "yellow"}],
+   "image": {"type": "code", "file": "main.go", "lines": [
+     "count := 0",
+     "for i := 0; i < 1000; i++ {",
+     "    wg.Add(1)",
+     "    go func() {",
+     "        defer wg.Done()",
+     "        count++",
+     "    }()",
+     "}",
+     "wg.Wait()",
+     "fmt.Println(\"count:\", count)"], "highlight": [5], "output": ["count: 986"]},
+   "face": "worried", "palette": "blue",
+   "say": "Why is this not one thousand? This is Go Part 36, sync dot Mutex. A thousand goroutines add one, but I got nine hundred eighty six."
+  },
+  {
+   "title": [{"text": "Data race", "box": "red"}, {"text": "two at once"}],
+   "image": {"type": "flow", "steps": [
+     ["A reads 5", "B reads 5"],
+     ["A writes 6", "B writes 6"],
+     ["result 6", "one add lost"]]},
+   "face": "thinking", "palette": "orange",
+   "say": "Two goroutines read five at the same time. Both write six. One add is lost. This is called a data race."
+  },
+  {
+   "title": [{"text": "The fix", "box": "yellow"}, {"text": "Lock it"}],
+   "image": {"type": "code", "file": "main.go", "lines": [
+     "var mu sync.Mutex",
+     "",
+     "go func() {",
+     "    defer wg.Done()",
+     "    mu.Lock()",
+     "    count++",
+     "    mu.Unlock()",
+     "}()"], "highlight": [4, 6], "output": ["count: 1000"]},
+   "face": "happy", "palette": "purple",
+   "say": "A Mutex lets only one goroutine in at a time. Lock, add one, Unlock. Now the count is one thousand, every run."
+  },
+  {
+   "title": [{"text": "Watch out", "box": "red"}, {"text": "Mutex traps"}],
+   "image": {"type": "check", "kind": "cross", "items": [
+     "forgetting mu.Unlock()",
+     "Lock twice in one goroutine",
+     "copying a Mutex"]},
+   "face": "worried", "palette": "blue",
+   "say": "Forget Unlock, and everyone waits forever. Locking twice also hangs. And never copy a Mutex, share a pointer."
+  },
+  {
+   "title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 36", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check", "items": [
+     "shared data + goroutines = race",
+     "mu.Lock() before you touch it",
+     "mu.Unlock() right after",
+     "go run -race finds races"]},
+   "banner": "Next: Part 37 - Closures",
+   "note": "Which one waits its turn?\nLock or Unlock? Pick 1!",
+   "face": "happy", "palette": "orange",
+   "say": "Next is Part 37, closures. Quick one: which one waits its turn? Lock or Unlock? Pick one! Follow CareerWithCode."
+  }
+ ]
+}
