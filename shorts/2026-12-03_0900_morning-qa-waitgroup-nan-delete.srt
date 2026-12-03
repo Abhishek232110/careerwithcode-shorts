@@ -1,0 +1,152 @@
+1
+00:00:00,250 --> 00:00:01,324
+Three questions.
+
+2
+00:00:01,544 --> 00:00:02,792
+Can you get all three?
+
+3
+00:00:03,012 --> 00:00:03,978
+Morning quiz!
+
+4
+00:00:04,698 --> 00:00:05,619
+Question one.
+
+5
+00:00:05,839 --> 00:00:06,667
+We add one to
+
+6
+00:00:06,667 --> 00:00:08,067
+the WaitGroup, but the
+
+7
+00:00:08,067 --> 00:00:09,785
+goroutine never calls Done.
+
+8
+00:00:10,006 --> 00:00:11,133
+Does done print?
+
+9
+00:00:11,353 --> 00:00:12,450
+Pause and answer.
+
+10
+00:00:13,170 --> 00:00:13,742
+No!
+
+11
+00:00:13,962 --> 00:00:15,929
+The counter never reaches zero,
+
+12
+00:00:15,929 --> 00:00:17,579
+so Wait blocks forever and
+
+13
+00:00:17,579 --> 00:00:19,293
+Go crashes with a deadlock.
+
+14
+00:00:19,513 --> 00:00:20,743
+Always defer Done.
+
+15
+00:00:21,463 --> 00:00:22,493
+Question two.
+
+16
+00:00:22,713 --> 00:00:23,956
+The sales column has
+
+17
+00:00:23,956 --> 00:00:25,384
+three hundred, a blank,
+
+18
+00:00:25,384 --> 00:00:26,440
+and four hundred.
+
+19
+00:00:26,660 --> 00:00:27,884
+What does mean print?
+
+20
+00:00:28,104 --> 00:00:29,200
+Pause and answer.
+
+21
+00:00:29,920 --> 00:00:31,439
+Three fifty point zero.
+
+22
+00:00:31,659 --> 00:00:32,948
+Pandas skips the blank
+
+23
+00:00:32,948 --> 00:00:34,061
+and divides by two.
+
+24
+00:00:34,281 --> 00:00:35,503
+Fill it with zero and
+
+25
+00:00:35,503 --> 00:00:36,958
+you get two thirty three.
+
+26
+00:00:37,678 --> 00:00:38,792
+Interview question.
+
+27
+00:00:39,012 --> 00:00:40,310
+Delete or truncate.
+
+28
+00:00:40,530 --> 00:00:41,723
+Which one can remove
+
+29
+00:00:41,723 --> 00:00:42,856
+only some rows with
+
+30
+00:00:42,856 --> 00:00:43,750
+a where clause?
+
+31
+00:00:43,970 --> 00:00:45,067
+Pause and answer.
+
+32
+00:00:45,787 --> 00:00:46,506
+Delete!
+
+33
+00:00:46,726 --> 00:00:48,101
+It can filter with where.
+
+34
+00:00:48,321 --> 00:00:49,761
+Truncate always empties
+
+35
+00:00:49,761 --> 00:00:50,764
+the whole table.
+
+36
+00:00:50,984 --> 00:00:52,209
+How many did you get?
+
+37
+00:00:52,429 --> 00:00:53,577
+One, two or three?
+
+38
+00:00:53,797 --> 00:00:55,276
+Follow CareerWithCode!
+
