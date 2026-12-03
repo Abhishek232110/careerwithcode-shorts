@@ -1,0 +1,100 @@
+1
+00:00:00,250 --> 00:00:01,571
+Which chart should you pick?
+
+2
+00:00:01,791 --> 00:00:03,195
+Most beginners guess!
+
+3
+00:00:03,415 --> 00:00:05,368
+This is Data Analytics, Part
+
+4
+00:00:05,368 --> 00:00:07,391
+17: choosing the right chart.
+
+5
+00:00:08,111 --> 00:00:09,453
+Start with your question.
+
+6
+00:00:09,673 --> 00:00:10,855
+Comparing items?
+
+7
+00:00:11,075 --> 00:00:12,017
+Use bars.
+
+8
+00:00:12,237 --> 00:00:13,421
+Change over time?
+
+9
+00:00:13,641 --> 00:00:14,542
+Use a line.
+
+10
+00:00:14,762 --> 00:00:15,733
+Parts of a whole?
+
+11
+00:00:15,953 --> 00:00:17,094
+A pie, with only
+
+12
+00:00:17,094 --> 00:00:18,021
+a few slices.
+
+13
+00:00:18,741 --> 00:00:20,414
+We are comparing cities, so
+
+14
+00:00:20,414 --> 00:00:21,530
+it is a bar chart.
+
+15
+00:00:21,750 --> 00:00:23,230
+Sort the sales first,
+
+16
+00:00:23,230 --> 00:00:24,287
+biggest on top.
+
+17
+00:00:25,007 --> 00:00:26,407
+Now the bar chart tells
+
+18
+00:00:26,407 --> 00:00:27,868
+the story in one second.
+
+19
+00:00:28,088 --> 00:00:30,039
+Mumbai leads with five hundred.
+
+20
+00:00:30,259 --> 00:00:31,336
+Pune is last.
+
+21
+00:00:32,056 --> 00:00:33,561
+Monthly sales for one
+
+22
+00:00:33,561 --> 00:00:34,850
+year: bar or line?
+
+23
+00:00:35,070 --> 00:00:36,449
+Pick one in the comments!
+
+24
+00:00:36,669 --> 00:00:39,366
+Follow CareerWithCode for Part 18,
+
+25
+00:00:39,366 --> 00:00:41,508
+bar versus line versus pie.
+
