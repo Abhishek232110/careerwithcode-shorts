@@ -1,0 +1,63 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 1,
+ "title_yt": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+ "scenes": [
+  {
+   "title": [{"text": "3 questions", "box": "red"}, {"text": "Get all 3?"}, {"text": "Morning Quiz", "box": "yellow"}],
+   "image": {"type": "check", "kind": "steps", "items": ["Go: sync.WaitGroup", "Data: missing values", "Interview: SQL DELETE"]},
+   "face": "happy", "palette": "orange",
+   "say": "Three questions. Can you get all three? Morning quiz!"
+  },
+  {
+   "title": [{"text": "Q1 Go", "box": "yellow"}, {"text": "No Done?"}],
+   "image": {"type": "code", "file": "main.go", "lines": [
+     "var wg sync.WaitGroup",
+     "wg.Add(1)",
+     "go func() {",
+     "    fmt.Println(\"working\")",
+     "}()",
+     "wg.Wait()",
+     "fmt.Println(\"done\")"], "highlight": [5]},
+   "face": "thinking", "palette": "blue",
+   "say": "Question one. We add one to the WaitGroup, but the goroutine never calls Done. Does done print? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 1", "box": "yellow"}, {"text": "Deadlock!"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["$ go run main.go"], "output": ["working", "fatal error: all goroutines", "are asleep - deadlock!"]},
+   "face": "worried", "palette": "purple",
+   "say": "No! The counter never reaches zero, so Wait blocks forever and Go crashes with a deadlock. Always defer Done."
+  },
+  {
+   "title": [{"text": "Q2 Data", "box": "yellow"}, {"text": "The average?"}],
+   "image": {"type": "code", "file": "main.py", "lines": [
+     "# sales: 300, blank, 400",
+     "print(df[\"sales\"].mean())"], "highlight": [1]},
+   "face": "thinking", "palette": "orange",
+   "say": "Question two. The sales column has three hundred, a blank, and four hundred. What does mean print? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 2", "box": "yellow"}, {"text": "350.0"}],
+   "image": {"type": "chart", "title": "Average sales", "highlight": 0,
+    "bars": [["skip blank", 350], ["fill with 0", 233]]},
+   "face": "happy", "palette": "blue",
+   "say": "Three fifty point zero. Pandas skips the blank and divides by two. Fill it with zero and you get two thirty three."
+  },
+  {
+   "title": [{"text": "Q3 Interview", "box": "red"}, {"text": "Uses WHERE?"}],
+   "image": {"type": "check", "kind": "steps", "items": ["DELETE FROM orders", "TRUNCATE TABLE orders", "Which one can use WHERE?"]},
+   "face": "thinking", "palette": "purple",
+   "say": "Interview question. Delete or truncate. Which one can remove only some rows with a where clause? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 3", "box": "yellow"}, {"text": "DELETE"}],
+   "image": {"type": "check", "kind": "check", "items": ["Q1: deadlock, no Done", "Q2: 350.0, blank skipped", "Q3: DELETE takes WHERE", "TRUNCATE empties all rows"]},
+   "banner": "Follow CareerWithCode",
+   "note": "How many?\n1, 2 or 3?",
+   "face": "happy", "palette": "orange",
+   "say": "Delete! It can filter with where. Truncate always empties the whole table. How many did you get? One, two or three? Follow CareerWithCode!"
+  }
+ ]
+}
