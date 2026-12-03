@@ -1,0 +1,46 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 1,
+ "scenes": [
+  {
+   "title": [{"text": "Which chart?", "box": "red"}, {"text": "most pick wrong"}, {"text": "Data Analytics 17", "box": "yellow"}],
+   "image": {"type": "table", "file": "sales.csv", "cols": ["city", "sales"],
+    "rows": [["Pune","250"],["Delhi","350"],["Mumbai","500"],["Chennai","300"]]},
+   "face": "thinking", "palette": "blue",
+   "say": "Which chart should you pick? Most beginners guess! This is Data Analytics, Part 17: choosing the right chart."
+  },
+  {
+   "title": [{"text": "Ask first", "box": "yellow"}, {"text": "then draw"}],
+   "image": {"type": "flow", "steps": [["Compare items?", "use a bar chart"], ["Change over time?", "use a line chart"], ["Parts of a whole?", "use a pie, few slices"]]},
+   "face": "happy", "palette": "orange",
+   "say": "Start with your question. Comparing items? Use bars. Change over time? Use a line. Parts of a whole? A pie, with only a few slices."
+  },
+  {
+   "title": [{"text": "Sort it", "box": "yellow"}, {"text": "biggest first"}],
+   "image": {"type": "code", "file": "main.py",
+    "lines": ["import pandas as pd", "df = pd.read_csv(\"sales.csv\")", "top = df.sort_values(\"sales\", ascending=False)", "print(top)"],
+    "highlight": [2],
+    "output": ["   city  sales", " Mumbai    500", "  Delhi    350", "Chennai    300", "   Pune    250"]},
+   "face": "thinking", "palette": "purple",
+   "say": "We are comparing cities, so it is a bar chart. Sort the sales first, biggest on top."
+  },
+  {
+   "title": [{"text": "Bars win!", "box": "yellow"}],
+   "image": {"type": "chart", "title": "Sales by city", "highlight": 0,
+    "bars": [["Mumbai", 500], ["Delhi", 350], ["Chennai", 300], ["Pune", 250]]},
+   "face": "happy", "palette": "blue",
+   "say": "Now the bar chart tells the story in one second. Mumbai leads with five hundred. Pune is last."
+  },
+  {
+   "title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 17", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check",
+    "items": ["Ask your question first", "Compare items: bar", "Over time: line", "Sort bars biggest first"]},
+   "banner": "Next: Part 18 - Bar vs line vs pie",
+   "note": "Bar or line?\nPick 1!",
+   "face": "happy", "palette": "orange",
+   "say": "Monthly sales for one year: bar or line? Pick one in the comments! Follow CareerWithCode for Part 18, bar versus line versus pie."
+  }
+ ]
+}
