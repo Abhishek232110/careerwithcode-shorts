@@ -1,0 +1,62 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 1,
+ "title_yt": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+ "scenes": [
+  {
+   "title": [{"text": "3 questions", "box": "red"}, {"text": "Get all 3?"}, {"text": "Morning Quiz", "box": "yellow"}],
+   "image": {"type": "check", "kind": "steps", "items": ["Go: sync.Mutex", "Data: pick the chart", "Interview: nil slice"]},
+   "face": "happy", "palette": "orange",
+   "say": "Three questions. Can you get all three? Morning quiz!"
+  },
+  {
+   "title": [{"text": "Q1 Go", "box": "yellow"}, {"text": "Lock twice?"}],
+   "image": {"type": "code", "file": "main.go", "lines": [
+     "var mu sync.Mutex",
+     "mu.Lock()",
+     "fmt.Println(\"first\")",
+     "mu.Lock()",
+     "fmt.Println(\"second\")"], "highlight": [3]},
+   "face": "thinking", "palette": "blue",
+   "say": "Question one. We lock the same Mutex twice, with no Unlock in between. Does second print? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 1", "box": "yellow"}, {"text": "Deadlock!"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["$ go run main.go"], "output": ["first", "fatal error: all goroutines", "are asleep - deadlock!"]},
+   "face": "worried", "palette": "purple",
+   "say": "No! The second Lock waits for an Unlock that never comes. Go prints first, then crashes with a deadlock."
+  },
+  {
+   "title": [{"text": "Q2 Data", "box": "yellow"}, {"text": "Which chart?"}],
+   "image": {"type": "table", "file": "sales.csv", "cols": ["month", "sales"],
+    "rows": [["Jan","200"],["Feb","240"],["Mar","230"],["...","..."],["Dec","410"]]},
+   "face": "thinking", "palette": "orange",
+   "say": "Question two. You have sales for every month of the year. Bar, line or pie? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 2", "box": "yellow"}, {"text": "Line chart"}],
+   "image": {"type": "flow", "steps": [["Change over time?", "use a line chart"], ["Compare items?", "use a bar chart"], ["Parts of a whole?", "use a pie"]]},
+   "face": "happy", "palette": "blue",
+   "say": "A line chart! Months are time, and a line shows the trend going up or down at a glance."
+  },
+  {
+   "title": [{"text": "Q3 Interview", "box": "red"}, {"text": "Panic or not?"}],
+   "image": {"type": "code", "file": "main.go", "lines": [
+     "var s []int",
+     "s = append(s, 1)",
+     "fmt.Println(s, len(s))"], "highlight": [1]},
+   "face": "thinking", "palette": "purple",
+   "say": "Interview question. The slice is nil. We append one to it. Does it work, or panic? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 3", "box": "yellow"}, {"text": "It works!"}],
+   "image": {"type": "check", "kind": "check", "items": ["Q1: Lock twice = deadlock", "Q2: months = line chart", "Q3: append to nil slice works", "prints [1] 1"]},
+   "banner": "Follow CareerWithCode",
+   "note": "How many?\n1, 2 or 3?",
+   "face": "happy", "palette": "orange",
+   "say": "It works! Append makes a new array, and it prints one, length one. A nil map panics, but a nil slice is fine. How many did you get? One, two or three? Follow CareerWithCode!"
+  }
+ ]
+}
