@@ -1,0 +1,128 @@
+1
+00:00:00,250 --> 00:00:01,522
+Bar, line or pie?
+
+2
+00:00:01,742 --> 00:00:03,390
+Same data, three charts!
+
+3
+00:00:03,610 --> 00:00:04,459
+This is Data
+
+4
+00:00:04,459 --> 00:00:05,804
+Analytics, Part 18.
+
+5
+00:00:06,024 --> 00:00:07,103
+Here are app users
+
+6
+00:00:07,103 --> 00:00:08,002
+for six months.
+
+7
+00:00:08,722 --> 00:00:10,062
+A bar chart compares
+
+8
+00:00:10,062 --> 00:00:11,335
+items side by side.
+
+9
+00:00:11,555 --> 00:00:12,898
+June is the tallest
+
+10
+00:00:12,898 --> 00:00:14,383
+bar, with two hundred
+
+11
+00:00:14,383 --> 00:00:15,514
+and sixty users.
+
+12
+00:00:16,234 --> 00:00:17,652
+Months are time, so a
+
+13
+00:00:17,652 --> 00:00:18,936
+line chart is best.
+
+14
+00:00:19,156 --> 00:00:20,538
+It shows the trend: a
+
+15
+00:00:20,538 --> 00:00:21,789
+small dip of ten in
+
+16
+00:00:21,789 --> 00:00:23,566
+March, then up every month.
+
+17
+00:00:24,286 --> 00:00:25,379
+A pie is only for
+
+18
+00:00:25,379 --> 00:00:26,601
+parts of one whole.
+
+19
+00:00:26,821 --> 00:00:28,303
+Mobile sixty, laptop
+
+20
+00:00:28,303 --> 00:00:29,711
+thirty, tablet ten.
+
+21
+00:00:29,931 --> 00:00:30,965
+Together they make
+
+22
+00:00:30,965 --> 00:00:32,114
+one hundred percent.
+
+23
+00:00:32,834 --> 00:00:34,290
+Avoid these mistakes.
+
+24
+00:00:34,510 --> 00:00:35,824
+No pie for months.
+
+25
+00:00:36,044 --> 00:00:37,829
+No pie with ten slices.
+
+26
+00:00:38,049 --> 00:00:38,839
+And no line
+
+27
+00:00:38,839 --> 00:00:40,274
+for unrelated items.
+
+28
+00:00:40,994 --> 00:00:42,649
+Sales of five cities:
+
+29
+00:00:42,649 --> 00:00:43,516
+bar or pie?
+
+30
+00:00:43,736 --> 00:00:45,115
+Pick one in the comments!
+
+31
+00:00:45,335 --> 00:00:47,818
+Follow CareerWithCode for Part 19,
+
+32
+00:00:47,818 --> 00:00:50,229
+your first chart with matplotlib.
+
