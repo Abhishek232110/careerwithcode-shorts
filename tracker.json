@@ -2,7 +2,7 @@
  "_note": "Updated automatically after every post. Edit next_part to jump a series forward/back.",
  "series": {
   "go": {
-   "next_part": 37,
+   "next_part": 38,
    "posted": [
     "Part 1: Hello World and package main",
     "Part 2: Variables: var vs :=",
@@ -39,7 +39,8 @@
     "Part 33: Buffered channels",
     "Part 34: select statement",
     "Part 35: sync.WaitGroup",
-    "Part 36: sync.Mutex"
+    "Part 36: sync.Mutex",
+    "Part 37: Closures"
    ]
   },
   "python": {
@@ -108,26 +109,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-10-29 20:00",
-   "slot": "educational",
-   "title": "Myth: 128 == 128 is always true in Java? Nope! #shorts",
-   "tone": "myth-buster / surprising",
-   "hook_format": "myth-vs-fact",
-   "style": "cwc-poster",
-   "video": "2026-10-29_2000_educational-java-integer-cache-128.mp4",
-   "status": "posted: YouTube TA0AiuSyZ4A (UCZ6m5Lh_vmFjOLL_RAHNTxw), Facebook 2952433901757991 (page 926523670552408); instagram skipped"
-  },
-  {
-   "date": "2026-10-30 10:00",
-   "slot": "go",
-   "title": "b बदला तो a क्यों बदला? Go Slicing | Go Part 17 #shorts",
-   "tone": "friendly teacher",
-   "hook_format": "question",
-   "style": "cwc-poster",
-   "video": "2026-10-30_1000_go-p17-slicing-a-slice.mp4",
-   "status": "posted: YouTube T52JFhPs8QM (UCZ6m5Lh_vmFjOLL_RAHNTxw), Facebook 1116935841079096 (page 926523670552408); instagram skipped"
-  },
   {
    "date": "2026-10-30 20:00",
    "slot": "educational",
@@ -1535,6 +1516,20 @@
    "facebook": "2057550384918616",
    "instagram": "skipped",
    "first_comments": "youtube: UgzjD4WTewfRux5MUql4AaABAg; fb first comment: no Zapier action"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "go",
+   "title": "Go Part 37: Closures #shorts",
+   "tone": "Friendly teacher",
+   "hook_format": "quiz",
+   "video": "2026-12-04_2130_go-p37-closures.mp4",
+   "status": "posted",
+   "youtube_id": "VCF8ImyqBU4",
+   "facebook_id": "4517030275235286",
+   "yt_first_comment": "UgzVfiJJ9_USnOdGZF94AaABAg",
+   "fb_first_comment": "no Zapier action",
+   "posted_ist": "21:30"
   }
  ],
  "inspiring": {

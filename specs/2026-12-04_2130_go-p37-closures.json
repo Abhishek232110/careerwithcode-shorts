@@ -1,0 +1,60 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 1,
+ "title_yt": "Go Part 37: Closures #shorts",
+ "scenes": [
+  {
+   "title": [{"text": "1 1 1 or 1 2 3?", "box": "red"}, {"text": "Go Part 37", "box": "yellow"}],
+   "image": {"type": "code", "file": "main.go", "lines": [
+     "next := counter()",
+     "fmt.Println(next())",
+     "fmt.Println(next())",
+     "fmt.Println(next())"], "highlight": [0], "output": ["1", "2", "3"]},
+   "face": "thinking", "palette": "blue",
+   "say": "One one one, or one two three? This is Go Part 37, closures. We call next three times, and it prints one, two, three."
+  },
+  {
+   "title": [{"text": "The closure", "box": "yellow"}, {"text": "func in a func"}],
+   "image": {"type": "code", "file": "main.go", "lines": [
+     "func counter() func() int {",
+     "    count := 0",
+     "    return func() int {",
+     "        count++",
+     "        return count",
+     "    }",
+     "}"], "highlight": [1, 3]},
+   "face": "happy", "palette": "purple",
+   "say": "Counter returns a function. That inner function uses count from outside. A function that keeps outside variables is a closure."
+  },
+  {
+   "title": [{"text": "It remembers", "box": "yellow"}, {"text": "count lives on"}],
+   "image": {"type": "refs", "names": ["next"], "boxes": [["3"]], "links": [[0, 0]], "label": "next keeps count"},
+   "face": "happy", "palette": "orange",
+   "say": "Counter has finished, but count does not die. Next still holds it, so every call adds one to the same count."
+  },
+  {
+   "title": [{"text": "New call,", "box": "red"}, {"text": "new count"}],
+   "image": {"type": "code", "file": "main.go", "lines": [
+     "next := counter()",
+     "next(); next(); next()",
+     "other := counter()",
+     "fmt.Println(other())"], "highlight": [2], "output": ["1"]},
+   "face": "thinking", "palette": "blue",
+   "say": "Call counter again, and you get a brand new count. So other starts again and prints one."
+  },
+  {
+   "title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 37", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check", "items": [
+     "a func can return a func",
+     "inner func keeps outer vars",
+     "each call = its own copy",
+     "great for counters, IDs"]},
+   "banner": "Next: Part 38 - Generics",
+   "note": "next() prints 4 next?\nYes or No? Pick 1!",
+   "face": "happy", "palette": "orange",
+   "say": "Next is Part 38, generics. Quick one: will the next call print four? Yes or no? Pick one! Follow CareerWithCode."
+  }
+ ]
+}
