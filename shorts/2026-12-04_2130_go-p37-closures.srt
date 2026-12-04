@@ -1,0 +1,108 @@
+1
+00:00:00,250 --> 00:00:01,285
+One one one, or
+
+2
+00:00:01,285 --> 00:00:02,252
+one two three?
+
+3
+00:00:02,472 --> 00:00:03,291
+This is Go
+
+4
+00:00:03,291 --> 00:00:04,766
+Part 37, closures.
+
+5
+00:00:04,986 --> 00:00:06,051
+We call next three
+
+6
+00:00:06,051 --> 00:00:07,235
+times, and it prints
+
+7
+00:00:07,235 --> 00:00:08,182
+one, two, three.
+
+8
+00:00:08,902 --> 00:00:10,544
+Counter returns a function.
+
+9
+00:00:10,764 --> 00:00:12,095
+That inner function uses
+
+10
+00:00:12,095 --> 00:00:13,149
+count from outside.
+
+11
+00:00:13,369 --> 00:00:15,147
+A function that keeps outside
+
+12
+00:00:15,147 --> 00:00:16,557
+variables is a closure.
+
+13
+00:00:17,277 --> 00:00:18,710
+Counter has finished, but
+
+14
+00:00:18,710 --> 00:00:19,798
+count does not die.
+
+15
+00:00:20,018 --> 00:00:21,525
+Next still holds it, so
+
+16
+00:00:21,525 --> 00:00:22,966
+every call adds one to
+
+17
+00:00:22,966 --> 00:00:23,948
+the same count.
+
+18
+00:00:24,668 --> 00:00:26,310
+Call counter again, and you
+
+19
+00:00:26,310 --> 00:00:27,648
+get a brand new count.
+
+20
+00:00:27,868 --> 00:00:29,165
+So other starts again
+
+21
+00:00:29,165 --> 00:00:30,092
+and prints one.
+
+22
+00:00:30,812 --> 00:00:33,047
+Next is Part 38, generics.
+
+23
+00:00:33,267 --> 00:00:34,273
+Quick one: will the
+
+24
+00:00:34,273 --> 00:00:35,384
+next call print four?
+
+25
+00:00:35,604 --> 00:00:36,577
+Yes or no?
+
+26
+00:00:36,797 --> 00:00:37,476
+Pick one!
+
+27
+00:00:37,696 --> 00:00:39,200
+Follow CareerWithCode.
+
