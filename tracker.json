@@ -52,7 +52,7 @@
    ]
   },
   "data_analytics": {
-   "next_part": 18,
+   "next_part": 19,
    "posted": [
     "Part 1: What is Data Analytics? (the 4 steps)",
     "Part 2: Types of data: numbers, text, dates, categories",
@@ -70,7 +70,8 @@
     "Part 14: pandas: filtering rows",
     "Part 15: pandas: groupby",
     "Part 16: Handling missing values",
-    "Part 17: Choosing the right chart"
+    "Part 17: Choosing the right chart",
+    "Part 18: Bar vs line vs pie"
    ]
   }
  },
@@ -109,16 +110,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-10-30 20:00",
-   "slot": "educational",
-   "title": "Why does list.sort() give None in Python? #shorts",
-   "tone": "myth-buster / surprising",
-   "hook_format": "question",
-   "style": "cwc-story",
-   "video": "2026-10-30_2000_educational-python-list-sort-returns-none.mp4",
-   "status": "posted: YouTube AUii3SygnRw (UCZ6m5Lh_vmFjOLL_RAHNTxw), Facebook photo 122128957245255823 / post 926523670552408_122128957269255823 (page 926523670552408); instagram skipped; media hosted on branch claude/shorts-2026-10-30-2000 (push to main rejected)"
-  },
   {
    "date": "2026-10-31 10:00",
    "slot": "go",
@@ -1530,6 +1521,22 @@
    "yt_first_comment": "UgzVfiJJ9_USnOdGZF94AaABAg",
    "fb_first_comment": "no Zapier action",
    "posted_ist": "21:30"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "data_analytics",
+   "title": "Data Analytics Part 18: Bar vs Line vs Pie #shorts",
+   "tone": "Playful & relatable",
+   "hook_format": "comparison",
+   "video": "2026-12-04_2200_data_analytics-p18-bar-vs-line-vs-pie.mp4",
+   "spec": "specs/2026-12-04_2200_data_analytics-p18-bar-vs-line-vs-pie.json",
+   "duration_s": 50.7,
+   "status": "posted",
+   "youtube_id": "-6hENvzqhCg",
+   "facebook_id": "3185883108275164",
+   "yt_first_comment": "UgxWMWCLmvmmqv97txV4AaABAg",
+   "fb_first_comment": "no Zapier action",
+   "posted_ist": "22:00"
   }
  ],
  "inspiring": {
