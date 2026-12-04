@@ -1521,6 +1521,20 @@
    "facebook": "1620155893490203",
    "instagram": "skipped",
    "first_comments": "youtube: UgxkJMziobnvAOs-Bn14AaABAg; fb first comment: no Zapier action"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "morning-qa",
+   "time": "09:00",
+   "title": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+   "video": "2026-12-04_0900_morning-qa-mutex-chart-nilslice.mp4",
+   "spec": "specs/2026-12-04_0900_morning-qa-mutex-chart-nilslice.json",
+   "duration_s": 54.1,
+   "status": "posted 09:00 IST",
+   "youtube": "_csjvuUukd8",
+   "facebook": "2057550384918616",
+   "instagram": "skipped",
+   "first_comments": "youtube: UgzjD4WTewfRux5MUql4AaABAg; fb first comment: no Zapier action"
   }
  ],
  "inspiring": {
@@ -1711,6 +1725,13 @@
     "da_part": "Part 16: Handling missing values",
     "interview": "DELETE vs TRUNCATE: which can use WHERE?",
     "status": "posted YouTube + Facebook 09:00 IST"
+   },
+   {
+    "date": "2026-12-04",
+    "go_part": "Part 36: sync.Mutex",
+    "da_part": "Part 17: Choosing the right chart",
+    "interview": "Append to a nil slice in Go: works or panic?",
+    "status": "posted YouTube + Facebook 09:00 IST"
    }
   ],
   "interview_asked": [
@@ -1739,7 +1760,8 @@
    "Go map loop: is the order fixed or random?",
    "SQL BETWEEN 10 AND 20: are both ends included?",
    "len(\"café\") in Go: bytes or letters?",
-   "DELETE vs TRUNCATE: which can use WHERE?"
+   "DELETE vs TRUNCATE: which can use WHERE?",
+   "Append to a nil slice in Go: works or panic?"
   ]
  }
 }
