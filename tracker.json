@@ -1537,6 +1537,20 @@
    "yt_first_comment": "UgxWMWCLmvmmqv97txV4AaABAg",
    "fb_first_comment": "no Zapier action",
    "posted_ist": "22:00"
+  },
+  {
+   "date": "2026-12-05",
+   "time": "09:00",
+   "slot": "morning-qa",
+   "title": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+   "video": "shorts/2026-12-05_0900_morning-qa-closure-pie-sqlorder.mp4",
+   "spec": "specs/2026-12-05_0900_morning-qa-closure-pie-sqlorder.json",
+   "hook_format": "quiz",
+   "youtube_id": "uz9rzrXKWJg",
+   "facebook_id": "1196121299821871",
+   "yt_first_comment": "UgxkRTgsw5V4g2KOA6V4AaABAg",
+   "fb_first_comment": "no Zapier action",
+   "length_s": 56.3
   }
  ],
  "inspiring": {
@@ -1734,6 +1748,13 @@
     "da_part": "Part 17: Choosing the right chart",
     "interview": "Append to a nil slice in Go: works or panic?",
     "status": "posted YouTube + Facebook 09:00 IST"
+   },
+   {
+    "date": "2026-12-05",
+    "go_part": "Part 37: Closures",
+    "da_part": "Part 18: Bar vs line vs pie",
+    "interview": "SQL query order: SELECT or WHERE first?",
+    "status": "posted YouTube + Facebook 09:00 IST"
    }
   ],
   "interview_asked": [
@@ -1763,7 +1784,8 @@
    "SQL BETWEEN 10 AND 20: are both ends included?",
    "len(\"café\") in Go: bytes or letters?",
    "DELETE vs TRUNCATE: which can use WHERE?",
-   "Append to a nil slice in Go: works or panic?"
+   "Append to a nil slice in Go: works or panic?",
+   "SQL query order: SELECT or WHERE first?"
   ]
  }
 }

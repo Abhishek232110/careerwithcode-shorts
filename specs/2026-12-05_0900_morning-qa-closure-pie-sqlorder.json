@@ -1,0 +1,63 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 1,
+ "title_yt": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+ "scenes": [
+  {
+   "title": [{"text": "3 questions", "box": "red"}, {"text": "Get all 3?"}, {"text": "Morning Quiz", "box": "yellow"}],
+   "image": {"type": "check", "kind": "steps", "items": ["Go: closures", "Data: bar, line or pie", "Interview: SQL order"]},
+   "face": "happy", "palette": "orange",
+   "say": "Three questions. Can you get all three? Morning quiz!"
+  },
+  {
+   "title": [{"text": "Q1 Go", "box": "yellow"}, {"text": "What prints?"}],
+   "image": {"type": "code", "file": "main.go", "lines": [
+     "a := counter()",
+     "b := counter()",
+     "a()",
+     "a()",
+     "fmt.Println(a(), b())"], "highlight": [4]},
+   "face": "thinking", "palette": "blue",
+   "say": "Question one. Counter returns a closure that adds one each call. We call a three times and b once. What prints? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 1", "box": "yellow"}, {"text": "3 1"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["$ go run main.go"], "output": ["3 1"]},
+   "face": "happy", "palette": "purple",
+   "say": "Three, one! Each call to counter makes its own count. So a reaches three, but b starts fresh at one."
+  },
+  {
+   "title": [{"text": "Q2 Data", "box": "yellow"}, {"text": "Which chart?"}],
+   "image": {"type": "table", "file": "devices.csv", "cols": ["device", "share %"],
+    "rows": [["Mobile","55"],["Laptop","35"],["Tablet","10"],["Total","100"]]},
+   "face": "thinking", "palette": "orange",
+   "say": "Question two. Users by device, and the shares add up to one hundred percent. Bar, line or pie? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 2", "box": "yellow"}, {"text": "Pie chart"}],
+   "image": {"type": "flow", "steps": [["Parts of 100%?", "use a pie"], ["Compare items?", "use a bar chart"], ["Change over time?", "use a line chart"]]},
+   "face": "happy", "palette": "blue",
+   "say": "A pie! Three slices that make one whole is exactly what a pie is for. Just keep it to a few slices."
+  },
+  {
+   "title": [{"text": "Q3 Interview", "box": "red"}, {"text": "Which runs first?"}],
+   "image": {"type": "code", "file": "query.sql", "lines": [
+     "SELECT name, salary",
+     "FROM employees",
+     "WHERE salary > 50000",
+     "ORDER BY salary;"], "highlight": [0, 2]},
+   "face": "thinking", "palette": "purple",
+   "say": "Interview question. In this SQL query, which runs first, SELECT or WHERE? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 3", "box": "yellow"}, {"text": "WHERE first!"}],
+   "image": {"type": "check", "kind": "check", "items": ["Q1: a() a() a(), b() = 3 1", "Q2: parts of 100% = pie", "Q3: FROM, WHERE, then SELECT", "ORDER BY runs last"]},
+   "banner": "Follow CareerWithCode",
+   "note": "How many?\n1, 2 or 3?",
+   "face": "happy", "palette": "orange",
+   "say": "WHERE runs first! SQL reads FROM, then filters with WHERE, then picks columns with SELECT. How many did you get? One, two or three? Follow CareerWithCode!"
+  }
+ ]
+}
