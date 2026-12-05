@@ -2,7 +2,7 @@
  "_note": "Updated automatically after every post. Edit next_part to jump a series forward/back.",
  "series": {
   "go": {
-   "next_part": 38,
+   "next_part": 39,
    "posted": [
     "Part 1: Hello World and package main",
     "Part 2: Variables: var vs :=",
@@ -40,7 +40,8 @@
     "Part 34: select statement",
     "Part 35: sync.WaitGroup",
     "Part 36: sync.Mutex",
-    "Part 37: Closures"
+    "Part 37: Closures",
+    "Part 38: Generics basics"
    ]
   },
   "python": {
@@ -110,26 +111,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-10-31 10:00",
-   "slot": "go",
-   "title": "delete के बाद Map क्या देगा? Go Maps | Go Part 18 #shorts",
-   "tone": "friendly teacher",
-   "hook_format": "quiz",
-   "style": "cwc-story",
-   "video": "2026-10-31_1000_go-p18-maps-create-read-delete.mp4",
-   "status": "posted: YouTube a7xFoCDSntA (UCZ6m5Lh_vmFjOLL_RAHNTxw), Facebook photo 926523670552408_122129007957255823 (page 926523670552408); instagram skipped"
-  },
-  {
-   "date": "2026-10-31 20:00",
-   "slot": "educational",
-   "title": "Myth: rstrip('.py') removes .py in Python? Nope! #shorts",
-   "tone": "myth-buster / surprising",
-   "hook_format": "myth-vs-fact",
-   "style": "cwc-story",
-   "video": "2026-10-31_2000_educational-python-rstrip-removes-characters.mp4",
-   "status": "posted: YouTube pQNRirpRI_c (UCZ6m5Lh_vmFjOLL_RAHNTxw), Facebook photo 122129049129255823 / post 926523670552408_122129049153255823 (page 926523670552408); instagram skipped"
-  },
   {
    "date": "2026-11-01 10:00",
    "slot": "go",
@@ -1551,6 +1532,20 @@
    "yt_first_comment": "UgxkRTgsw5V4g2KOA6V4AaABAg",
    "fb_first_comment": "no Zapier action",
    "length_s": 56.3
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "go",
+   "title": "Go Part 38: Generics basics #shorts",
+   "tone": "Friendly teacher",
+   "hook_format": "question",
+   "video": "2026-12-05_2130_go-p38-generics-basics.mp4",
+   "status": "posted",
+   "youtube_id": "ZD6JIBZhHWU",
+   "facebook_id": "2053244475539723",
+   "yt_first_comment": "Ugy3S-3AwqN6JO-kwBN4AaABAg",
+   "fb_first_comment": "no Zapier action",
+   "posted_ist": "21:30"
   }
  ],
  "inspiring": {
