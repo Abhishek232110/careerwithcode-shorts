@@ -1,0 +1,112 @@
+1
+00:00:00,250 --> 00:00:01,279
+A real chart in
+
+2
+00:00:01,279 --> 00:00:02,788
+seven lines of Python?
+
+3
+00:00:03,008 --> 00:00:03,621
+Yes!
+
+4
+00:00:03,841 --> 00:00:04,765
+This is Data
+
+5
+00:00:04,765 --> 00:00:06,227
+Analytics, Part 19.
+
+6
+00:00:06,447 --> 00:00:07,238
+Here are sales
+
+7
+00:00:07,238 --> 00:00:08,143
+for four months.
+
+8
+00:00:08,863 --> 00:00:10,135
+The plan is simple.
+
+9
+00:00:10,355 --> 00:00:11,918
+Import pyplot, make two
+
+10
+00:00:11,918 --> 00:00:13,346
+lists, draw the bars,
+
+11
+00:00:13,346 --> 00:00:14,433
+then add a title
+
+12
+00:00:14,433 --> 00:00:15,860
+and save the picture.
+
+13
+00:00:16,580 --> 00:00:18,859
+Import matplotlib dot pyplot
+
+14
+00:00:18,859 --> 00:00:19,592
+as p l t.
+
+15
+00:00:19,812 --> 00:00:20,936
+Then p l t dot
+
+16
+00:00:20,936 --> 00:00:23,105
+bar, with months and sales.
+
+17
+00:00:23,325 --> 00:00:24,925
+Add a title, and save
+
+18
+00:00:24,925 --> 00:00:26,449
+it as sales dot png.
+
+19
+00:00:27,169 --> 00:00:28,471
+And here is your chart!
+
+20
+00:00:28,691 --> 00:00:30,126
+April is the tallest
+
+21
+00:00:30,126 --> 00:00:31,848
+bar, with seventy sales.
+
+22
+00:00:32,068 --> 00:00:33,335
+March is the lowest,
+
+23
+00:00:33,335 --> 00:00:34,412
+with thirty five.
+
+24
+00:00:35,132 --> 00:00:36,520
+For sales over twelve
+
+25
+00:00:36,520 --> 00:00:37,843
+months, bar or line?
+
+26
+00:00:38,063 --> 00:00:39,442
+Pick one in the comments!
+
+27
+00:00:39,662 --> 00:00:41,959
+Follow CareerWithCode for Part
+
+28
+00:00:41,959 --> 00:00:43,644
+20, spotting outliers.
+
