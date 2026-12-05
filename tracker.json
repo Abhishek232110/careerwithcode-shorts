@@ -53,7 +53,7 @@
    ]
   },
   "data_analytics": {
-   "next_part": 19,
+   "next_part": 20,
    "posted": [
     "Part 1: What is Data Analytics? (the 4 steps)",
     "Part 2: Types of data: numbers, text, dates, categories",
@@ -72,7 +72,8 @@
     "Part 15: pandas: groupby",
     "Part 16: Handling missing values",
     "Part 17: Choosing the right chart",
-    "Part 18: Bar vs line vs pie"
+    "Part 18: Bar vs line vs pie",
+    "Part 19: Your first chart with matplotlib"
    ]
   }
  },
@@ -111,16 +112,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-11-01 10:00",
-   "slot": "go",
-   "title": "Map से 0 मिला, key है या नहीं? Go Comma ok | Go Part 19 #shorts",
-   "tone": "friendly teacher",
-   "hook_format": "question",
-   "style": "cwc-story",
-   "video": "2026-11-01_1000_go-p19-map-comma-ok.mp4",
-   "status": "posted: YouTube dmy5InVoeBE (UCZ6m5Lh_vmFjOLL_RAHNTxw), Facebook photo 926523670552408_122129131383255823 (page 926523670552408); instagram skipped"
-  },
   {
    "date": "2026-11-01 13:20",
    "slot": "data_analytics",
@@ -1546,6 +1537,22 @@
    "yt_first_comment": "Ugy3S-3AwqN6JO-kwBN4AaABAg",
    "fb_first_comment": "no Zapier action",
    "posted_ist": "21:30"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "data_analytics",
+   "title": "Data Analytics Part 19: Your First Chart with matplotlib #shorts",
+   "tone": "Playful & relatable",
+   "hook_format": "bold-claim",
+   "video": "2026-12-05_2200_data_analytics-p19-your-first-chart-with-matplotlib.mp4",
+   "spec": "specs/2026-12-05_2200_data_analytics-p19-your-first-chart-with-matplotlib.json",
+   "duration_s": 44.1,
+   "status": "posted",
+   "youtube_id": "y8wieubMjq0",
+   "facebook_id": "30074056545616481",
+   "yt_first_comment": "UgzN8UyMmYhlLUiPbSh4AaABAg",
+   "fb_first_comment": "no Zapier action",
+   "posted_ist": "22:00"
   }
  ],
  "inspiring": {

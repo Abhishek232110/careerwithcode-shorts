@@ -1,0 +1,30 @@
+{
+ "voice": "am_michael", "speed": 1.0, "theme": "light", "still_scene": 3,
+ "scenes": [
+  {"title": [{"text": "A chart in 7 lines?", "box": "red"}, {"text": "yes, really!"}, {"text": "Data Analytics 19", "box": "yellow"}],
+   "image": {"type": "table", "file": "sales.csv", "cols": ["month", "sales"],
+             "rows": [["Jan", "40"], ["Feb", "55"], ["Mar", "35"], ["Apr", "70"]]},
+   "face": "happy", "palette": "blue",
+   "say": "A real chart in seven lines of Python? Yes! This is Data Analytics, Part 19. Here are sales for four months."},
+  {"title": [{"text": "Step by step", "box": "yellow"}],
+   "image": {"type": "flow", "steps": [["Import", "pyplot as plt"], ["Two lists", "months, sales"], ["Draw bars", "plt.bar(x, y)"], ["Title + save", "sales.png"]]},
+   "face": "thinking", "palette": "orange",
+   "say": "The plan is simple. Import pyplot, make two lists, draw the bars, then add a title and save the picture."},
+  {"title": [{"text": "The code", "box": "yellow"}, {"text": "matplotlib"}],
+   "image": {"type": "code", "file": "chart.py",
+             "lines": ["import matplotlib.pyplot as plt", "months = [\"Jan\", \"Feb\", \"Mar\", \"Apr\"]", "sales = [40, 55, 35, 70]", "plt.bar(months, sales)", "plt.title(\"Sales\")", "plt.savefig(\"sales.png\")", "print(\"Saved sales.png\")"],
+             "highlight": [3], "output": ["Saved sales.png"]},
+   "face": "happy", "palette": "purple",
+   "say": "Import matplotlib dot pyplot as p l t. Then p l t dot bar, with months and sales. Add a title, and save it as sales dot png."},
+  {"title": [{"text": "The result!", "box": "yellow"}],
+   "image": {"type": "chart", "title": "Sales", "highlight": 3,
+             "bars": [["Jan", 40], ["Feb", 55], ["Mar", 35], ["Apr", 70]]},
+   "face": "happy", "palette": "blue",
+   "say": "And here is your chart! April is the tallest bar, with seventy sales. March is the lowest, with thirty five."},
+  {"title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 19", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check", "items": ["import pyplot as plt", "plt.bar(x, y)", "plt.title + savefig"]},
+   "banner": "Next: Part 20 - Spotting outliers", "note": "Bar or line?\nPick 1!",
+   "face": "happy", "palette": "orange",
+   "say": "For sales over twelve months, bar or line? Pick one in the comments! Follow CareerWithCode for Part 20, spotting outliers."}
+ ]
+}
