@@ -2,7 +2,7 @@
  "_note": "Updated automatically after every post. Edit next_part to jump a series forward/back.",
  "series": {
   "go": {
-   "next_part": 39,
+   "next_part": 40,
    "posted": [
     "Part 1: Hello World and package main",
     "Part 2: Variables: var vs :=",
@@ -41,7 +41,8 @@
     "Part 35: sync.WaitGroup",
     "Part 36: sync.Mutex",
     "Part 37: Closures",
-    "Part 38: Generics basics"
+    "Part 38: Generics basics",
+    "Part 39: strings package tricks"
    ]
   },
   "python": {
@@ -112,25 +113,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-11-01 13:20",
-   "slot": "data_analytics",
-   "title": "Data Analytics Part 1: What is Data Analytics? (4 steps) #shorts",
-   "tone": "friendly teacher",
-   "hook_format": "question",
-   "video": "2026-11-01_1330_data_analytics-p01-what-is-data-analytics.mp4",
-   "status": "published: yt D9tIvyqB-mg, fb photo 926523670552408_122129140605255823"
-  },
-  {
-   "date": "2026-11-01 20:00",
-   "slot": "go",
-   "title": "Go Part 20: Structs #shorts",
-   "tone": "friendly teacher",
-   "hook_format": "question",
-   "style": "cwc-explainer",
-   "video": "2026-11-01_2000_go-p20-structs.mp4",
-   "status": "posted: YouTube M80-tDaQlZc (UCZ6m5Lh_vmFjOLL_RAHNTxw), Facebook photo 926523670552408_122129164659255823 (page 926523670552408); instagram skipped"
-  },
   {
    "date": "2026-11-01",
    "slot": "data_analytics",
@@ -1566,6 +1548,20 @@
    "yt_first_comment": "Ugx1wWFKLVyxKrMIZDV4AaABAg",
    "fb_first_comment": "no Zapier action",
    "duration_s": 50.5
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "go",
+   "title": "Go Part 39: strings package tricks #shorts",
+   "tone": "Friendly teacher",
+   "hook_format": "bold-claim",
+   "video": "2026-12-06_2130_go-p39-strings-tricks.mp4",
+   "status": "posted",
+   "youtube_id": "MjyWTo4Jvgo",
+   "facebook_id": "1026917257140086",
+   "yt_first_comment": "UgxWahyb0rSbPw4sjkF4AaABAg",
+   "fb_first_comment": "no Zapier action",
+   "posted_ist": "21:30"
   }
  ],
  "inspiring": {

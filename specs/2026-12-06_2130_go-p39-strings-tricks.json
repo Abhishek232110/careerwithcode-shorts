@@ -1,0 +1,162 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 1,
+ "title_yt": "Go Part 39: strings package tricks #shorts",
+ "scenes": [
+  {
+   "title": [
+    {
+     "text": "Stop looping strings!",
+     "box": "red"
+    },
+    {
+     "text": "Go Part 39",
+     "box": "yellow"
+    }
+   ],
+   "image": {
+    "type": "code",
+    "file": "main.go",
+    "lines": [
+     "import \"strings\"",
+     "",
+     "s := \"go is fun\"",
+     "strings.Contains(s, \"fun\")",
+     "strings.ToUpper(s)"
+    ],
+    "highlight": [
+     3,
+     4
+    ],
+    "output": [
+     "true",
+     "GO IS FUN"
+    ]
+   },
+   "face": "worried",
+   "palette": "blue",
+   "say": "Stop looping over strings by hand! This is Go Part 39, the strings package. Contains finds a word. To upper makes it shout."
+  },
+  {
+   "title": [
+    {
+     "text": "Split & Join",
+     "box": "yellow"
+    },
+    {
+     "text": "cut and glue"
+    }
+   ],
+   "image": {
+    "type": "code",
+    "file": "main.go",
+    "lines": [
+     "s := \"go is fun\"",
+     "strings.Split(s, \" \")",
+     "",
+     "p := []string{\"a\", \"b\", \"c\"}",
+     "strings.Join(p, \"-\")"
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "output": [
+     "[go is fun]",
+     "a-b-c"
+    ]
+   },
+   "face": "happy",
+   "palette": "purple",
+   "say": "Split cuts a string into a slice at every space. Join glues a slice back together, here with a dash."
+  },
+  {
+   "title": [
+    {
+     "text": "Clean it up",
+     "box": "yellow"
+    },
+    {
+     "text": "Trim & Fields"
+    }
+   ],
+   "image": {
+    "type": "code",
+    "file": "main.go",
+    "lines": [
+     "strings.TrimSpace(\"  hi  \")",
+     "f := strings.Fields(\"  go   is  fun \")",
+     "len(f)"
+    ],
+    "highlight": [
+     1
+    ],
+    "output": [
+     "hi",
+     "3"
+    ]
+   },
+   "face": "thinking",
+   "palette": "orange",
+   "say": "Trim space removes spaces at both ends. Fields splits on any amount of spaces, so messy input still gives three words."
+  },
+  {
+   "title": [
+    {
+     "text": "Replace vs",
+     "box": "red"
+    },
+    {
+     "text": "ReplaceAll"
+    }
+   ],
+   "image": {
+    "type": "code",
+    "file": "main.go",
+    "lines": [
+     "strings.Replace(\"aaa\", \"a\", \"b\", 1)",
+     "strings.ReplaceAll(\"aaa\", \"a\", \"b\")"
+    ],
+    "highlight": [
+     0
+    ],
+    "output": [
+     "baa",
+     "bbb"
+    ]
+   },
+   "face": "happy",
+   "palette": "blue",
+   "say": "Replace with one changes only the first match. Replace all changes every match."
+  },
+  {
+   "title": [
+    {
+     "text": "Recap",
+     "box": "yellow"
+    },
+    {
+     "text": "Part 39",
+     "color": "yellow"
+    }
+   ],
+   "image": {
+    "type": "check",
+    "kind": "check",
+    "items": [
+     "Contains / ToUpper",
+     "Split and Join",
+     "TrimSpace and Fields",
+     "Replace vs ReplaceAll"
+    ]
+   },
+   "banner": "Next: Part 40 - go mod init",
+   "note": "Repeat(\"ab\", 3)\n3 or 6 letters? Pick 1!",
+   "face": "happy",
+   "palette": "orange",
+   "say": "Next is Part 40, Go modules. Quick one: repeat a b, three times. Three letters or six? Pick one! Follow CareerWithCode."
+  }
+ ]
+}
