@@ -1553,6 +1553,19 @@
    "yt_first_comment": "UgzN8UyMmYhlLUiPbSh4AaABAg",
    "fb_first_comment": "no Zapier action",
    "posted_ist": "22:00"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "09:00",
+   "slot": "morning-qa",
+   "title": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+   "video": "shorts/2026-12-06_0900_morning-qa-generics-plot-gostring.mp4",
+   "spec": "specs/2026-12-06_0900_morning-qa-generics-plot-gostring.json",
+   "youtube_id": "r94P3cs-Qm4",
+   "facebook_id": "1197792752715336",
+   "yt_first_comment": "Ugx1wWFKLVyxKrMIZDV4AaABAg",
+   "fb_first_comment": "no Zapier action",
+   "duration_s": 50.5
   }
  ],
  "inspiring": {
@@ -1757,6 +1770,13 @@
     "da_part": "Part 18: Bar vs line vs pie",
     "interview": "SQL query order: SELECT or WHERE first?",
     "status": "posted YouTube + Facebook 09:00 IST"
+   },
+   {
+    "date": "2026-12-06",
+    "go_part": "Part 38: Generics basics",
+    "da_part": "Part 19: Your first chart with matplotlib",
+    "interview": "Change a letter of a Go string (s[0] = 'N'): works or error?",
+    "status": "posted YouTube + Facebook 09:00 IST"
    }
   ],
   "interview_asked": [
@@ -1787,7 +1807,8 @@
    "len(\"café\") in Go: bytes or letters?",
    "DELETE vs TRUNCATE: which can use WHERE?",
    "Append to a nil slice in Go: works or panic?",
-   "SQL query order: SELECT or WHERE first?"
+   "SQL query order: SELECT or WHERE first?",
+   "Change a letter of a Go string (s[0] = 'N'): works or error?"
   ]
  }
 }

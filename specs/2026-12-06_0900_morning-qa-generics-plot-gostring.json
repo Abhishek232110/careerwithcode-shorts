@@ -1,0 +1,201 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 1,
+ "title_yt": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+ "scenes": [
+  {
+   "title": [
+    {
+     "text": "3 questions",
+     "box": "red"
+    },
+    {
+     "text": "Get all 3?"
+    },
+    {
+     "text": "Morning Quiz",
+     "box": "yellow"
+    }
+   ],
+   "image": {
+    "type": "check",
+    "kind": "steps",
+    "items": [
+     "Go: generics",
+     "Data: first matplotlib chart",
+     "Interview: Go strings"
+    ]
+   },
+   "face": "happy",
+   "palette": "orange",
+   "say": "Three questions. Can you get all three? Morning quiz!"
+  },
+  {
+   "title": [
+    {
+     "text": "Q1 Go",
+     "box": "yellow"
+    },
+    {
+     "text": "Works or error?"
+    }
+   ],
+   "image": {
+    "type": "code",
+    "file": "main.go",
+    "lines": [
+     "type Number interface {",
+     "    int | float64",
+     "}",
+     "func Max[T Number](a, b T) T",
+     "Max(3, 8)",
+     "Max(\"cat\", \"dog\")"
+    ],
+    "highlight": [
+     5
+    ]
+   },
+   "face": "thinking",
+   "palette": "blue",
+   "say": "Question one. T must be a Number, an int or a float. Max of cat and dog. Works or error? Pause and answer."
+  },
+  {
+   "title": [
+    {
+     "text": "Answer 1",
+     "box": "yellow"
+    },
+    {
+     "text": "Error!"
+    }
+   ],
+   "image": {
+    "type": "code",
+    "file": "terminal",
+    "lines": [
+     "$ go run main.go"
+    ],
+    "output": [
+     "string does not satisfy",
+     "Number"
+    ]
+   },
+   "face": "happy",
+   "palette": "purple",
+   "say": "Error! A string is not a Number, so Go stops it before the program runs."
+  },
+  {
+   "title": [
+    {
+     "text": "Q2 Data",
+     "box": "yellow"
+    },
+    {
+     "text": "Bar or line?"
+    }
+   ],
+   "image": {
+    "type": "code",
+    "file": "chart.py",
+    "lines": [
+     "import matplotlib.pyplot as plt",
+     "months = [\"Jan\", \"Feb\", \"Mar\"]",
+     "sales = [40, 55, 35]",
+     "plt.plot(months, sales)",
+     "plt.savefig(\"sales.png\")"
+    ],
+    "highlight": [
+     3
+    ]
+   },
+   "face": "thinking",
+   "palette": "orange",
+   "say": "Question two. This code calls p l t dot plot. Bar chart or line chart? Pause and answer."
+  },
+  {
+   "title": [
+    {
+     "text": "Answer 2",
+     "box": "yellow"
+    },
+    {
+     "text": "Line chart"
+    }
+   ],
+   "image": {
+    "type": "flow",
+    "steps": [
+     [
+      "plt.plot(x, y)",
+      "line chart"
+     ],
+     [
+      "plt.bar(x, y)",
+      "bar chart"
+     ],
+     [
+      "plt.pie(values)",
+      "pie chart"
+     ]
+    ]
+   },
+   "face": "happy",
+   "palette": "blue",
+   "say": "A line! Plot joins the points with a line. For bars, use p l t dot bar."
+  },
+  {
+   "title": [
+    {
+     "text": "Q3 Interview",
+     "box": "red"
+    },
+    {
+     "text": "Works or error?"
+    }
+   ],
+   "image": {
+    "type": "code",
+    "file": "main.go",
+    "lines": [
+     "s := \"Go\"",
+     "s[0] = 'N'",
+     "fmt.Println(s)"
+    ],
+    "highlight": [
+     1
+    ]
+   },
+   "face": "thinking",
+   "palette": "purple",
+   "say": "Interview question. Can you change one letter of a Go string like this? Works or error? Pause and answer."
+  },
+  {
+   "title": [
+    {
+     "text": "Answer 3",
+     "box": "yellow"
+    },
+    {
+     "text": "Error!"
+    }
+   ],
+   "image": {
+    "type": "check",
+    "kind": "check",
+    "items": [
+     "Q1: Max(\"cat\", \"dog\") = error",
+     "Q2: plt.plot = line chart",
+     "Q3: Go strings can't change",
+     "Fix: []byte(s), then edit"
+    ]
+   },
+   "banner": "Follow CareerWithCode",
+   "note": "How many?\n1, 2 or 3?",
+   "face": "happy",
+   "palette": "orange",
+   "say": "Error! Go strings are immutable. Copy it to a byte slice and edit that. How many did you get? One, two or three? Follow CareerWithCode!"
+  }
+ ]
+}
