@@ -1,0 +1,132 @@
+1
+00:00:00,250 --> 00:00:01,697
+One number here is lying.
+
+2
+00:00:01,917 --> 00:00:02,850
+Can you spot it?
+
+3
+00:00:03,070 --> 00:00:03,968
+This is Data
+
+4
+00:00:03,968 --> 00:00:05,390
+Analytics, Part 20.
+
+5
+00:00:05,610 --> 00:00:06,662
+Friday says four
+
+6
+00:00:06,662 --> 00:00:07,911
+hundred ten orders!
+
+7
+00:00:08,631 --> 00:00:09,574
+Draw a quick chart
+
+8
+00:00:09,574 --> 00:00:10,465
+and it jumps out.
+
+9
+00:00:10,685 --> 00:00:12,259
+Every day is near forty
+
+10
+00:00:12,259 --> 00:00:14,175
+five, but Friday towers over
+
+11
+00:00:14,175 --> 00:00:14,997
+all of them.
+
+12
+00:00:15,217 --> 00:00:16,470
+That is an outlier.
+
+13
+00:00:17,190 --> 00:00:18,614
+To be sure, use the
+
+14
+00:00:18,614 --> 00:00:19,439
+I Q R rule.
+
+15
+00:00:19,659 --> 00:00:21,010
+Find Q1 and Q3,
+
+16
+00:00:21,010 --> 00:00:22,541
+take the gap, and
+
+17
+00:00:22,541 --> 00:00:23,712
+add one and a
+
+18
+00:00:23,712 --> 00:00:25,154
+half gaps to Q3.
+
+19
+00:00:25,374 --> 00:00:26,995
+Anything above that limit
+
+20
+00:00:26,995 --> 00:00:27,903
+is an outlier.
+
+21
+00:00:28,623 --> 00:00:29,705
+Python does it in
+
+22
+00:00:29,705 --> 00:00:30,469
+a few lines.
+
+23
+00:00:30,689 --> 00:00:32,173
+The limit is fifty four
+
+24
+00:00:32,173 --> 00:00:33,914
+point five, and the outlier
+
+25
+00:00:33,914 --> 00:00:35,204
+is four hundred ten.
+
+26
+00:00:35,424 --> 00:00:36,764
+Maybe a typo, maybe
+
+27
+00:00:36,764 --> 00:00:37,539
+a big sale.
+
+28
+00:00:37,759 --> 00:00:38,790
+Always check it!
+
+29
+00:00:39,510 --> 00:00:40,860
+So, was Friday a typo
+
+30
+00:00:40,860 --> 00:00:41,761
+or a big sale?
+
+31
+00:00:41,981 --> 00:00:43,360
+Pick one in the comments!
+
+32
+00:00:43,580 --> 00:00:46,127
+Follow CareerWithCode for Part 21,
+
+33
+00:00:46,127 --> 00:00:48,075
+percent change and growth.
+
