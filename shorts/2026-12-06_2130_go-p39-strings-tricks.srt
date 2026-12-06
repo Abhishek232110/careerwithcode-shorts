@@ -1,0 +1,100 @@
+1
+00:00:00,250 --> 00:00:01,330
+Stop looping over
+
+2
+00:00:01,330 --> 00:00:02,347
+strings by hand!
+
+3
+00:00:02,567 --> 00:00:03,744
+This is Go Part
+
+4
+00:00:03,744 --> 00:00:05,627
+39, the strings package.
+
+5
+00:00:05,847 --> 00:00:07,304
+Contains finds a word.
+
+6
+00:00:07,524 --> 00:00:08,738
+To upper makes it shout.
+
+7
+00:00:09,458 --> 00:00:10,945
+Split cuts a string into
+
+8
+00:00:10,945 --> 00:00:12,370
+a slice at every space.
+
+9
+00:00:12,590 --> 00:00:14,058
+Join glues a slice back
+
+10
+00:00:14,058 --> 00:00:15,780
+together, here with a dash.
+
+11
+00:00:16,500 --> 00:00:18,246
+Trim space removes spaces
+
+12
+00:00:18,246 --> 00:00:19,154
+at both ends.
+
+13
+00:00:19,374 --> 00:00:21,155
+Fields splits on any amount
+
+14
+00:00:21,155 --> 00:00:22,804
+of spaces, so messy input
+
+15
+00:00:22,804 --> 00:00:24,386
+still gives three words.
+
+16
+00:00:25,106 --> 00:00:26,669
+Replace with one changes
+
+17
+00:00:26,669 --> 00:00:28,036
+only the first match.
+
+18
+00:00:28,256 --> 00:00:30,358
+Replace all changes every match.
+
+19
+00:00:31,078 --> 00:00:32,099
+Next is Part
+
+20
+00:00:32,099 --> 00:00:33,376
+40, Go modules.
+
+21
+00:00:33,596 --> 00:00:34,802
+Quick one: repeat a
+
+22
+00:00:34,802 --> 00:00:35,754
+b, three times.
+
+23
+00:00:35,974 --> 00:00:37,271
+Three letters or six?
+
+24
+00:00:37,491 --> 00:00:38,171
+Pick one!
+
+25
+00:00:38,391 --> 00:00:39,894
+Follow CareerWithCode.
+
