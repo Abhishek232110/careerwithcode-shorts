@@ -54,7 +54,7 @@
    ]
   },
   "data_analytics": {
-   "next_part": 20,
+   "next_part": 21,
    "posted": [
     "Part 1: What is Data Analytics? (the 4 steps)",
     "Part 2: Types of data: numbers, text, dates, categories",
@@ -74,7 +74,8 @@
     "Part 16: Handling missing values",
     "Part 17: Choosing the right chart",
     "Part 18: Bar vs line vs pie",
-    "Part 19: Your first chart with matplotlib"
+    "Part 19: Your first chart with matplotlib",
+    "Part 20: Spotting outliers"
    ]
   }
  },
@@ -113,15 +114,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-11-01",
-   "slot": "data_analytics",
-   "title": "Data Analytics Part 2: Types of Data #shorts",
-   "tone": "friendly teacher",
-   "hook_format": "question",
-   "video": "2026-11-01_2100_data_analytics-p02-types-of-data.mp4",
-   "status": "facebook posted (photo 122129168163255823); youtube NOT posted: Zapier upload_video throttled 3x (21:00-21:05 IST)"
-  },
   {
    "date": "2026-11-02 20:00",
    "slot": "go",
@@ -1562,6 +1554,22 @@
    "yt_first_comment": "UgxWahyb0rSbPw4sjkF4AaABAg",
    "fb_first_comment": "no Zapier action",
    "posted_ist": "21:30"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "data_analytics",
+   "title": "Data Analytics Part 20: Spotting Outliers #shorts",
+   "tone": "Playful & relatable",
+   "hook_format": "question",
+   "video": "2026-12-06_2200_data_analytics-p20-spotting-outliers.mp4",
+   "spec": "specs/2026-12-06_2200_data_analytics-p20-spotting-outliers.json",
+   "duration_s": 48.5,
+   "status": "posted",
+   "youtube_id": "-ZNGWfZnQzE",
+   "facebook_id": "3125832011143419",
+   "yt_first_comment": "UgzsW8ak73FVtMtfoc54AaABAg",
+   "fb_first_comment": "no Zapier action",
+   "posted_ist": "22:00"
   }
  ],
  "inspiring": {

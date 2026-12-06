@@ -1,0 +1,209 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 3,
+ "scenes": [
+  {
+   "title": [
+    {
+     "text": "One number lies!",
+     "box": "red"
+    },
+    {
+     "text": "can you spot it?"
+    },
+    {
+     "text": "Data Analytics 20",
+     "box": "yellow"
+    }
+   ],
+   "image": {
+    "type": "table",
+    "file": "orders.csv",
+    "cols": [
+     "day",
+     "orders"
+    ],
+    "rows": [
+     [
+      "Mon",
+      "42"
+     ],
+     [
+      "Tue",
+      "45"
+     ],
+     [
+      "Wed",
+      "40"
+     ],
+     [
+      "Thu",
+      "44"
+     ],
+     [
+      "Fri",
+      "410"
+     ],
+     [
+      "Sat",
+      "47"
+     ],
+     [
+      "Sun",
+      "43"
+     ]
+    ],
+    "bad": [
+     [
+      4,
+      -1
+     ]
+    ],
+    "bad_label": "OUTLIER"
+   },
+   "face": "thinking",
+   "palette": "blue",
+   "say": "One number here is lying. Can you spot it? This is Data Analytics, Part 20. Friday says four hundred ten orders!"
+  },
+  {
+   "title": [
+    {
+     "text": "See it fast",
+     "box": "yellow"
+    },
+    {
+     "text": "draw a chart"
+    }
+   ],
+   "image": {
+    "type": "chart",
+    "title": "Orders per day",
+    "highlight": 4,
+    "bars": [
+     [
+      "Mon",
+      42
+     ],
+     [
+      "Tue",
+      45
+     ],
+     [
+      "Wed",
+      40
+     ],
+     [
+      "Thu",
+      44
+     ],
+     [
+      "Fri",
+      410
+     ],
+     [
+      "Sat",
+      47
+     ],
+     [
+      "Sun",
+      43
+     ]
+    ]
+   },
+   "face": "worried",
+   "palette": "orange",
+   "say": "Draw a quick chart and it jumps out. Every day is near forty five, but Friday towers over all of them. That is an outlier."
+  },
+  {
+   "title": [
+    {
+     "text": "The IQR rule",
+     "box": "yellow"
+    }
+   ],
+   "image": {
+    "type": "flow",
+    "steps": [
+     [
+      "Q1 and Q3",
+      "42 and 47"
+     ],
+     [
+      "IQR = Q3 - Q1",
+      "47 - 42 = 5"
+     ],
+     [
+      "The limit",
+      "47 + 1.5 x 5 = 54.5"
+     ],
+     [
+      "Above the limit?",
+      "outlier!"
+     ]
+    ]
+   },
+   "face": "thinking",
+   "palette": "purple",
+   "say": "To be sure, use the I Q R rule. Find Q1 and Q3, take the gap, and add one and a half gaps to Q3. Anything above that limit is an outlier."
+  },
+  {
+   "title": [
+    {
+     "text": "In Python",
+     "box": "yellow"
+    }
+   ],
+   "image": {
+    "type": "code",
+    "file": "outliers.py",
+    "lines": [
+     "import statistics as st",
+     "sales = [42, 45, 40, 44, 410, 47, 43]",
+     "q1, _, q3 = st.quantiles(sales, n=4)",
+     "iqr = q3 - q1",
+     "high = q3 + 1.5 * iqr",
+     "print(\"Limit:\", high)",
+     "print(\"Outliers:\", [x for x in sales if x > high])"
+    ],
+    "highlight": [
+     4
+    ],
+    "output": [
+     "Limit: 54.5",
+     "Outliers: [410]"
+    ]
+   },
+   "face": "happy",
+   "palette": "blue",
+   "say": "Python does it in a few lines. The limit is fifty four point five, and the outlier is four hundred ten. Maybe a typo, maybe a big sale. Always check it!"
+  },
+  {
+   "title": [
+    {
+     "text": "Recap",
+     "box": "yellow"
+    },
+    {
+     "text": "Part 20",
+     "color": "yellow"
+    }
+   ],
+   "image": {
+    "type": "check",
+    "kind": "check",
+    "items": [
+     "Chart it first",
+     "Limit = Q3 + 1.5 x IQR",
+     "Check before you delete"
+    ]
+   },
+   "banner": "Next: Part 21 - Percent change and growth",
+   "note": "Typo or big sale?\nPick 1!",
+   "face": "happy",
+   "palette": "orange",
+   "say": "So, was Friday a typo or a big sale? Pick one in the comments! Follow CareerWithCode for Part 21, percent change and growth."
+  }
+ ]
+}
