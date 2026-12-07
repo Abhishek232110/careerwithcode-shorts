@@ -1570,6 +1570,19 @@
    "yt_first_comment": "UgzsW8ak73FVtMtfoc54AaABAg",
    "fb_first_comment": "no Zapier action",
    "posted_ist": "22:00"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "09:00",
+   "slot": "morning-qa",
+   "title": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+   "video": "shorts/2026-12-07_0900_morning-qa-replace-outlier-like.mp4",
+   "spec": "specs/2026-12-07_0900_morning-qa-replace-outlier-like.json",
+   "youtube_id": "60cq-Zm6T60",
+   "facebook_id": "2067522540574047",
+   "yt_first_comment": "UgwsHB8oi_mbpIsNDdZ4AaABAg",
+   "fb_first_comment": "no Zapier action",
+   "duration_s": 49.2
   }
  ],
  "inspiring": {
@@ -1781,6 +1794,13 @@
     "da_part": "Part 19: Your first chart with matplotlib",
     "interview": "Change a letter of a Go string (s[0] = 'N'): works or error?",
     "status": "posted YouTube + Facebook 09:00 IST"
+   },
+   {
+    "date": "2026-12-07",
+    "go_part": "Part 39: strings package tricks",
+    "da_part": "Part 20: Spotting outliers",
+    "interview": "SQL LIKE 'A%': starts or ends with A?",
+    "status": "posted YouTube + Facebook 09:00 IST"
    }
   ],
   "interview_asked": [
@@ -1812,7 +1832,8 @@
    "DELETE vs TRUNCATE: which can use WHERE?",
    "Append to a nil slice in Go: works or panic?",
    "SQL query order: SELECT or WHERE first?",
-   "Change a letter of a Go string (s[0] = 'N'): works or error?"
+   "Change a letter of a Go string (s[0] = 'N'): works or error?",
+   "SQL LIKE 'A%': starts or ends with A?"
   ]
  }
 }
