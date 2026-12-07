@@ -55,7 +55,7 @@
    ]
   },
   "data_analytics": {
-   "next_part": 21,
+   "next_part": 22,
    "posted": [
     "Part 1: What is Data Analytics? (the 4 steps)",
     "Part 2: Types of data: numbers, text, dates, categories",
@@ -76,7 +76,8 @@
     "Part 17: Choosing the right chart",
     "Part 18: Bar vs line vs pie",
     "Part 19: Your first chart with matplotlib",
-    "Part 20: Spotting outliers"
+    "Part 20: Spotting outliers",
+    "Part 21: Percent change and growth"
    ]
   }
  },
@@ -115,15 +116,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-11-03 21:00",
-   "slot": "data_analytics",
-   "title": "Data Analytics Part 3: Rows and Columns #shorts",
-   "tone": "friendly teacher",
-   "hook_format": "quiz",
-   "video": "2026-11-03_2100_data_analytics-p03-rows-and-columns.mp4",
-   "status": "published: yt RLyH-HQM5FI, fb photo 926523670552408_122129316723255823"
-  },
   {
    "date": "2026-11-04 07:18",
    "slot": "data_analytics-reel",
@@ -1578,6 +1570,20 @@
    "yt_first_comment": "Ugytw1w_s-K3me6W5kR4AaABAg",
    "fb_first_comment": "no Zapier action",
    "posted_ist": "21:30"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "data_analytics",
+   "title": "Data Analytics Part 21: Percent change and growth #shorts",
+   "tone": "Friendly teacher",
+   "hook_format": "comparison",
+   "video": "2026-12-07_2200_data_analytics-p21-percent-change-and-growth.mp4",
+   "status": "posted",
+   "youtube_id": "Q-iiUQgJ24U",
+   "facebook_id": "1855709362412320",
+   "yt_first_comment": "UgxttGoxLkpFkcDDuO14AaABAg",
+   "fb_first_comment": "no Zapier action",
+   "posted_ist": "22:00"
   }
  ],
  "inspiring": {

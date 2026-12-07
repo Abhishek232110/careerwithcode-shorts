@@ -1,0 +1,170 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 3,
+ "scenes": [
+  {
+   "title": [
+    {
+     "text": "Same +50,",
+     "box": "red"
+    },
+    {
+     "text": "same growth?"
+    },
+    {
+     "text": "Data Analytics 21",
+     "box": "yellow"
+    }
+   ],
+   "image": {
+    "type": "table",
+    "file": "sales.csv",
+    "cols": [
+     "month",
+     "sales",
+     "change"
+    ],
+    "rows": [
+     [
+      "Jan",
+      "200",
+      "-"
+     ],
+     [
+      "Feb",
+      "250",
+      "+50"
+     ],
+     [
+      "Mar",
+      "300",
+      "+50"
+     ],
+     [
+      "Apr",
+      "270",
+      "-30"
+     ]
+    ]
+   },
+   "face": "thinking",
+   "palette": "blue",
+   "say": "Same plus fifty, but is it the same growth? This is Data Analytics, Part 21. Sales grew by fifty in February and again in March."
+  },
+  {
+   "title": [
+    {
+     "text": "The formula",
+     "box": "yellow"
+    }
+   ],
+   "image": {
+    "type": "flow",
+    "steps": [
+     [
+      "New - Old",
+      "250 - 200 = 50"
+     ],
+     [
+      "Divide by Old",
+      "50 / 200 = 0.25"
+     ],
+     [
+      "Times 100",
+      "0.25 x 100 = 25%"
+     ]
+    ]
+   },
+   "face": "happy",
+   "palette": "purple",
+   "say": "Percent change is easy. Take new minus old, divide by the old value, and multiply by one hundred. February grew twenty five percent."
+  },
+  {
+   "title": [
+    {
+     "text": "In Python",
+     "box": "yellow"
+    }
+   ],
+   "image": {
+    "type": "code",
+    "file": "growth.py",
+    "lines": [
+     "m = [\"Jan\", \"Feb\", \"Mar\", \"Apr\"]",
+     "s = [200, 250, 300, 270]",
+     "for i in range(1, 4):",
+     "    pct = (s[i] - s[i-1]) / s[i-1] * 100",
+     "    print(f\"{m[i]}: {pct:+.0f}%\")"
+    ],
+    "highlight": [
+     3
+    ],
+    "output": [
+     "Feb: +25%",
+     "Mar: +20%",
+     "Apr: -10%"
+    ]
+   },
+   "face": "happy",
+   "palette": "blue",
+   "say": "Python does every month for us. February is plus twenty five, March is only plus twenty, and April drops ten percent."
+  },
+  {
+   "title": [
+    {
+     "text": "Growth each",
+     "box": "yellow"
+    },
+    {
+     "text": "month (%)"
+    }
+   ],
+   "image": {
+    "type": "chart",
+    "title": "Growth (%)",
+    "highlight": 0,
+    "bars": [
+     [
+      "Feb",
+      25
+     ],
+     [
+      "Mar",
+      20
+     ]
+    ]
+   },
+   "face": "worried",
+   "palette": "orange",
+   "say": "See? The same fifty means less when the base is bigger. Twenty five beats twenty. Always compare percent, not just the raw change."
+  },
+  {
+   "title": [
+    {
+     "text": "Recap",
+     "box": "yellow"
+    },
+    {
+     "text": "Part 21",
+     "color": "yellow"
+    }
+   ],
+   "image": {
+    "type": "check",
+    "kind": "check",
+    "items": [
+     "(New - Old) / Old x 100",
+     "Bigger base, smaller %",
+     "Compare %, not raw +50"
+    ]
+   },
+   "banner": "Next: Part 22 - Correlation is not causation",
+   "note": "Feb or Mar faster?\nPick 1!",
+   "face": "happy",
+   "palette": "orange",
+   "say": "So, which grew faster, February or March? Pick one in the comments! Follow CareerWithCode for Part 22, correlation is not causation."
+  }
+ ]
+}
