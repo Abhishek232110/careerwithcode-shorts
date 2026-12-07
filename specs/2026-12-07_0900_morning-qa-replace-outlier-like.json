@@ -1,0 +1,53 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 1,
+ "title_yt": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+ "scenes": [
+  {
+   "title": [{"text": "3 questions", "box": "red"}, {"text": "Get all 3?"}, {"text": "Morning Quiz", "box": "yellow"}],
+   "image": {"type": "check", "kind": "steps", "items": ["Go: strings.Replace", "Data: spot the outlier", "Interview: SQL LIKE"]},
+   "face": "happy", "palette": "orange",
+   "say": "Three questions. Can you get all three? Morning quiz!"
+  },
+  {
+   "title": [{"text": "Q1 Go", "box": "yellow"}, {"text": "baa or bbb?"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["s := \"aaa\"", "r := strings.Replace(s, \"a\", \"b\", 1)", "fmt.Println(r)"], "highlight": [1]},
+   "face": "thinking", "palette": "blue",
+   "say": "Question one. Replace a with b, and the last number is one. b a a, or b b b? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 1", "box": "yellow"}, {"text": "baa"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["$ go run main.go"], "output": ["baa"]},
+   "face": "happy", "palette": "purple",
+   "say": "b a a! The one means replace only the first match. Use Replace All for every match."
+  },
+  {
+   "title": [{"text": "Q2 Data", "box": "yellow"}, {"text": "Outlier: yes or no?"}],
+   "image": {"type": "flow", "steps": [["Q1 = 20", "Q3 = 30"], ["IQR = 30 - 20", "= 10"], ["New value", "48"], ["Outlier?", "yes or no"]]},
+   "face": "thinking", "palette": "orange",
+   "say": "Question two. Q1 is twenty, Q3 is thirty. Is forty eight an outlier? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 2", "box": "yellow"}, {"text": "Yes!"}],
+   "image": {"type": "flow", "steps": [["IQR", "30 - 20 = 10"], ["Limit", "30 + 1.5 x 10 = 45"], ["48 vs 45", "48 is above"], ["Result", "outlier!"]]},
+   "face": "happy", "palette": "blue",
+   "say": "Yes! The limit is thirty plus one and a half times ten. That is forty five, and forty eight is above it."
+  },
+  {
+   "title": [{"text": "Q3 Interview", "box": "red"}, {"text": "Starts or ends?"}],
+   "image": {"type": "code", "file": "query.sql", "lines": ["-- names: Amit, Riya, Anjali, Sana", "SELECT name", "FROM customers", "WHERE name LIKE 'A%';"], "highlight": [3]},
+   "face": "thinking", "palette": "purple",
+   "say": "Interview question. LIKE A percent. Names that start with A, or end with A? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 3", "box": "yellow"}, {"text": "Starts with A"}],
+   "image": {"type": "check", "kind": "check", "items": ["Q1: Replace(..., 1) = baa", "Q2: 48 > 45, outlier", "Q3: LIKE 'A%' = starts with A", "Result: Amit, Anjali"]},
+   "banner": "Follow CareerWithCode",
+   "note": "How many?\n1, 2 or 3?",
+   "face": "happy", "palette": "orange",
+   "say": "Starts with A! Percent means anything after it. How many did you get? One, two or three? Follow CareerWithCode!"
+  }
+ ]
+}
