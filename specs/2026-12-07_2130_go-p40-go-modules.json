@@ -1,0 +1,44 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 1,
+ "title_yt": "Go Part 40: Go modules with go mod init #shorts",
+ "scenes": [
+  {
+   "title": [{"text": "Why won't it build?", "box": "red"}, {"text": "Go Part 40", "box": "yellow"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["$ go build"], "highlight": [0],
+             "output": ["go: go.mod file not found", "in current directory"]},
+   "face": "worried", "palette": "blue",
+   "say": "Why won't my Go code build? This is Go Part 40, Go modules. Go needs a go dot mod file first."
+  },
+  {
+   "title": [{"text": "go mod init", "box": "yellow"}, {"text": "one command"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["$ go mod init hello", "$ cat go.mod"], "highlight": [0],
+             "output": ["module hello", "", "go 1.24.7"]},
+   "face": "happy", "palette": "purple",
+   "say": "Run go mod init with a name, like hello. It creates go dot mod. It holds your module name and your Go version."
+  },
+  {
+   "title": [{"text": "Import your", "box": "yellow"}, {"text": "own package"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["import \"hello/greet\"", "", "func main() {", "  fmt.Println(greet.Hello(\"Go\"))", "}"], "highlight": [0],
+             "output": ["Hello, Go"]},
+   "face": "thinking", "palette": "orange",
+   "say": "Now the module name is the start of every import path. Hello slash greet is the greet folder inside your project."
+  },
+  {
+   "title": [{"text": "The workflow", "box": "yellow"}],
+   "image": {"type": "check", "kind": "steps", "items": ["go mod init hello", "write your code", "go mod tidy", "go run ."]},
+   "face": "happy", "palette": "blue",
+   "say": "So the steps are: init, write code, then go mod tidy to add or clean up packages, and go run dot."
+  },
+  {
+   "title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 40", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check", "items": ["No go.mod = no build", "go mod init NAME", "Name starts imports", "go mod tidy cleans up"]},
+   "banner": "Next: Part 41 - go test",
+   "note": "Which file has your module name?\ngo.mod or go.sum? Pick 1!",
+   "face": "happy", "palette": "orange",
+   "say": "Quick one: which file has your module name? Go dot mod or go dot sum? Pick one! Next is Part 41, writing tests. Follow CareerWithCode."
+  }
+ ]
+}
