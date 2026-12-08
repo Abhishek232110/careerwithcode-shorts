@@ -1,0 +1,128 @@
+1
+00:00:00,250 --> 00:00:01,997
+Does ice cream cause sunburn?
+
+2
+00:00:02,217 --> 00:00:03,158
+This is Data
+
+3
+00:00:03,158 --> 00:00:04,646
+Analytics, Part 22.
+
+4
+00:00:04,866 --> 00:00:06,477
+When ice cream sales go
+
+5
+00:00:06,477 --> 00:00:08,088
+up, sunburns go up too.
+
+6
+00:00:08,808 --> 00:00:10,004
+In pandas, the corr
+
+7
+00:00:10,004 --> 00:00:11,577
+function measures how two
+
+8
+00:00:11,577 --> 00:00:12,962
+columns move together.
+
+9
+00:00:13,182 --> 00:00:13,941
+We get zero
+
+10
+00:00:13,941 --> 00:00:15,046
+point nine five.
+
+11
+00:00:15,266 --> 00:00:15,793
+That is a
+
+12
+00:00:15,793 --> 00:00:16,788
+very strong link.
+
+13
+00:00:17,508 --> 00:00:18,779
+June sells the most
+
+14
+00:00:18,779 --> 00:00:19,916
+ice cream and has
+
+15
+00:00:19,916 --> 00:00:21,120
+the most sunburns.
+
+16
+00:00:21,340 --> 00:00:22,205
+But stop!
+
+17
+00:00:22,425 --> 00:00:23,625
+Eating ice cream does
+
+18
+00:00:23,625 --> 00:00:24,711
+not burn your skin.
+
+19
+00:00:25,431 --> 00:00:26,559
+The hidden cause is
+
+20
+00:00:26,559 --> 00:00:27,687
+hot, sunny weather.
+
+21
+00:00:27,907 --> 00:00:29,541
+Look at the temperature column.
+
+22
+00:00:29,761 --> 00:00:31,149
+Heat makes people buy
+
+23
+00:00:31,149 --> 00:00:32,338
+ice cream, and the
+
+24
+00:00:32,338 --> 00:00:33,726
+sun burns their skin.
+
+25
+00:00:33,946 --> 00:00:35,573
+Two things moving together
+
+26
+00:00:35,573 --> 00:00:36,637
+does not mean one
+
+27
+00:00:36,637 --> 00:00:37,701
+causes the other.
+
+28
+00:00:38,421 --> 00:00:40,075
+So, ice cream and sunburn.
+
+29
+00:00:40,295 --> 00:00:41,797
+Cause or coincidence?
+
+30
+00:00:42,018 --> 00:00:43,396
+Pick one in the comments!
+
+31
+00:00:43,616 --> 00:00:46,467
+Follow CareerWithCode for Part 23,
+
+32
+00:00:46,467 --> 00:00:48,060
+A B testing basics.
+
