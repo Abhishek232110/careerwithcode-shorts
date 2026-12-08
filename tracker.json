@@ -1584,6 +1584,18 @@
    "yt_first_comment": "UgxttGoxLkpFkcDDuO14AaABAg",
    "fb_first_comment": "no Zapier action",
    "posted_ist": "22:00"
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "morning-qa",
+   "title": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+   "video": "2026-12-08_0900_morning-qa-gomod-percent-while.mp4",
+   "status": "posted",
+   "youtube_id": "-xoXyUVB_f0",
+   "facebook_id": "3014161182255369",
+   "yt_first_comment": "Ugwu1WlDP5zdCuaRJop4AaABAg",
+   "fb_first_comment": "no Zapier action",
+   "posted_ist": "09:00"
   }
  ],
  "inspiring": {
@@ -1802,6 +1814,13 @@
     "da_part": "Part 20: Spotting outliers",
     "interview": "SQL LIKE 'A%': starts or ends with A?",
     "status": "posted YouTube + Facebook 09:00 IST"
+   },
+   {
+    "date": "2026-12-08",
+    "go_part": "Part 40: Go modules: go mod init",
+    "da_part": "Part 21: Percent change and growth",
+    "interview": "Does Go have a while keyword: yes or no?",
+    "status": "posted YouTube + Facebook 09:00 IST"
    }
   ],
   "interview_asked": [
@@ -1834,7 +1853,8 @@
    "Append to a nil slice in Go: works or panic?",
    "SQL query order: SELECT or WHERE first?",
    "Change a letter of a Go string (s[0] = 'N'): works or error?",
-   "SQL LIKE 'A%': starts or ends with A?"
+   "SQL LIKE 'A%': starts or ends with A?",
+   "Does Go have a while keyword: yes or no?"
   ]
  }
 }

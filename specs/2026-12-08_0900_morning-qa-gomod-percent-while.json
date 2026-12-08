@@ -1,0 +1,53 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 1,
+ "title_yt": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+ "scenes": [
+  {
+   "title": [{"text": "3 questions", "box": "red"}, {"text": "Get all 3?"}, {"text": "Morning Quiz", "box": "yellow"}],
+   "image": {"type": "check", "kind": "steps", "items": ["Go: go mod init", "Data: percent change", "Interview: while in Go"]},
+   "face": "happy", "palette": "orange",
+   "say": "Three questions. Can you get all three? Morning quiz!"
+  },
+  {
+   "title": [{"text": "Q1 Go", "box": "yellow"}, {"text": "module or package?"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["$ go mod init hello", "$ cat go.mod", "first line = ???"], "highlight": [2]},
+   "face": "thinking", "palette": "blue",
+   "say": "Question one. After go mod init hello, what is the first line of go dot mod? Module hello, or package hello? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 1", "box": "yellow"}, {"text": "module hello"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["$ cat go.mod"], "output": ["module hello", "", "go 1.24.7"]},
+   "face": "happy", "palette": "purple",
+   "say": "Module hello! Package is for Go files. Go dot mod holds the module name."
+  },
+  {
+   "title": [{"text": "Q2 Data", "box": "yellow"}, {"text": "20% or 25%?"}],
+   "image": {"type": "flow", "steps": [["Old price", "80"], ["New price", "100"], ["Change", "+20"], ["Percent?", "20% or 25%"]]},
+   "face": "thinking", "palette": "orange",
+   "say": "Question two. A price goes from eighty to one hundred. Twenty percent, or twenty five? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 2", "box": "yellow"}, {"text": "25%"}],
+   "image": {"type": "flow", "steps": [["New - old", "100 - 80 = 20"], ["Divide by old", "20 / 80 = 0.25"], ["x 100", "25%"]]},
+   "face": "happy", "palette": "blue",
+   "say": "Twenty five! Always divide by the old value, eighty, not the new one."
+  },
+  {
+   "title": [{"text": "Q3 Interview", "box": "red"}, {"text": "while in Go?"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["i := 0", "for i < 3 {", "    fmt.Println(i)", "    i++", "}"], "highlight": [1]},
+   "face": "thinking", "palette": "purple",
+   "say": "Interview question. Does Go have a while keyword? Yes or no? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 3", "box": "yellow"}, {"text": "No while!"}],
+   "image": {"type": "check", "kind": "check", "items": ["Q1: go.mod starts with module hello", "Q2: 20 / 80 = 25%", "Q3: no while, for does it", "Output: 0 1 2"]},
+   "banner": "Follow CareerWithCode",
+   "note": "How many?\n1, 2 or 3?",
+   "face": "happy", "palette": "orange",
+   "say": "No! Go only has for. For i less than three works like while. How many did you get? One, two or three? Follow CareerWithCode!"
+  }
+ ]
+}
