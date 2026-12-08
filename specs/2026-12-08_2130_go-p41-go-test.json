@@ -1,0 +1,26 @@
+{
+ "voice": "am_michael", "speed": 1.0, "theme": "light", "still_scene": 2,
+ "scenes": [
+  {"title": [{"text": "Does your code work?", "box": "red"}, {"text": "Prove it!"}, {"text": "Go Part 41", "box": "yellow"}],
+   "image": {"type": "code", "file": "add.go", "lines": ["package calc", "", "func Add(a, b int) int {", "    return a + b", "}"], "highlight": [2]},
+   "face": "thinking", "palette": "blue",
+   "say": "Does your code really work? Prove it! This is Go, Part 41: writing a test. Here is a tiny function, Add."},
+  {"title": [{"text": "The test file", "box": "yellow"}, {"text": "ends in _test.go"}],
+   "image": {"type": "code", "file": "add_test.go", "lines": ["import \"testing\"", "", "func TestAdd(t *testing.T) {", "    got := Add(2, 3)", "    if got != 5 {", "        t.Errorf(\"got %d\", got)", "    }", "}"], "highlight": [2]},
+   "face": "happy", "palette": "orange",
+   "say": "The test lives in a file ending with underscore test dot go. The function name starts with Test and takes t, a pointer to testing dot T. If the answer is wrong, t dot Errorf reports it."},
+  {"title": [{"text": "Run go test", "box": "yellow"}, {"text": "green = pass"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["$ go test -v"], "output": ["=== RUN   TestAdd", "--- PASS: TestAdd (0.00s)", "PASS", "ok   calc  0.001s"]},
+   "face": "happy", "palette": "purple",
+   "say": "Now run go test, dash v. Go finds every Test function and runs it. Pass!"},
+  {"title": [{"text": "Break the code", "box": "red"}, {"text": "the test catches it"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["// bug: return a - b", "$ go test"], "output": ["--- FAIL: TestAdd (0.00s)", "add_test.go:8: got -1", "FAIL"]},
+   "face": "worried", "palette": "blue",
+   "say": "Now add a bug: a minus b. Run go test again. Fail! It shows the line and the wrong value, minus one."},
+  {"title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 41", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check", "items": ["File ends in _test.go", "func TestXxx(t *testing.T)", "t.Errorf reports a failure", "Run: go test -v"]},
+   "banner": "Next: Part 42 - Table-driven tests", "note": "Pass or fail?\nPick 1!",
+   "face": "happy", "palette": "orange",
+   "say": "Next time, table-driven tests. Quick one: Add of two and three returns six. Pass or fail? Pick one! Follow CareerWithCode."}
+ ]
+}

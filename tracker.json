@@ -2,7 +2,7 @@
  "_note": "Updated automatically after every post. Edit next_part to jump a series forward/back.",
  "series": {
   "go": {
-   "next_part": 41,
+   "next_part": 42,
    "posted": [
     "Part 1: Hello World and package main",
     "Part 2: Variables: var vs :=",
@@ -43,7 +43,8 @@
     "Part 37: Closures",
     "Part 38: Generics basics",
     "Part 39: strings package tricks",
-    "Part 40: Go modules: go mod init"
+    "Part 40: Go modules: go mod init",
+    "Part 41: Writing a test with go test"
    ]
   },
   "python": {
@@ -116,26 +117,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-11-04 07:18",
-   "slot": "data_analytics-reel",
-   "title": "Row or column? Most beginners mix them up | Data Analytics Part 3 #shorts",
-   "tone": "friendly teacher",
-   "hook_format": "question",
-   "style": "light + indian character",
-   "video": "2026-11-04_reel_data_analytics-p03-rows-and-columns.mp4",
-   "status": "posted (restyled repost of Part 3): YouTube wFY09_5ZDdg, Facebook video 1110906631704538"
-  },
-  {
-   "date": "2026-11-04 08:34",
-   "slot": "data_analytics",
-   "title": "Average salary 1 lakh? It's a trap! | Data Analytics Part 4: Mean vs Median #shorts",
-   "tone": "friendly teacher",
-   "hook_format": "bold-claim",
-   "style": "light + indian character",
-   "video": "2026-11-04_0835_data_analytics-p04-mean-vs-median.mp4",
-   "status": "posted early on request: YouTube u3ghvduY66A (+ first comment), Facebook video 1180146411164693 (no first comment: no Zapier comment action)"
-  },
   {
    "date": "2026-11-04 21:30",
    "slot": "go",
@@ -1596,6 +1577,20 @@
    "yt_first_comment": "Ugwu1WlDP5zdCuaRJop4AaABAg",
    "fb_first_comment": "no Zapier action",
    "posted_ist": "09:00"
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "go",
+   "title": "Go Part 41: Writing a test with go test #shorts",
+   "tone": "Friendly teacher",
+   "hook_format": "challenge",
+   "video": "2026-12-08_2130_go-p41-go-test.mp4",
+   "status": "posted",
+   "youtube_id": "yxkUwW-yku4",
+   "facebook_id": "2617938565353263",
+   "yt_first_comment": "Ugx1DTM_dtNOqxKk1r54AaABAg",
+   "fb_first_comment": "no Zapier action",
+   "posted_ist": "21:30"
   }
  ],
  "inspiring": {
