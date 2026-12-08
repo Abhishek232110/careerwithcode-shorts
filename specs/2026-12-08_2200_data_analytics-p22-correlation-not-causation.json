@@ -1,0 +1,217 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 3,
+ "scenes": [
+  {
+   "title": [
+    {
+     "text": "Ice cream causes",
+     "box": "red"
+    },
+    {
+     "text": "sunburn?"
+    },
+    {
+     "text": "Data Analytics 22",
+     "box": "yellow"
+    }
+   ],
+   "image": {
+    "type": "table",
+    "file": "summer.csv",
+    "cols": [
+     "month",
+     "ice_creams",
+     "sunburns"
+    ],
+    "rows": [
+     [
+      "Mar",
+      "120",
+      "4"
+     ],
+     [
+      "Apr",
+      "160",
+      "5"
+     ],
+     [
+      "May",
+      "230",
+      "10"
+     ],
+     [
+      "Jun",
+      "260",
+      "11"
+     ],
+     [
+      "Jul",
+      "200",
+      "6"
+     ]
+    ]
+   },
+   "face": "thinking",
+   "palette": "blue",
+   "say": "Does ice cream cause sunburn? This is Data Analytics, Part 22. When ice cream sales go up, sunburns go up too."
+  },
+  {
+   "title": [
+    {
+     "text": "Measure it",
+     "box": "yellow"
+    }
+   ],
+   "image": {
+    "type": "code",
+    "file": "corr.py",
+    "lines": [
+     "import pandas as pd",
+     "df = pd.DataFrame({",
+     "  \"ice\": [120, 160, 230, 260, 200],",
+     "  \"sun\": [4, 5, 10, 11, 6]})",
+     "print(round(df.ice.corr(df.sun), 2))"
+    ],
+    "highlight": [
+     4
+    ],
+    "output": [
+     "0.95"
+    ]
+   },
+   "face": "happy",
+   "palette": "purple",
+   "say": "In pandas, the corr function measures how two columns move together. We get zero point nine five. That is a very strong link."
+  },
+  {
+   "title": [
+    {
+     "text": "Ice creams",
+     "box": "yellow"
+    },
+    {
+     "text": "per month"
+    }
+   ],
+   "image": {
+    "type": "chart",
+    "title": "Ice creams sold",
+    "highlight": 3,
+    "bars": [
+     [
+      "Mar",
+      120
+     ],
+     [
+      "Apr",
+      160
+     ],
+     [
+      "May",
+      230
+     ],
+     [
+      "Jun",
+      260
+     ],
+     [
+      "Jul",
+      200
+     ]
+    ]
+   },
+   "face": "worried",
+   "palette": "orange",
+   "say": "June sells the most ice cream and has the most sunburns. But stop! Eating ice cream does not burn your skin."
+  },
+  {
+   "title": [
+    {
+     "text": "The hidden",
+     "box": "yellow"
+    },
+    {
+     "text": "cause"
+    }
+   ],
+   "image": {
+    "type": "table",
+    "file": "summer.csv",
+    "cols": [
+     "month",
+     "temp_C",
+     "ice",
+     "sunburn"
+    ],
+    "rows": [
+     [
+      "Mar",
+      "24",
+      "120",
+      "4"
+     ],
+     [
+      "Apr",
+      "28",
+      "160",
+      "5"
+     ],
+     [
+      "May",
+      "34",
+      "230",
+      "10"
+     ],
+     [
+      "Jun",
+      "36",
+      "260",
+      "11"
+     ],
+     [
+      "Jul",
+      "30",
+      "200",
+      "6"
+     ]
+    ],
+    "good_rows": [
+     3
+    ]
+   },
+   "face": "happy",
+   "palette": "blue",
+   "say": "The hidden cause is hot, sunny weather. Look at the temperature column. Heat makes people buy ice cream, and the sun burns their skin. Two things moving together does not mean one causes the other."
+  },
+  {
+   "title": [
+    {
+     "text": "Recap",
+     "box": "yellow"
+    },
+    {
+     "text": "Part 22",
+     "color": "yellow"
+    }
+   ],
+   "image": {
+    "type": "check",
+    "kind": "check",
+    "items": [
+     "corr() = how 2 columns move",
+     "Close to 1 = strong link",
+     "Link is not cause",
+     "Look for a hidden cause"
+    ]
+   },
+   "banner": "Next: Part 23 - A/B testing basics",
+   "note": "Cause or coincidence?\nPick 1!",
+   "face": "happy",
+   "palette": "orange",
+   "say": "So, ice cream and sunburn. Cause or coincidence? Pick one in the comments! Follow CareerWithCode for Part 23, A B testing basics."
+  }
+ ]
+}
