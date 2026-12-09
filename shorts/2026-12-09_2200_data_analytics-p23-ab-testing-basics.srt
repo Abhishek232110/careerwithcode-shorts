@@ -1,0 +1,104 @@
+1
+00:00:00,250 --> 00:00:01,832
+Blue button or green button?
+
+2
+00:00:02,052 --> 00:00:03,043
+This is Data
+
+3
+00:00:03,043 --> 00:00:04,613
+Analytics, Part 23.
+
+4
+00:00:04,833 --> 00:00:05,451
+In an A B
+
+5
+00:00:05,451 --> 00:00:06,827
+test, we split users
+
+6
+00:00:06,827 --> 00:00:07,927
+into two groups.
+
+7
+00:00:08,147 --> 00:00:09,810
+Each group sees one version.
+
+8
+00:00:10,530 --> 00:00:11,393
+Each group had
+
+9
+00:00:11,393 --> 00:00:12,747
+one thousand visitors.
+
+10
+00:00:12,968 --> 00:00:14,259
+Group A, with the blue
+
+11
+00:00:14,259 --> 00:00:15,728
+button, got fifty clicks.
+
+12
+00:00:15,948 --> 00:00:16,868
+Group B, with the
+
+13
+00:00:16,868 --> 00:00:18,221
+green button, got eighty.
+
+14
+00:00:18,941 --> 00:00:20,767
+Click rate is clicks divided
+
+15
+00:00:20,767 --> 00:00:22,788
+by visitors, times one hundred.
+
+16
+00:00:23,008 --> 00:00:24,590
+Group A gets five percent.
+
+17
+00:00:24,810 --> 00:00:26,444
+Group B gets eight percent.
+
+18
+00:00:27,164 --> 00:00:28,558
+The green button wins.
+
+19
+00:00:28,778 --> 00:00:30,102
+But keep the test fair.
+
+20
+00:00:30,322 --> 00:00:31,726
+Change only one thing,
+
+21
+00:00:31,726 --> 00:00:33,258
+and use enough visitors.
+
+22
+00:00:33,978 --> 00:00:35,010
+Now you choose.
+
+23
+00:00:35,230 --> 00:00:36,275
+Blue or green?
+
+24
+00:00:36,495 --> 00:00:37,874
+Pick one in the comments!
+
+25
+00:00:38,094 --> 00:00:41,038
+Follow CareerWithCode for Part 24,
+
+26
+00:00:41,038 --> 00:00:42,682
+K P Is and metrics.
+
