@@ -1,0 +1,165 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 3,
+ "scenes": [
+  {
+   "title": [
+    {
+     "text": "Blue or green",
+     "box": "red"
+    },
+    {
+     "text": "button?"
+    },
+    {
+     "text": "Data Analytics 23",
+     "box": "yellow"
+    }
+   ],
+   "image": {
+    "type": "flow",
+    "steps": [
+     [
+      "Split users",
+      "into 2 groups"
+     ],
+     [
+      "Group A",
+      "sees blue button"
+     ],
+     [
+      "Group B",
+      "sees green button"
+     ],
+     [
+      "Compare",
+      "who clicks more"
+     ]
+    ]
+   },
+   "face": "thinking",
+   "palette": "blue",
+   "say": "Blue button or green button? This is Data Analytics, Part 23. In an A B test, we split users into two groups. Each group sees one version."
+  },
+  {
+   "title": [
+    {
+     "text": "The results",
+     "box": "yellow"
+    }
+   ],
+   "image": {
+    "type": "table",
+    "file": "ab_test.csv",
+    "cols": [
+     "group",
+     "button",
+     "visitors",
+     "clicks"
+    ],
+    "rows": [
+     [
+      "A",
+      "blue",
+      "1000",
+      "50"
+     ],
+     [
+      "B",
+      "green",
+      "1000",
+      "80"
+     ]
+    ]
+   },
+   "face": "happy",
+   "palette": "purple",
+   "say": "Each group had one thousand visitors. Group A, with the blue button, got fifty clicks. Group B, with the green button, got eighty."
+  },
+  {
+   "title": [
+    {
+     "text": "Click rate",
+     "box": "yellow"
+    }
+   ],
+   "image": {
+    "type": "code",
+    "file": "ab.py",
+    "lines": [
+     "import pandas as pd",
+     "df = pd.DataFrame({\"group\": [\"A\", \"B\"],",
+     "  \"visitors\": [1000, 1000], \"clicks\": [50, 80]})",
+     "df[\"rate_%\"] = df.clicks / df.visitors * 100",
+     "print(df[[\"group\", \"rate_%\"]])"
+    ],
+    "highlight": [
+     3
+    ],
+    "output": [
+     "  group  rate_%",
+     "0     A     5.0",
+     "1     B     8.0"
+    ]
+   },
+   "face": "happy",
+   "palette": "orange",
+   "say": "Click rate is clicks divided by visitors, times one hundred. Group A gets five percent. Group B gets eight percent."
+  },
+  {
+   "title": [
+    {
+     "text": "Green wins",
+     "box": "yellow"
+    }
+   ],
+   "image": {
+    "type": "chart",
+    "title": "Click rate (%)",
+    "highlight": 1,
+    "bars": [
+     [
+      "A blue",
+      5
+     ],
+     [
+      "B green",
+      8
+     ]
+    ]
+   },
+   "face": "happy",
+   "palette": "blue",
+   "say": "The green button wins. But keep the test fair. Change only one thing, and use enough visitors."
+  },
+  {
+   "title": [
+    {
+     "text": "Recap",
+     "box": "yellow"
+    },
+    {
+     "text": "Part 23",
+     "color": "yellow"
+    }
+   ],
+   "image": {
+    "type": "check",
+    "kind": "check",
+    "items": [
+     "Split users into A and B",
+     "Change only one thing",
+     "Rate = clicks / visitors",
+     "Higher rate wins"
+    ]
+   },
+   "banner": "Next: Part 24 - KPIs and metrics",
+   "note": "Blue or green?\nPick 1!",
+   "face": "happy",
+   "palette": "orange",
+   "say": "Now you choose. Blue or green? Pick one in the comments! Follow CareerWithCode for Part 24, K P Is and metrics."
+  }
+ ]
+}
