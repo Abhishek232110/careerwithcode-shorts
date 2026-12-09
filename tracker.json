@@ -2,7 +2,7 @@
   "_note": "Updated automatically after every post. Edit next_part to jump a series forward/back.",
   "series": {
     "go": {
-      "next_part": 42,
+      "next_part": 43,
       "posted": [
         "Part 1: Hello World and package main",
         "Part 2: Variables: var vs :=",
@@ -44,7 +44,8 @@
         "Part 38: Generics basics",
         "Part 39: strings package tricks",
         "Part 40: Go modules: go mod init",
-        "Part 41: Writing a test with go test"
+        "Part 41: Writing a test with go test",
+        "Part 42: Table-driven tests"
       ]
     },
     "python": {
@@ -118,16 +119,6 @@
     ]
   },
   "log": [
-    {
-      "date": "2026-11-05 21:30",
-      "slot": "go",
-      "title": "Go Part 24: Interfaces #shorts",
-      "tone": "friendly teacher",
-      "hook_format": "comparison",
-      "style": "cwc-explainer light",
-      "video": "2026-11-05_2130_go-p24-interfaces.mp4",
-      "status": "posted: YouTube 0ySqLYyCj_0 (UCZ6m5Lh_vmFjOLL_RAHNTxw), YouTube first comment UgwaHDfhGxhJmn1-UVZ4AaABAg; Facebook video 1483687880531203 (page 926523670552408); fb first comment: no Zapier action; instagram skipped"
-    },
     {
       "date": "2026-11-05 22:00",
       "slot": "data_analytics",
@@ -1598,6 +1589,20 @@
       "yt_first_comment": "Ugwtm_Cs1TX7bOlLeRZ4AaABAg",
       "fb_first_comment": "no Zapier action",
       "posted_ist": "09:00"
+    },
+    {
+      "date": "2026-12-09",
+      "slot": "go",
+      "title": "Go Part 42: Table-driven tests #shorts",
+      "tone": "Friendly teacher",
+      "hook_format": "question",
+      "video": "2026-12-09_2130_go-p42-table-driven-tests.mp4",
+      "status": "posted",
+      "youtube_id": "aq-ycDO0zoA",
+      "facebook_id": "1940618593707397",
+      "yt_first_comment": "Ugy1lqF3jLk-6Q1rtCl4AaABAg",
+      "fb_first_comment": "no Zapier action",
+      "posted_ist": "21:30"
     }
   ],
   "inspiring": {

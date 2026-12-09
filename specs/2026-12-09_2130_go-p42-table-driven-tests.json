@@ -1,0 +1,30 @@
+{
+ "voice": "am_michael", "speed": 1.0, "theme": "light", "still_scene": 2,
+ "scenes": [
+  {"title": [{"text": "10 tests, 1 loop?", "box": "red"}, {"text": "Yes, really!"}, {"text": "Go Part 42", "box": "yellow"}],
+   "image": {"type": "check", "kind": "cross", "items": ["TestAddSmall()", "TestAddZero()", "TestAddNegative()", "...copy, paste, repeat"]},
+   "face": "thinking", "palette": "blue",
+   "say": "Ten tests with just one loop? Yes, really! This is Go, Part 42: table-driven tests. Writing a new test function for every case gets boring fast."},
+  {"title": [{"text": "The table", "box": "yellow"}, {"text": "a slice of structs"}],
+   "image": {"type": "code", "file": "add_test.go", "lines": ["tests := []struct {", "    name string", "    a, b int", "    want int", "}{", "    {\"small\", 2, 3, 5},", "    {\"zero\", 0, 0, 0},", "    {\"negative\", -2, -3, -5},", "}"], "highlight": [5, 6, 7]},
+   "face": "happy", "palette": "orange",
+   "say": "Instead, make a table. It is a slice of structs. Each row has a name, the inputs, and the answer you want."},
+  {"title": [{"text": "One loop", "box": "yellow"}, {"text": "runs every row"}],
+   "image": {"type": "code", "file": "add_test.go", "lines": ["for _, tt := range tests {", "  t.Run(tt.name, func(t *testing.T) {", "    got := Add(tt.a, tt.b)", "    if got != tt.want {", "      t.Errorf(\"got %d, want %d\",", "        got, tt.want)", "    }", "  })", "}"], "highlight": [1]},
+   "face": "happy", "palette": "purple",
+   "say": "Then one loop goes over every row. t dot Run gives each row its own named sub-test."},
+  {"title": [{"text": "Run go test", "box": "yellow"}, {"text": "each row by name"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["$ go test -v"], "output": ["--- PASS: TestAdd (0.00s)", "  --- PASS: TestAdd/small", "  --- PASS: TestAdd/zero", "  --- PASS: TestAdd/negative", "ok   calc  0.002s"]},
+   "face": "happy", "palette": "blue",
+   "say": "Run go test, dash v. Every row passes, and each one shows up by its name."},
+  {"title": [{"text": "One bad row", "box": "red"}, {"text": "you see which one"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["// want -6 instead of -5", "$ go test"], "output": ["--- FAIL: TestAdd/negative", "add_test.go:19:", "  got -5, want -6", "FAIL"]},
+   "face": "worried", "palette": "orange",
+   "say": "Put a wrong answer in one row. Go tells you exactly which row failed: negative. Adding a new case is just one more line."},
+  {"title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 42", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check", "items": ["Table = slice of structs", "One loop over the rows", "t.Run names each case", "New case = one new line"]},
+   "banner": "Next: Part 43 - JSON and struct tags", "note": "Table or copy-paste?\nPick 1!",
+   "face": "happy", "palette": "purple",
+   "say": "Next time, JSON with struct tags. For ten test cases: table or copy-paste? Pick one! Follow CareerWithCode."}
+ ]
+}
