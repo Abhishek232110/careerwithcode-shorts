@@ -1,0 +1,120 @@
+1
+00:00:00,250 --> 00:00:01,561
+Big numbers can lie!
+
+2
+00:00:01,781 --> 00:00:02,775
+This is Data
+
+3
+00:00:02,775 --> 00:00:04,349
+Analytics, Part 24.
+
+4
+00:00:04,569 --> 00:00:05,487
+A metric is any
+
+5
+00:00:05,487 --> 00:00:06,528
+number you track.
+
+6
+00:00:06,748 --> 00:00:07,276
+A K P I
+
+7
+00:00:07,276 --> 00:00:08,559
+is the key metric
+
+8
+00:00:08,559 --> 00:00:09,917
+tied to your goal.
+
+9
+00:00:10,637 --> 00:00:11,241
+Here is a
+
+10
+00:00:11,241 --> 00:00:12,449
+small online shop.
+
+11
+00:00:12,669 --> 00:00:14,031
+In week two, visitors
+
+12
+00:00:14,031 --> 00:00:15,717
+doubled, from two thousand
+
+13
+00:00:15,717 --> 00:00:16,819
+to four thousand.
+
+14
+00:00:17,039 --> 00:00:18,162
+Looks great, right?
+
+15
+00:00:18,882 --> 00:00:21,177
+Conversion rate is orders divided
+
+16
+00:00:21,177 --> 00:00:23,334
+by visitors, times one hundred.
+
+17
+00:00:23,554 --> 00:00:25,423
+Average order is revenue
+
+18
+00:00:25,423 --> 00:00:26,825
+divided by orders.
+
+19
+00:00:27,545 --> 00:00:29,056
+Conversion fell from three
+
+20
+00:00:29,056 --> 00:00:30,393
+percent to two percent.
+
+21
+00:00:30,613 --> 00:00:32,077
+More visitors, but fewer
+
+22
+00:00:32,077 --> 00:00:32,808
+of them buy.
+
+23
+00:00:33,028 --> 00:00:34,113
+So watch the K
+
+24
+00:00:34,113 --> 00:00:35,120
+P I, not just
+
+25
+00:00:35,120 --> 00:00:36,282
+the big number.
+
+26
+00:00:37,002 --> 00:00:38,034
+Now you choose.
+
+27
+00:00:38,254 --> 00:00:39,875
+Visitors or conversion?
+
+28
+00:00:40,095 --> 00:00:41,474
+Pick one in the comments!
+
+29
+00:00:41,694 --> 00:00:44,241
+Follow CareerWithCode for Part 25,
+
+30
+00:00:44,241 --> 00:00:46,339
+what makes a good dashboard.
+
