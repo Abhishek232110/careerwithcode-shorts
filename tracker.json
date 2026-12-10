@@ -2,7 +2,7 @@
  "_note": "Updated automatically after every post. Edit next_part to jump a series forward/back.",
  "series": {
   "go": {
-   "next_part": 43,
+   "next_part": 44,
    "posted": [
     "Part 1: Hello World and package main",
     "Part 2: Variables: var vs :=",
@@ -45,7 +45,8 @@
     "Part 39: strings package tricks",
     "Part 40: Go modules: go mod init",
     "Part 41: Writing a test with go test",
-    "Part 42: Table-driven tests"
+    "Part 42: Table-driven tests",
+    "Part 43: JSON encode/decode with struct tags"
    ]
   },
   "python": {
@@ -120,32 +121,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-11-06",
-   "slot": "go",
-   "time": "21:30",
-   "title": "Go Part 25: Empty interface and any #shorts",
-   "tone": "friendly teacher",
-   "hook_format": "question",
-   "video": "2026-11-06_2130_go-p25-empty-interface-and-any.mp4",
-   "duration_s": 38.6,
-   "status": "posted",
-   "youtube_id": "gx1lASF5Y5I",
-   "facebook_id": "28869331942760693",
-   "facebook_type": "video",
-   "yt_first_comment": "Ugy6BvYWPuGpXf0qEdx4AaABAg",
-   "fb_first_comment": "no Zapier action"
-  },
-  {
-   "date": "2026-11-06 22:00",
-   "slot": "data_analytics",
-   "title": "Data Analytics Part 7: Pivot Tables in 60 Seconds #shorts",
-   "tone": "friendly teacher",
-   "hook_format": "question",
-   "style": "cwc-explainer light + indian character",
-   "video": "2026-11-06_2200_data_analytics-p07-pivot-tables.mp4",
-   "status": "posted: YouTube JK93v3Uvw-Y (UCZ6m5Lh_vmFjOLL_RAHNTxw), YouTube first comment UgzsdaXlT1KtnnZP2154AaABAg; Facebook video 1120068010882266 (page 926523670552408); fb first comment: no Zapier action; instagram skipped"
-  },
   {
    "date": "2026-11-07",
    "slot": "go",
@@ -1620,6 +1595,20 @@
    "yt_first_comment": "UgxL3zscTHWiDlOuawR4AaABAg",
    "fb_first_comment": "no Zapier action",
    "posted_ist": "09:00"
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "go",
+   "title": "Go Part 43: JSON encode/decode with struct tags #shorts",
+   "tone": "Friendly teacher",
+   "hook_format": "common-mistake",
+   "video": "2026-12-10_2130_go-p43-json-struct-tags.mp4",
+   "status": "posted",
+   "youtube_id": "tHKx7WGo0xg",
+   "facebook_id": "1066596605839731",
+   "yt_first_comment": "Ugy_aXWOc1dm_0KXqlt4AaABAg",
+   "fb_first_comment": "no Zapier action",
+   "posted_ist": "21:30"
   }
  ],
  "inspiring": {

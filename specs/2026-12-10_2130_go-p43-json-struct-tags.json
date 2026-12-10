@@ -1,0 +1,26 @@
+{
+ "voice": "am_michael", "speed": 1.0, "theme": "light", "still_scene": 2,
+ "scenes": [
+  {"title": [{"text": "Empty JSON: {}?", "box": "red"}, {"text": "Here is why!"}, {"text": "Go Part 43", "box": "yellow"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["type user struct {", "    name string", "    age  int", "}", "b, _ := json.Marshal(", "    user{\"Riya\", 21})", "fmt.Println(string(b))"], "highlight": [1, 2], "output": ["{}"]},
+   "face": "worried", "palette": "blue",
+   "say": "Why did my JSON come out empty? This is Go, Part 43: JSON with struct tags. Lowercase fields are private, so json dot Marshal skips them."},
+  {"title": [{"text": "Fix it", "box": "yellow"}, {"text": "capital + tags"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["type User struct {", "  Name  string `json:\"name\"`", "  Age   int    `json:\"age\"`", "  Email string `json:\"email,omitempty\"`", "}"], "highlight": [1, 2, 3]},
+   "face": "happy", "palette": "orange",
+   "say": "Fix it with capital field names. Then add a struct tag in back quotes to pick the JSON key name. Omitempty skips a field when it is empty."},
+  {"title": [{"text": "Encode", "box": "yellow"}, {"text": "struct to JSON"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["u := User{Name: \"Riya\", Age: 21}", "out, _ := json.Marshal(u)", "fmt.Println(string(out))"], "highlight": [1], "output": ["{\"name\":\"Riya\",\"age\":21}"]},
+   "face": "happy", "palette": "purple",
+   "say": "Now Marshal works. We get name and age in lowercase, and email is gone because it was empty."},
+  {"title": [{"text": "Decode", "box": "yellow"}, {"text": "JSON to struct"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["var u2 User", "err := json.Unmarshal(", "    []byte(`{\"name\":\"Aman\",\"age\":25}`),", "    &u2)", "fmt.Println(u2.Name, u2.Age, err)"], "highlight": [3], "output": ["Aman 25 <nil>"]},
+   "face": "happy", "palette": "blue",
+   "say": "To go back, use json dot Unmarshal. Pass a pointer to the struct, so Go can fill it in."},
+  {"title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 43", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check", "items": ["Capital fields = exported", "Tags set the JSON key", "omitempty skips empty", "Unmarshal needs &pointer"]},
+   "banner": "Next: Part 44 - tiny HTTP server", "note": "Marshal or Unmarshal\nfor decoding? Pick 1!",
+   "face": "happy", "palette": "purple",
+   "say": "Next time, a tiny HTTP server. Quick one: to decode JSON, Marshal or Unmarshal? Pick one! Follow CareerWithCode."}
+ ]
+}
