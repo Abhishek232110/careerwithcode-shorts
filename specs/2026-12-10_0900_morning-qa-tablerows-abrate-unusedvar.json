@@ -1,0 +1,53 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 1,
+ "title_yt": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+ "scenes": [
+  {
+   "title": [{"text": "3 questions", "box": "red"}, {"text": "Get all 3?"}, {"text": "Morning Quiz", "box": "yellow"}],
+   "image": {"type": "check", "kind": "steps", "items": ["Go: table tests", "Data: A/B test", "Interview: unused var"]},
+   "face": "happy", "palette": "orange",
+   "say": "Three questions. Can you get all three? Morning quiz!"
+  },
+  {
+   "title": [{"text": "Q1 Go", "box": "yellow"}, {"text": "how many pass?"}],
+   "image": {"type": "code", "file": "add_test.go", "lines": ["// Add(a, b) returns a + b", "tests := []struct {", "    name string", "    a, b, want int", "}{", "    {\"small\", 2, 3, 5},", "    {\"zero\", 0, 0, 0},", "    {\"big\", 10, 20, 40},", "}"], "highlight": [5, 6, 7]},
+   "face": "thinking", "palette": "blue",
+   "say": "Question one. Three rows in this test table. How many pass? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 1", "box": "yellow"}, {"text": "2 pass!"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["$ go test -v"], "output": ["got 30, want 40", "--- PASS: TestAdd/small", "--- PASS: TestAdd/zero", "--- FAIL: TestAdd/big"]},
+   "face": "happy", "palette": "purple",
+   "say": "Two pass. Ten plus twenty is thirty, not forty, so big fails."
+  },
+  {
+   "title": [{"text": "Q2 Data", "box": "yellow"}, {"text": "A or B?"}],
+   "image": {"type": "table", "file": "ab_test.csv", "cols": ["group", "visitors", "clicks"], "rows": [["A", "800", "40"], ["B", "1000", "45"]]},
+   "face": "thinking", "palette": "orange",
+   "say": "Question two. B got more clicks. But which group wins? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 2", "box": "yellow"}, {"text": "A wins!"}],
+   "image": {"type": "chart", "title": "Click rate (%)", "highlight": 0, "bars": [["A", 5], ["B", 4.5]]},
+   "face": "happy", "palette": "blue",
+   "say": "A wins! Compare rates, not clicks. Five percent beats four point five."
+  },
+  {
+   "title": [{"text": "Q3 Interview", "box": "red"}, {"text": "works or error?"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["func main() {", "    x := 5", "    fmt.Println(\"hi\")", "}"], "highlight": [1], "output": ["???"]},
+   "face": "thinking", "palette": "purple",
+   "say": "Interview question. x is never used. Works, or error? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 3", "box": "yellow"}, {"text": "Error!"}],
+   "image": {"type": "check", "kind": "check", "items": ["Q1: 2 rows pass", "Q2: A wins, 5% vs 4.5%", "Q3: compile error", "declared and not used: x"]},
+   "banner": "Follow CareerWithCode",
+   "note": "How many?\n1, 2 or 3?",
+   "face": "happy", "palette": "orange",
+   "say": "Error! Go will not compile an unused variable. How many did you get? One, two or three? Follow CareerWithCode!"
+  }
+ ]
+}
