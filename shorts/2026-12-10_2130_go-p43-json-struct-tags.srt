@@ -1,0 +1,112 @@
+1
+00:00:00,250 --> 00:00:01,377
+Why did my JSON
+
+2
+00:00:01,377 --> 00:00:02,504
+come out empty?
+
+3
+00:00:02,724 --> 00:00:04,573
+This is Go, Part 43:
+
+4
+00:00:04,573 --> 00:00:06,606
+JSON with struct tags.
+
+5
+00:00:06,826 --> 00:00:09,152
+Lowercase fields are private, so
+
+6
+00:00:09,152 --> 00:00:11,187
+json dot Marshal skips them.
+
+7
+00:00:11,907 --> 00:00:12,616
+Fix it with
+
+8
+00:00:12,616 --> 00:00:13,903
+capital field names.
+
+9
+00:00:14,123 --> 00:00:15,500
+Then add a struct tag
+
+10
+00:00:15,500 --> 00:00:16,942
+in back quotes to pick
+
+11
+00:00:16,942 --> 00:00:18,122
+the JSON key name.
+
+12
+00:00:18,342 --> 00:00:19,722
+Omitempty skips a field
+
+13
+00:00:19,722 --> 00:00:20,742
+when it is empty.
+
+14
+00:00:21,462 --> 00:00:22,703
+Now Marshal works.
+
+15
+00:00:22,923 --> 00:00:24,230
+We get name and age
+
+16
+00:00:24,230 --> 00:00:26,019
+in lowercase, and email is
+
+17
+00:00:26,019 --> 00:00:27,809
+gone because it was empty.
+
+18
+00:00:28,529 --> 00:00:29,746
+To go back, use
+
+19
+00:00:29,746 --> 00:00:31,288
+json dot Unmarshal.
+
+20
+00:00:31,508 --> 00:00:32,524
+Pass a pointer to
+
+21
+00:00:32,524 --> 00:00:33,540
+the struct, so Go
+
+22
+00:00:33,540 --> 00:00:34,436
+can fill it in.
+
+23
+00:00:35,156 --> 00:00:36,269
+Next time, a
+
+24
+00:00:36,269 --> 00:00:37,845
+tiny HTTP server.
+
+25
+00:00:38,065 --> 00:00:39,554
+Quick one: to decode
+
+26
+00:00:39,554 --> 00:00:41,565
+JSON, Marshal or Unmarshal?
+
+27
+00:00:41,785 --> 00:00:42,464
+Pick one!
+
+28
+00:00:42,684 --> 00:00:44,188
+Follow CareerWithCode.
+
