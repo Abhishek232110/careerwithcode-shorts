@@ -1,0 +1,167 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 3,
+ "scenes": [
+  {
+   "title": [
+    {
+     "text": "Big numbers",
+     "box": "red"
+    },
+    {
+     "text": "can lie!"
+    },
+    {
+     "text": "Data Analytics 24",
+     "box": "yellow"
+    }
+   ],
+   "image": {
+    "type": "flow",
+    "steps": [
+     [
+      "Goal",
+      "sell more"
+     ],
+     [
+      "Metrics",
+      "visitors, orders"
+     ],
+     [
+      "KPI",
+      "conversion rate"
+     ],
+     [
+      "Check it",
+      "every week"
+     ]
+    ]
+   },
+   "face": "thinking",
+   "palette": "blue",
+   "say": "Big numbers can lie! This is Data Analytics, Part 24. A metric is any number you track. A K P I is the key metric tied to your goal."
+  },
+  {
+   "title": [
+    {
+     "text": "Shop data",
+     "box": "yellow"
+    }
+   ],
+   "image": {
+    "type": "table",
+    "file": "shop.csv",
+    "cols": [
+     "week",
+     "visitors",
+     "orders",
+     "revenue"
+    ],
+    "rows": [
+     [
+      "1",
+      "2000",
+      "60",
+      "30000"
+     ],
+     [
+      "2",
+      "4000",
+      "80",
+      "36000"
+     ]
+    ]
+   },
+   "face": "happy",
+   "palette": "purple",
+   "say": "Here is a small online shop. In week two, visitors doubled, from two thousand to four thousand. Looks great, right?"
+  },
+  {
+   "title": [
+    {
+     "text": "Find the KPI",
+     "box": "yellow"
+    }
+   ],
+   "image": {
+    "type": "code",
+    "file": "kpi.py",
+    "lines": [
+     "import pandas as pd",
+     "df = pd.DataFrame({\"week\": [1, 2],",
+     "  \"visitors\": [2000, 4000], \"orders\": [60, 80],",
+     "  \"revenue\": [30000, 36000]})",
+     "df[\"conv_%\"] = df.orders / df.visitors * 100",
+     "df[\"avg_order\"] = df.revenue / df.orders",
+     "print(df[[\"week\", \"conv_%\", \"avg_order\"]])"
+    ],
+    "highlight": [
+     4
+    ],
+    "output": [
+     "   week  conv_%  avg_order",
+     "0     1     3.0      500.0",
+     "1     2     2.0      450.0"
+    ]
+   },
+   "face": "thinking",
+   "palette": "orange",
+   "say": "Conversion rate is orders divided by visitors, times one hundred. Average order is revenue divided by orders."
+  },
+  {
+   "title": [
+    {
+     "text": "KPI went down!",
+     "box": "red"
+    }
+   ],
+   "image": {
+    "type": "chart",
+    "title": "Conversion rate (%)",
+    "highlight": 1,
+    "bars": [
+     [
+      "Week 1",
+      3
+     ],
+     [
+      "Week 2",
+      2
+     ]
+    ]
+   },
+   "face": "worried",
+   "palette": "blue",
+   "say": "Conversion fell from three percent to two percent. More visitors, but fewer of them buy. So watch the K P I, not just the big number."
+  },
+  {
+   "title": [
+    {
+     "text": "Recap",
+     "box": "yellow"
+    },
+    {
+     "text": "Part 24",
+     "color": "yellow"
+    }
+   ],
+   "image": {
+    "type": "check",
+    "kind": "check",
+    "items": [
+     "Metric = any number you track",
+     "KPI = metric tied to a goal",
+     "Conversion = orders / visitors",
+     "Big numbers can hide drops"
+    ]
+   },
+   "banner": "Next: Part 25 - What makes a good dashboard",
+   "note": "Visitors or conversion?\nPick 1!",
+   "face": "happy",
+   "palette": "orange",
+   "say": "Now you choose. Visitors or conversion? Pick one in the comments! Follow CareerWithCode for Part 25, what makes a good dashboard."
+  }
+ ]
+}
