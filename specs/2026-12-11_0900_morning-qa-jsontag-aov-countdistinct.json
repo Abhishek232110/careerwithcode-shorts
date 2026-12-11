@@ -1,0 +1,53 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 1,
+ "title_yt": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+ "scenes": [
+  {
+   "title": [{"text": "3 questions", "box": "red"}, {"text": "Get all 3?"}, {"text": "Morning Quiz", "box": "yellow"}],
+   "image": {"type": "check", "kind": "steps", "items": ["Go: JSON tags", "Data: KPIs", "Interview: COUNT DISTINCT"]},
+   "face": "happy", "palette": "orange",
+   "say": "Three questions. Can you get all three? Morning quiz!"
+  },
+  {
+   "title": [{"text": "Q1 Go", "box": "yellow"}, {"text": "what prints?"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["type User struct {", "    Name string `json:\"name\"`", "    age  int", "}", "b, _ := json.Marshal(", "    User{\"Riya\", 21})", "fmt.Println(string(b))"], "highlight": [1, 2], "output": ["???"]},
+   "face": "thinking", "palette": "blue",
+   "say": "Question one. Name has a tag, age is lowercase. What prints? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 1", "box": "yellow"}, {"text": "No age!"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["$ go run main.go"], "output": ["{\"name\":\"Riya\"}"]},
+   "face": "happy", "palette": "purple",
+   "say": "Only name. Lowercase age is private, so Marshal skips it."
+  },
+  {
+   "title": [{"text": "Q2 Data", "box": "yellow"}, {"text": "up or down?"}],
+   "image": {"type": "table", "file": "shop.csv", "cols": ["week", "orders", "revenue"], "rows": [["1", "60", "30000"], ["2", "80", "36000"]]},
+   "face": "thinking", "palette": "orange",
+   "say": "Question two. Revenue went up. Did average order value go up or down? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 2", "box": "yellow"}, {"text": "Down!"}],
+   "image": {"type": "chart", "title": "Average order value", "highlight": 1, "bars": [["Week 1", 500], ["Week 2", 450]]},
+   "face": "happy", "palette": "blue",
+   "say": "Down! Revenue divided by orders. Five hundred fell to four fifty."
+  },
+  {
+   "title": [{"text": "Q3 Interview", "box": "red"}, {"text": "3 or 2?"}],
+   "image": {"type": "code", "file": "query.sql", "lines": ["-- city: Delhi, Delhi, Pune", "SELECT COUNT(DISTINCT city)", "FROM customers;"], "highlight": [1], "output": ["???"]},
+   "face": "thinking", "palette": "purple",
+   "say": "Interview question. Cities are Delhi, Delhi, Pune. Count distinct: three or two? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 3", "box": "yellow"}, {"text": "2!"}],
+   "image": {"type": "check", "kind": "check", "items": ["Q1: {\"name\":\"Riya\"}", "Q2: down, 500 to 450", "Q3: 2 cities", "DISTINCT drops repeats"]},
+   "banner": "Follow CareerWithCode",
+   "note": "How many?\n1, 2 or 3?",
+   "face": "happy", "palette": "orange",
+   "say": "Two! Distinct drops the repeat Delhi. How many did you get? One, two or three? Follow CareerWithCode!"
+  }
+ ]
+}

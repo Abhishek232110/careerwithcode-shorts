@@ -1609,6 +1609,18 @@
    "yt_first_comment": "UgziLJuQkhFxT4RK5HF4AaABAg",
    "fb_first_comment": "no Zapier action",
    "posted_ist": "22:00"
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "morning-qa",
+   "title": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+   "video": "2026-12-11_0900_morning-qa-jsontag-aov-countdistinct.mp4",
+   "status": "posted",
+   "youtube_id": "dOUggvsHzo4",
+   "facebook_id": "1904838227620915",
+   "yt_first_comment": "UgyRVosaPsO5XF-J8Dd4AaABAg",
+   "fb_first_comment": "no Zapier action",
+   "posted_ist": "09:00"
   }
  ],
  "inspiring": {
@@ -1848,6 +1860,13 @@
     "da_part": "Part 23: A/B testing basics",
     "interview": "Unused variable in Go (x := 5): works or error?",
     "status": "posted YouTube + Facebook 09:00 IST"
+   },
+   {
+    "date": "2026-12-11",
+    "go_part": "Part 43: JSON encode/decode with struct tags",
+    "da_part": "Part 24: KPIs and metrics",
+    "interview": "SQL COUNT(DISTINCT city) on Delhi, Delhi, Pune: 3 or 2?",
+    "status": "posted YouTube + Facebook 09:00 IST"
    }
   ],
   "interview_asked": [
@@ -1883,7 +1902,8 @@
    "SQL LIKE 'A%': starts or ends with A?",
    "Does Go have a while keyword: yes or no?",
    "SQL AVG of 10, 20 and NULL: 15 or 10?",
-   "Unused variable in Go (x := 5): works or error?"
+   "Unused variable in Go (x := 5): works or error?",
+   "SQL COUNT(DISTINCT city) on Delhi, Delhi, Pune: 3 or 2?"
   ]
  }
 }
