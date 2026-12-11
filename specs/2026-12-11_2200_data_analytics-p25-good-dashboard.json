@@ -1,0 +1,180 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 4,
+ "scenes": [
+  {
+   "title": [
+    {
+     "text": "Is your dashboard",
+     "box": "red"
+    },
+    {
+     "text": "too busy?"
+    },
+    {
+     "text": "Data Analytics 25",
+     "box": "yellow"
+    }
+   ],
+   "image": {
+    "type": "flow",
+    "steps": [
+     [
+      "One goal",
+      "what decision?"
+     ],
+     [
+      "3-5 KPIs",
+      "big, on top"
+     ],
+     [
+      "Right chart",
+      "bars to compare"
+     ],
+     [
+      "Add a target",
+      "good or bad?"
+     ]
+    ]
+   },
+   "face": "thinking",
+   "palette": "purple",
+   "say": "Is your dashboard too busy? This is Data Analytics, Part 25. A good dashboard follows four simple rules. One goal, a few K P Is, the right chart, and a target."
+  },
+  {
+   "title": [
+    {
+     "text": "Sales by region",
+     "box": "yellow"
+    }
+   ],
+   "image": {
+    "type": "table",
+    "file": "sales.csv",
+    "cols": [
+     "region",
+     "sales"
+    ],
+    "rows": [
+     [
+      "North",
+      "42000"
+     ],
+     [
+      "South",
+      "35000"
+     ],
+     [
+      "East",
+      "28000"
+     ],
+     [
+      "West",
+      "51000"
+     ]
+    ]
+   },
+   "face": "happy",
+   "palette": "blue",
+   "say": "Here is sales data for four regions. Our target is forty thousand per region. Which region needs help?"
+  },
+  {
+   "title": [
+    {
+     "text": "Compare to target",
+     "box": "yellow"
+    }
+   ],
+   "image": {
+    "type": "code",
+    "file": "dash.py",
+    "lines": [
+     "import pandas as pd",
+     "df = pd.DataFrame({",
+     "  \"region\": [\"North\", \"South\", \"East\", \"West\"],",
+     "  \"sales\": [42000, 35000, 28000, 51000]})",
+     "df[\"vs_target\"] = df.sales / 40000 * 100",
+     "s = df.sort_values(\"sales\", ascending=False)",
+     "print(s.to_string(index=False))"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "output": [
+     "region  sales  vs_target",
+     "  West  51000      127.5",
+     " North  42000      105.0",
+     " South  35000       87.5",
+     "  East  28000       70.0"
+    ]
+   },
+   "face": "thinking",
+   "palette": "orange",
+   "say": "We divide sales by the target and sort from biggest to smallest. Now the order tells a story."
+  },
+  {
+   "title": [
+    {
+     "text": "East needs help!",
+     "box": "red"
+    }
+   ],
+   "image": {
+    "type": "chart",
+    "title": "Sales vs target (%)",
+    "highlight": 3,
+    "bars": [
+     [
+      "West",
+      127.5
+     ],
+     [
+      "North",
+      105
+     ],
+     [
+      "South",
+      87.5
+     ],
+     [
+      "East",
+      70
+     ]
+    ]
+   },
+   "face": "worried",
+   "palette": "blue",
+   "say": "One sorted bar chart shows it in a second. East is at only seventy percent of target. That is what a good dashboard does."
+  },
+  {
+   "title": [
+    {
+     "text": "Recap",
+     "box": "yellow"
+    },
+    {
+     "text": "Part 25",
+     "color": "yellow"
+    }
+   ],
+   "image": {
+    "type": "check",
+    "kind": "check",
+    "items": [
+     "One goal per dashboard",
+     "3-5 KPIs on top",
+     "Sorted bars to compare",
+     "Always show the target"
+    ]
+   },
+   "banner": "Next: Part 26 - Data storytelling",
+   "note": "Table or chart?\nPick 1!",
+   "face": "happy",
+   "palette": "orange",
+   "say": "Now you choose. Table or chart? Pick one in the comments! Follow CareerWithCode for Part 26, data storytelling."
+  }
+ ]
+}

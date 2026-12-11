@@ -59,7 +59,7 @@
    ]
   },
   "data_analytics": {
-   "next_part": 25,
+   "next_part": 26,
    "posted": [
     "Part 1: What is Data Analytics? (the 4 steps)",
     "Part 2: Types of data: numbers, text, dates, categories",
@@ -84,7 +84,8 @@
     "Part 21: Percent change and growth",
     "Part 22: Correlation is not causation",
     "Part 23: A/B testing basics",
-    "Part 24: KPIs and metrics"
+    "Part 24: KPIs and metrics",
+    "Part 25: What makes a good dashboard"
    ]
   }
  },
@@ -123,21 +124,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-11-08",
-   "slot": "go",
-   "time": "21:30",
-   "title": "Go Part 27: Type switches #shorts",
-   "tone": "friendly teacher",
-   "hook_format": "question",
-   "video": "2026-11-08_2130_go-p27-type-switches.mp4",
-   "duration_s": 38.6,
-   "status": "posted",
-   "youtube_id": "E7XjoJnMWZI",
-   "youtube_first_comment": "UgwbJZa4myvkZqPHvEt4AaABAg",
-   "facebook": "not posted: Zapier task limit reached",
-   "fb_first_comment": "not posted (no Facebook post; also no Zapier comment action)"
-  },
   {
    "date": "2026-11-08",
    "slot": "data_analytics",
@@ -1605,6 +1591,20 @@
    "yt_first_comment": "UgyxO4BRCrTlrNwXahF4AaABAg",
    "fb_first_comment": "no Zapier action",
    "posted_ist": "21:30"
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "data_analytics",
+   "title": "Data Analytics Part 25: What makes a good dashboard #shorts",
+   "tone": "Friendly teacher",
+   "hook_format": "question",
+   "video": "2026-12-11_2200_data_analytics-p25-good-dashboard.mp4",
+   "status": "posted",
+   "youtube_id": "xTz0I5d9030",
+   "facebook_id": "1203299735593848",
+   "yt_first_comment": "UgyIotM9SUuefXihtIt4AaABAg",
+   "fb_first_comment": "no Zapier action",
+   "posted_ist": "22:00"
   }
  ],
  "inspiring": {

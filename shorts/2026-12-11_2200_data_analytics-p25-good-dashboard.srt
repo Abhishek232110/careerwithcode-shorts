@@ -1,0 +1,116 @@
+1
+00:00:00,250 --> 00:00:01,827
+Is your dashboard too busy?
+
+2
+00:00:02,047 --> 00:00:03,060
+This is Data
+
+3
+00:00:03,060 --> 00:00:04,663
+Analytics, Part 25.
+
+4
+00:00:04,883 --> 00:00:06,429
+A good dashboard follows
+
+5
+00:00:06,429 --> 00:00:07,589
+four simple rules.
+
+6
+00:00:07,809 --> 00:00:08,998
+One goal, a few K
+
+7
+00:00:08,998 --> 00:00:10,536
+P Is, the right chart,
+
+8
+00:00:10,536 --> 00:00:11,446
+and a target.
+
+9
+00:00:12,166 --> 00:00:13,325
+Here is sales data
+
+10
+00:00:13,325 --> 00:00:14,419
+for four regions.
+
+11
+00:00:14,639 --> 00:00:15,905
+Our target is forty
+
+12
+00:00:15,905 --> 00:00:17,238
+thousand per region.
+
+13
+00:00:17,458 --> 00:00:18,907
+Which region needs help?
+
+14
+00:00:19,627 --> 00:00:20,809
+We divide sales by
+
+15
+00:00:20,809 --> 00:00:22,056
+the target and sort
+
+16
+00:00:22,056 --> 00:00:23,696
+from biggest to smallest.
+
+17
+00:00:23,916 --> 00:00:24,723
+Now the order
+
+18
+00:00:24,723 --> 00:00:25,592
+tells a story.
+
+19
+00:00:26,312 --> 00:00:27,983
+One sorted bar chart shows
+
+20
+00:00:27,983 --> 00:00:28,947
+it in a second.
+
+21
+00:00:29,167 --> 00:00:30,233
+East is at only
+
+22
+00:00:30,233 --> 00:00:32,081
+seventy percent of target.
+
+23
+00:00:32,301 --> 00:00:33,093
+That is what a
+
+24
+00:00:33,093 --> 00:00:34,223
+good dashboard does.
+
+25
+00:00:34,943 --> 00:00:35,976
+Now you choose.
+
+26
+00:00:36,196 --> 00:00:37,317
+Table or chart?
+
+27
+00:00:37,537 --> 00:00:38,915
+Pick one in the comments!
+
+28
+00:00:39,135 --> 00:00:41,518
+Follow CareerWithCode for Part
+
+29
+00:00:41,518 --> 00:00:43,265
+26, data storytelling.
+
