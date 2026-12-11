@@ -1,0 +1,26 @@
+{
+ "voice": "am_michael", "speed": 1.0, "theme": "light", "still_scene": 1,
+ "scenes": [
+  {"title": [{"text": "A web server?", "box": "red"}, {"text": "In 10 lines!"}, {"text": "Go Part 44", "box": "yellow"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["import \"net/http\"", "", "func main() {", "  http.HandleFunc(\"/hello\", hello)", "  http.ListenAndServe(\":8080\", nil)", "}"], "highlight": [3, 4]},
+   "face": "happy", "palette": "blue",
+   "say": "A web server in ten lines? Yes, really! This is Go, Part 44: a tiny HTTP server with net slash http. No framework needed."},
+  {"title": [{"text": "The handler", "box": "yellow"}, {"text": "w and r"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["func hello(w http.ResponseWriter,", "           r *http.Request) {", "  name := r.URL.Query().Get(\"name\")", "  fmt.Fprintf(w, \"Hello, %s!\", name)", "}"], "highlight": [2, 3]},
+   "face": "thinking", "palette": "orange",
+   "say": "A handler gets two things. r is the request coming in. w is where you write the reply. Here we read the name from the URL and write hello back."},
+  {"title": [{"text": "How it flows", "box": "yellow"}, {"text": "request to reply"}],
+   "image": {"type": "flow", "steps": [["Browser", "GET /hello?name=Riya"], ["HandleFunc", "finds the handler"], ["hello()", "reads r, writes w"], ["Reply", "Hello, Riya!"]]},
+   "face": "happy", "palette": "purple",
+   "say": "The browser asks for slash hello. HandleFunc sends it to our hello function. It writes the reply, and the browser gets it."},
+  {"title": [{"text": "Run it!", "box": "yellow"}, {"text": "real output"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["$ go run main.go", "$ curl \"localhost:8080/hello?name=Riya\"", "$ curl localhost:8080/nope"], "highlight": [1], "output": ["Hello, Riya!", "404 page not found"]},
+   "face": "happy", "palette": "blue",
+   "say": "Run it, then call it with curl. We get, Hello, Riya! A path with no handler gets a 404, for free."},
+  {"title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 44", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check", "items": ["HandleFunc maps a path", "r = request in", "w = reply out", "ListenAndServe starts it"]},
+   "banner": "Next: Part 45 - context for timeouts", "note": "Read the request:\nw or r? Pick 1!",
+   "face": "happy", "palette": "purple",
+   "say": "Next time, context for timeouts. Quick one: to read the request, w or r? Pick one! Follow CareerWithCode."}
+ ]
+}

@@ -2,7 +2,7 @@
  "_note": "Updated automatically after every post. Edit next_part to jump a series forward/back.",
  "series": {
   "go": {
-   "next_part": 44,
+   "next_part": 45,
    "posted": [
     "Part 1: Hello World and package main",
     "Part 2: Variables: var vs :=",
@@ -46,7 +46,8 @@
     "Part 40: Go modules: go mod init",
     "Part 41: Writing a test with go test",
     "Part 42: Table-driven tests",
-    "Part 43: JSON encode/decode with struct tags"
+    "Part 43: JSON encode/decode with struct tags",
+    "Part 44: A tiny HTTP server with net/http"
    ]
   },
   "python": {
@@ -122,37 +123,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-11-07",
-   "slot": "data_analytics",
-   "time": "22:00",
-   "title": "Data Analytics Part 8: Cleaning Data - Duplicates and Blanks #shorts",
-   "tone": "friendly teacher",
-   "hook_format": "question",
-   "style": "cwc-explainer light + indian character",
-   "video": "2026-11-07_2200_data_analytics-p08-cleaning-duplicates-blanks.mp4",
-   "duration_s": 53.8,
-   "status": "posted",
-   "youtube_id": "HsujZPtV5TI",
-   "youtube_channel": "UCZ6m5Lh_vmFjOLL_RAHNTxw",
-   "youtube_first_comment": "UgwJFbhmzB51onn9oGl4AaABAg",
-   "facebook_video_id": "1916333356204114",
-   "facebook_page": "926523670552408",
-   "fb_first_comment": "no Zapier action",
-   "instagram": "skipped"
-  },
-  {
-   "date": "2026-11-08",
-   "slot": "morning-qa",
-   "time": "09:00",
-   "title": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
-   "video": "2026-11-08_0900_morning-qa-type-assertion-dupes-goroutines.mp4",
-   "duration_s": 55.2,
-   "go_part": "Part 26: Type assertions",
-   "da_part": "Part 8: Cleaning data: duplicates and blanks",
-   "interview": "Goroutine vs OS thread: which is lighter?",
-   "status": "rendered, not posted: the Zapier YouTube upload was denied by this session's permission check; Facebook not attempted"
-  },
   {
    "date": "2026-11-08",
    "slot": "go",
@@ -1621,6 +1591,20 @@
    "yt_first_comment": "UgyRVosaPsO5XF-J8Dd4AaABAg",
    "fb_first_comment": "no Zapier action",
    "posted_ist": "09:00"
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "go",
+   "title": "Go Part 44: A tiny HTTP server with net/http #shorts",
+   "tone": "Friendly teacher",
+   "hook_format": "question",
+   "video": "2026-12-11_2130_go-p44-http-server.mp4",
+   "status": "posted",
+   "youtube_id": "-2NrHCiOUfA",
+   "facebook_id": "1838856574066031",
+   "yt_first_comment": "UgyxO4BRCrTlrNwXahF4AaABAg",
+   "fb_first_comment": "no Zapier action",
+   "posted_ist": "21:30"
   }
  ],
  "inspiring": {
