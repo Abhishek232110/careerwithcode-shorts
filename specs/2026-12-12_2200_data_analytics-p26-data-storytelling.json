@@ -1,0 +1,212 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 3,
+ "scenes": [
+  {
+   "title": [
+    {
+     "text": "Numbers alone",
+     "box": "red"
+    },
+    {
+     "text": "bore people!"
+    },
+    {
+     "text": "Data Analytics 26",
+     "box": "yellow"
+    }
+   ],
+   "image": {
+    "type": "flow",
+    "steps": [
+     [
+      "Context",
+      "where we were"
+     ],
+     [
+      "Change",
+      "what moved"
+     ],
+     [
+      "Why",
+      "the reason"
+     ],
+     [
+      "Action",
+      "what to do"
+     ]
+    ]
+   },
+   "face": "thinking",
+   "palette": "purple",
+   "say": "Numbers alone bore people! This is Data Analytics, Part 26, data storytelling. A good data story has four steps. Context, change, why, and action."
+  },
+  {
+   "title": [
+    {
+     "text": "App signups",
+     "box": "yellow"
+    }
+   ],
+   "image": {
+    "type": "table",
+    "file": "signups.csv",
+    "cols": [
+     "month",
+     "signups"
+    ],
+    "rows": [
+     [
+      "Mar",
+      "1250"
+     ],
+     [
+      "Apr",
+      "1300"
+     ],
+     [
+      "May",
+      "900"
+     ],
+     [
+      "Jun",
+      "860"
+     ]
+    ]
+   },
+   "face": "happy",
+   "palette": "blue",
+   "say": "Here are app signups for four months. Just numbers. Can you see the story yet?"
+  },
+  {
+   "title": [
+    {
+     "text": "Find the change",
+     "box": "yellow"
+    }
+   ],
+   "image": {
+    "type": "code",
+    "file": "story.py",
+    "lines": [
+     "import pandas as pd",
+     "df = pd.DataFrame({",
+     "  \"month\": [\"Mar\", \"Apr\", \"May\", \"Jun\"],",
+     "  \"signups\": [1250, 1300, 900, 860]})",
+     "ch = df.signups.pct_change() * 100",
+     "df[\"change_%\"] = ch.round(1)",
+     "print(df.to_string(index=False))"
+    ],
+    "highlight": [
+     4,
+     5
+    ],
+    "output": [
+     "month  signups  change_%",
+     "  Mar     1250       NaN",
+     "  Apr     1300       4.0",
+     "  May      900     -30.8",
+     "  Jun      860      -4.4"
+    ]
+   },
+   "face": "thinking",
+   "palette": "orange",
+   "say": "We use percent change to compare each month with the one before. May dropped almost thirty one percent."
+  },
+  {
+   "title": [
+    {
+     "text": "May fell 31%!",
+     "box": "red"
+    }
+   ],
+   "image": {
+    "type": "chart",
+    "title": "Signups per month",
+    "highlight": 2,
+    "bars": [
+     [
+      "Mar",
+      1250
+     ],
+     [
+      "Apr",
+      1300
+     ],
+     [
+      "May",
+      900
+     ],
+     [
+      "Jun",
+      860
+     ]
+    ]
+   },
+   "face": "worried",
+   "palette": "blue",
+   "say": "The chart makes the drop easy to see. Signups fell in May, right after the price went up."
+  },
+  {
+   "title": [
+    {
+     "text": "Tell the story",
+     "box": "yellow"
+    }
+   ],
+   "image": {
+    "type": "flow",
+    "steps": [
+     [
+      "Context",
+      "grew to 1300"
+     ],
+     [
+      "Change",
+      "May fell 31%"
+     ],
+     [
+      "Why",
+      "price went up"
+     ],
+     [
+      "Action",
+      "test a lower price"
+     ]
+    ]
+   },
+   "face": "happy",
+   "palette": "purple",
+   "say": "Now tell it as a story. We grew to thirteen hundred. May fell thirty one percent after the price rise. So let's test a lower price."
+  },
+  {
+   "title": [
+    {
+     "text": "Recap",
+     "box": "yellow"
+    },
+    {
+     "text": "Part 26",
+     "color": "yellow"
+    }
+   ],
+   "image": {
+    "type": "check",
+    "kind": "check",
+    "items": [
+     "Start with context",
+     "Show the change",
+     "Explain why",
+     "End with an action"
+    ]
+   },
+   "banner": "Next: Part 27 - Excel vs SQL vs Python",
+   "note": "Numbers or story?\nPick 1!",
+   "face": "happy",
+   "palette": "orange",
+   "say": "Your turn. Numbers or story? Pick one in the comments! Follow CareerWithCode for Part 27, Excel versus SQL versus Python."
+  }
+ ]
+}

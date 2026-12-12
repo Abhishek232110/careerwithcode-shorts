@@ -1,0 +1,128 @@
+1
+00:00:00,250 --> 00:00:01,908
+Numbers alone bore people!
+
+2
+00:00:02,128 --> 00:00:03,884
+This is Data Analytics,
+
+3
+00:00:03,884 --> 00:00:05,945
+Part 26, data storytelling.
+
+4
+00:00:06,165 --> 00:00:07,288
+A good data story
+
+5
+00:00:07,288 --> 00:00:08,280
+has four steps.
+
+6
+00:00:08,500 --> 00:00:10,738
+Context, change, why, and action.
+
+7
+00:00:11,458 --> 00:00:12,595
+Here are app signups
+
+8
+00:00:12,595 --> 00:00:13,504
+for four months.
+
+9
+00:00:13,724 --> 00:00:14,745
+Just numbers.
+
+10
+00:00:14,965 --> 00:00:15,558
+Can you see
+
+11
+00:00:15,558 --> 00:00:16,313
+the story yet?
+
+12
+00:00:17,033 --> 00:00:18,372
+We use percent change
+
+13
+00:00:18,372 --> 00:00:19,710
+to compare each month
+
+14
+00:00:19,710 --> 00:00:20,985
+with the one before.
+
+15
+00:00:21,205 --> 00:00:22,219
+May dropped almost
+
+16
+00:00:22,219 --> 00:00:23,290
+thirty one percent.
+
+17
+00:00:24,010 --> 00:00:25,152
+The chart makes the
+
+18
+00:00:25,152 --> 00:00:26,174
+drop easy to see.
+
+19
+00:00:26,394 --> 00:00:28,003
+Signups fell in May, right
+
+20
+00:00:28,003 --> 00:00:29,488
+after the price went up.
+
+21
+00:00:30,208 --> 00:00:30,930
+Now tell it
+
+22
+00:00:30,930 --> 00:00:31,652
+as a story.
+
+23
+00:00:31,872 --> 00:00:33,553
+We grew to thirteen hundred.
+
+24
+00:00:33,773 --> 00:00:35,460
+May fell thirty one percent
+
+25
+00:00:35,460 --> 00:00:36,772
+after the price rise.
+
+26
+00:00:36,992 --> 00:00:37,849
+So let's test
+
+27
+00:00:37,849 --> 00:00:38,772
+a lower price.
+
+28
+00:00:39,492 --> 00:00:40,295
+Your turn.
+
+29
+00:00:40,515 --> 00:00:41,782
+Numbers or story?
+
+30
+00:00:42,002 --> 00:00:43,381
+Pick one in the comments!
+
+31
+00:00:43,601 --> 00:00:46,563
+Follow CareerWithCode for Part 27,
+
+32
+00:00:46,563 --> 00:00:49,263
+Excel versus SQL versus Python.
+
