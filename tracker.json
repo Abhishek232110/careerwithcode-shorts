@@ -125,22 +125,6 @@
  },
  "log": [
   {
-   "date": "2026-11-08",
-   "slot": "data_analytics",
-   "time": "22:00",
-   "title": "Data Analytics Part 9: SQL SELECT and WHERE #shorts",
-   "tone": "friendly teacher",
-   "hook_format": "question",
-   "style": "cwc-explainer light + indian character",
-   "video": "2026-11-08_2200_data_analytics-p09-sql-select-where.mp4",
-   "spec": "specs/2026-11-08_2200_data_analytics-p09-sql-select-where.json",
-   "duration_s": 40.3,
-   "status": "rendered, not posted: Zapier task limit reached (failed at the YouTube channel check). next_part left at 9 so the next run can post this video as-is.",
-   "youtube": "not posted: Zapier task limit reached",
-   "facebook": "not posted: Zapier task limit reached",
-   "instagram": "skipped"
-  },
-  {
    "date": "2026-11-09",
    "slot": "morning-qa",
    "time": "09:00",
@@ -1605,6 +1589,18 @@
    "yt_first_comment": "UgyIotM9SUuefXihtIt4AaABAg",
    "fb_first_comment": "no Zapier action",
    "posted_ist": "22:00"
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "morning-qa",
+   "title": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+   "video": "2026-12-12_0900_morning-qa-emptyname-target-zeroint.mp4",
+   "status": "posted",
+   "youtube_id": "1fL0S5Hx1-c",
+   "facebook_id": "1858647762265858",
+   "yt_first_comment": "UgxGKRZwRkhWKMJaBtB4AaABAg",
+   "fb_first_comment": "no Zapier action",
+   "posted_ist": "09:00"
   }
  ],
  "inspiring": {
@@ -1851,6 +1847,13 @@
     "da_part": "Part 24: KPIs and metrics",
     "interview": "SQL COUNT(DISTINCT city) on Delhi, Delhi, Pune: 3 or 2?",
     "status": "posted YouTube + Facebook 09:00 IST"
+   },
+   {
+    "date": "2026-12-12",
+    "go_part": "Part 44: A tiny HTTP server with net/http",
+    "da_part": "Part 25: What makes a good dashboard",
+    "interview": "Zero value of var n int in Go: 0 or nil?",
+    "status": "posted YouTube + Facebook 09:00 IST"
    }
   ],
   "interview_asked": [
@@ -1887,7 +1890,8 @@
    "Does Go have a while keyword: yes or no?",
    "SQL AVG of 10, 20 and NULL: 15 or 10?",
    "Unused variable in Go (x := 5): works or error?",
-   "SQL COUNT(DISTINCT city) on Delhi, Delhi, Pune: 3 or 2?"
+   "SQL COUNT(DISTINCT city) on Delhi, Delhi, Pune: 3 or 2?",
+   "Zero value of var n int in Go: 0 or nil?"
   ]
  }
 }

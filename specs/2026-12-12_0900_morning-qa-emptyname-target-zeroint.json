@@ -1,0 +1,53 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 1,
+ "title_yt": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+ "scenes": [
+  {
+   "title": [{"text": "3 questions", "box": "red"}, {"text": "Get all 3?"}, {"text": "Morning Quiz", "box": "yellow"}],
+   "image": {"type": "check", "kind": "steps", "items": ["Go: HTTP handler", "Data: dashboard target", "Interview: zero value"]},
+   "face": "happy", "palette": "purple",
+   "say": "Three questions. Can you get all three? Morning quiz!"
+  },
+  {
+   "title": [{"text": "Q1 Go", "box": "yellow"}, {"text": "what prints?"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["func hello(w http.ResponseWriter,", "           r *http.Request) {", "  name := r.URL.Query().Get(\"name\")", "  fmt.Fprintf(w, \"Hello, %s!\", name)", "}", "// curl localhost:8080/hello"], "highlight": [2, 5], "output": ["???"]},
+   "face": "thinking", "palette": "blue",
+   "say": "Question one. We call slash hello with no name. What prints? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 1", "box": "yellow"}, {"text": "Empty name!"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["$ curl localhost:8080/hello"], "output": ["Hello, !"]},
+   "face": "happy", "palette": "orange",
+   "say": "Hello, comma, nothing! A missing query value gives an empty string, not an error."
+  },
+  {
+   "title": [{"text": "Q2 Data", "box": "yellow"}, {"text": "how many?"}],
+   "image": {"type": "table", "file": "sales.csv", "cols": ["region", "sales"], "rows": [["North", "38000"], ["South", "46000"], ["East", "52000"], ["West", "31000"]]},
+   "face": "thinking", "palette": "purple",
+   "say": "Question two. The target is forty thousand. How many regions beat it? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 2", "box": "yellow"}, {"text": "Just 2!"}],
+   "image": {"type": "chart", "title": "Sales vs target (%)", "highlight": 3, "bars": [["East", 130], ["South", 115], ["North", 95], ["West", 77.5]]},
+   "face": "happy", "palette": "blue",
+   "say": "Two! East and South. A sorted chart with the target shows it in a second."
+  },
+  {
+   "title": [{"text": "Q3 Interview", "box": "red"}, {"text": "0 or nil?"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["var n int", "fmt.Println(n)"], "highlight": [0], "output": ["???"]},
+   "face": "thinking", "palette": "orange",
+   "say": "Interview question. An int with no value. Does it print zero or nil? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 3", "box": "yellow"}, {"text": "0!"}],
+   "image": {"type": "check", "kind": "check", "items": ["Q1: Hello, !", "Q2: 2 regions", "Q3: 0", "Go zero values: 0, \"\", false"]},
+   "banner": "Follow CareerWithCode",
+   "note": "How many?\n1, 2 or 3?",
+   "face": "happy", "palette": "purple",
+   "say": "Zero! Every Go type starts at its zero value. How many did you get? One, two or three? Follow CareerWithCode!"
+  }
+ ]
+}
