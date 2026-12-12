@@ -1,0 +1,108 @@
+1
+00:00:00,250 --> 00:00:00,890
+Is your code
+
+2
+00:00:00,890 --> 00:00:02,063
+stuck waiting forever?
+
+3
+00:00:02,283 --> 00:00:03,707
+This is Go, Part
+
+4
+00:00:03,707 --> 00:00:05,932
+45: context for timeouts.
+
+5
+00:00:06,152 --> 00:00:07,416
+With timeout gives you
+
+6
+00:00:07,416 --> 00:00:08,564
+a context that gives
+
+7
+00:00:08,564 --> 00:00:09,712
+up after one second.
+
+8
+00:00:10,432 --> 00:00:11,163
+The slow work
+
+9
+00:00:11,163 --> 00:00:12,286
+takes three seconds.
+
+10
+00:00:12,506 --> 00:00:14,649
+With select, it also listens
+
+11
+00:00:14,649 --> 00:00:15,874
+to ctx dot Done.
+
+12
+00:00:16,094 --> 00:00:17,764
+Whichever comes first wins.
+
+13
+00:00:18,484 --> 00:00:19,791
+The timeout fires at
+
+14
+00:00:19,791 --> 00:00:21,294
+one second, long before
+
+15
+00:00:21,294 --> 00:00:22,470
+the work finishes.
+
+16
+00:00:22,690 --> 00:00:24,418
+So ctx dot Done closes
+
+17
+00:00:24,418 --> 00:00:26,303
+and we return the error.
+
+18
+00:00:27,023 --> 00:00:28,030
+Run it, and we
+
+19
+00:00:28,030 --> 00:00:30,259
+get: context deadline exceeded.
+
+20
+00:00:30,479 --> 00:00:31,944
+No hanging, no waiting.
+
+21
+00:00:32,164 --> 00:00:33,185
+And defer cancel
+
+22
+00:00:33,185 --> 00:00:34,206
+frees the timer.
+
+23
+00:00:34,926 --> 00:00:36,531
+Next time, worker pools.
+
+24
+00:00:36,751 --> 00:00:38,235
+Quick one: to stop slow
+
+25
+00:00:38,235 --> 00:00:39,718
+work, context or sleep?
+
+26
+00:00:39,938 --> 00:00:40,618
+Pick one!
+
+27
+00:00:40,838 --> 00:00:42,341
+Follow CareerWithCode.
+
