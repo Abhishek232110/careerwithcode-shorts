@@ -45,7 +45,8 @@
     "Table-driven tests",
     "JSON encode/decode with struct tags",
     "A tiny HTTP server with net/http",
-    "context for timeouts"
+    "context for timeouts",
+    "Worker pools with goroutines"
   ],
   "python": [
     "print and f-strings",

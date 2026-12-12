@@ -1,0 +1,26 @@
+{
+ "voice": "am_michael", "speed": 1.0, "theme": "light", "still_scene": 1,
+ "scenes": [
+  {"title": [{"text": "Stuck forever?", "box": "red"}, {"text": "Add a timeout!"}, {"text": "Go Part 45", "box": "yellow"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["ctx, cancel := context.WithTimeout(", "    context.Background(), 1*time.Second)", "defer cancel()", "", "err := slowWork(ctx)"], "highlight": [0, 2]},
+   "face": "worried", "palette": "blue",
+   "say": "Is your code stuck waiting forever? This is Go, Part 45: context for timeouts. With timeout gives you a context that gives up after one second."},
+  {"title": [{"text": "Listen for", "box": "yellow"}, {"text": "ctx.Done()"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["func slowWork(ctx context.Context) error {", "  select {", "  case <-time.After(3 * time.Second):", "    return nil", "  case <-ctx.Done():", "    return ctx.Err()", "  }", "}"], "highlight": [4, 5]},
+   "face": "thinking", "palette": "orange",
+   "say": "The slow work takes three seconds. With select, it also listens to ctx dot Done. Whichever comes first wins."},
+  {"title": [{"text": "Who wins?", "box": "yellow"}, {"text": "1s vs 3s"}],
+   "image": {"type": "flow", "steps": [["Start", "timer: 1 second"], ["slowWork", "needs 3 seconds"], ["1s passes", "ctx.Done() closes"], ["Return", "ctx.Err()"]]},
+   "face": "happy", "palette": "purple",
+   "say": "The timeout fires at one second, long before the work finishes. So ctx dot Done closes and we return the error."},
+  {"title": [{"text": "Run it!", "box": "yellow"}, {"text": "real output"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["$ go run main.go"], "highlight": [0], "output": ["error: context deadline exceeded"]},
+   "face": "happy", "palette": "blue",
+   "say": "Run it, and we get: context deadline exceeded. No hanging, no waiting. And defer cancel frees the timer."},
+  {"title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 45", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check", "items": ["WithTimeout sets a limit", "always defer cancel()", "select on ctx.Done()", "ctx.Err() says why"]},
+   "banner": "Next: Part 46 - worker pools", "note": "context or sleep?\nPick 1!",
+   "face": "happy", "palette": "purple",
+   "say": "Next time, worker pools. Quick one: to stop slow work, context or sleep? Pick one! Follow CareerWithCode."}
+ ]
+}

@@ -2,7 +2,7 @@
  "_note": "Updated automatically after every post. Edit next_part to jump a series forward/back.",
  "series": {
   "go": {
-   "next_part": 45,
+   "next_part": 46,
    "posted": [
     "Part 1: Hello World and package main",
     "Part 2: Variables: var vs :=",
@@ -47,7 +47,8 @@
     "Part 41: Writing a test with go test",
     "Part 42: Table-driven tests",
     "Part 43: JSON encode/decode with struct tags",
-    "Part 44: A tiny HTTP server with net/http"
+    "Part 44: A tiny HTTP server with net/http",
+    "Part 45: context for timeouts"
    ]
   },
   "python": {
@@ -124,22 +125,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-11-09",
-   "slot": "morning-qa",
-   "time": "09:00",
-   "title": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
-   "video": "2026-11-09_0900_morning-qa-type-switch-dropna-having.mp4",
-   "spec": "specs/2026-11-09_0900_morning-qa-type-switch-dropna-having.json",
-   "duration_s": 52.2,
-   "go_part": "Part 27: Type switches",
-   "da_part": "Part 8: Cleaning data: duplicates and blanks",
-   "interview": "WHERE vs HAVING: which filters groups?",
-   "status": "rendered, not posted: Zapier task limit reached on every try (6 tries, 08:41 to 10:25 IST). Video is ready in shorts/ to post as-is once Zapier has tasks.",
-   "youtube": "not posted: Your Zapier account has reached its task limit for the current billing period.",
-   "facebook": "not posted: Your Zapier account has reached its task limit for the current billing period.",
-   "fb_first_comment": "no Zapier action"
-  },
   {
    "date": "2026-11-09",
    "slot": "go",
@@ -1601,6 +1586,21 @@
    "yt_first_comment": "UgxGKRZwRkhWKMJaBtB4AaABAg",
    "fb_first_comment": "no Zapier action",
    "posted_ist": "09:00"
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "go",
+   "title": "Go Part 45: context for timeouts #shorts",
+   "tone": "Friendly teacher",
+   "hook_format": "bold-claim",
+   "video": "2026-12-12_2130_go-p45-context-timeouts.mp4",
+   "status": "posted",
+   "youtube_id": "O3V4XT9gv0E",
+   "facebook_id": "4174072136218489",
+   "yt_first_comment": "UgzltkJ1jCAZQHNNfFl4AaABAg",
+   "fb_first_comment": "no Zapier action",
+   "posted_ist": "21:30",
+   "note": "curriculum go list ended at Part 45; appended Part 46 'Worker pools with goroutines'"
   }
  ],
  "inspiring": {
