@@ -46,7 +46,7 @@
     "JSON encode/decode with struct tags",
     "A tiny HTTP server with net/http",
     "context for timeouts",
-    "Worker pools with goroutines"
+    "Worker pools with goroutines", "Rate limiting with time.Ticker"
   ],
   "python": [
     "print and f-strings",

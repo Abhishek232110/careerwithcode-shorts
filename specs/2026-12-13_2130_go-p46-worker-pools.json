@@ -1,0 +1,26 @@
+{
+ "voice": "am_michael", "speed": 1.0, "theme": "light", "still_scene": 1,
+ "scenes": [
+  {"title": [{"text": "1000 goroutines?", "box": "red"}, {"text": "Use 3 workers!"}, {"text": "Go Part 46", "box": "yellow"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["jobs := make(chan int, 5)", "results := make(chan int, 5)", "", "for w := 1; w <= 3; w++ {", "    go worker(w, jobs, results)", "}"], "highlight": [3, 4]},
+   "face": "worried", "palette": "blue",
+   "say": "Starting a thousand goroutines? Try three workers! This is Go, Part 46: worker pools. We make a jobs channel, a results channel, and start just three workers."},
+  {"title": [{"text": "The worker", "box": "yellow"}, {"text": "range jobs"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["func worker(id int, jobs <-chan int,", "            results chan<- int) {", "    for j := range jobs {", "        results <- j * j", "    }", "}"], "highlight": [2, 3]},
+   "face": "thinking", "palette": "orange",
+   "say": "Each worker loops over the jobs channel. It takes a number, squares it, and sends it to results. When jobs is closed, the loop ends."},
+  {"title": [{"text": "How it flows", "box": "yellow"}, {"text": "5 jobs, 3 workers"}],
+   "image": {"type": "flow", "steps": [["Send", "jobs 1 to 5"], ["close(jobs)", "no more work"], ["3 workers", "share the jobs"], ["Collect", "5 results"]]},
+   "face": "happy", "palette": "purple",
+   "say": "Main sends five jobs, then closes the channel. The three workers share the work, and main collects five results."},
+  {"title": [{"text": "Run it!", "box": "yellow"}, {"text": "real output"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["$ go run main.go"], "highlight": [0], "output": ["3 workers, 5 jobs", "total: 55"]},
+   "face": "happy", "palette": "blue",
+   "say": "Run it, and the total is fifty five. One plus four plus nine plus sixteen plus twenty five. Order can change, the total never does."},
+  {"title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 46", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check", "items": ["jobs channel in", "fixed number of workers", "close(jobs) when done", "read every result"]},
+   "banner": "Next: Part 47 - rate limits", "note": "3 workers or 1000?\nPick 1!",
+   "face": "happy", "palette": "purple",
+   "say": "Next time, rate limiting. Quick one: for a big job list, three workers or a thousand goroutines? Pick one! Follow CareerWithCode."}
+ ]
+}

@@ -1,0 +1,124 @@
+1
+00:00:00,250 --> 00:00:02,269
+Starting a thousand goroutines?
+
+2
+00:00:02,489 --> 00:00:03,700
+Try three workers!
+
+3
+00:00:03,920 --> 00:00:05,388
+This is Go, Part
+
+4
+00:00:05,388 --> 00:00:06,949
+46: worker pools.
+
+5
+00:00:07,169 --> 00:00:08,600
+We make a jobs channel,
+
+6
+00:00:08,600 --> 00:00:10,342
+a results channel, and start
+
+7
+00:00:10,342 --> 00:00:11,523
+just three workers.
+
+8
+00:00:12,243 --> 00:00:13,602
+Each worker loops over
+
+9
+00:00:13,602 --> 00:00:14,651
+the jobs channel.
+
+10
+00:00:14,871 --> 00:00:15,904
+It takes a number,
+
+11
+00:00:15,904 --> 00:00:17,109
+squares it, and sends
+
+12
+00:00:17,109 --> 00:00:17,913
+it to results.
+
+13
+00:00:18,133 --> 00:00:19,382
+When jobs is closed,
+
+14
+00:00:19,382 --> 00:00:20,257
+the loop ends.
+
+15
+00:00:20,977 --> 00:00:22,475
+Main sends five jobs,
+
+16
+00:00:22,475 --> 00:00:24,186
+then closes the channel.
+
+17
+00:00:24,406 --> 00:00:25,834
+The three workers share
+
+18
+00:00:25,834 --> 00:00:26,952
+the work, and main
+
+19
+00:00:26,952 --> 00:00:28,318
+collects five results.
+
+20
+00:00:29,038 --> 00:00:29,997
+Run it, and the
+
+21
+00:00:29,997 --> 00:00:31,277
+total is fifty five.
+
+22
+00:00:31,497 --> 00:00:33,125
+One plus four plus nine
+
+23
+00:00:33,125 --> 00:00:35,249
+plus sixteen plus twenty five.
+
+24
+00:00:35,469 --> 00:00:36,870
+Order can change, the
+
+25
+00:00:36,870 --> 00:00:38,004
+total never does.
+
+26
+00:00:38,724 --> 00:00:40,260
+Next time, rate limiting.
+
+27
+00:00:40,480 --> 00:00:41,794
+Quick one: for a big
+
+28
+00:00:41,794 --> 00:00:43,503
+job list, three workers or
+
+29
+00:00:43,503 --> 00:00:44,949
+a thousand goroutines?
+
+30
+00:00:45,169 --> 00:00:45,848
+Pick one!
+
+31
+00:00:46,068 --> 00:00:47,572
+Follow CareerWithCode.
+
