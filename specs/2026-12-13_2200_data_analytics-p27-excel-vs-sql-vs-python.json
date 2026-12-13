@@ -1,0 +1,50 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 5,
+ "scenes": [
+  {
+   "title": [{"text": "Which tool wins?", "box": "red"}, {"text": "Data Analytics 27", "box": "yellow"}],
+   "image": {"type": "table", "file": "sales.csv", "cols": ["region", "sales"],
+     "rows": [["North", "250"], ["South", "180"], ["North", "380"], ["East", "120"], ["South", "220"]]},
+   "face": "thinking", "palette": "purple",
+   "say": "Excel, SQL or Python? Which one wins? This is Data Analytics, Part 27. Let's answer one question with all three: total sales for each region."
+  },
+  {
+   "title": [{"text": "Excel", "box": "yellow"}, {"text": "small + quick"}],
+   "image": {"type": "code", "file": "sales.xlsx", "lines": ["=SUMIF(A2:A6,\"North\",B2:B6)", "=SUMIF(A2:A6,\"South\",B2:B6)", "=SUMIF(A2:A6,\"East\",B2:B6)"], "highlight": [0],
+     "output": ["North = 630", "South = 400", "East  = 120"]},
+   "face": "happy", "palette": "blue",
+   "say": "Excel is perfect for small data you can see. One SUMIF formula per region. North is six hundred thirty."
+  },
+  {
+   "title": [{"text": "SQL", "box": "yellow"}, {"text": "big databases"}],
+   "image": {"type": "code", "file": "query.sql", "lines": ["SELECT region,", "  SUM(sales) AS total", "FROM sales", "GROUP BY region", "ORDER BY total DESC;"], "highlight": [3],
+     "output": ["region | total", "North  |   630", "South  |   400", "East   |   120"]},
+   "face": "happy", "palette": "orange",
+   "say": "SQL is for data stored in a database. Millions of rows? No problem. GROUP BY gives every total in one query."
+  },
+  {
+   "title": [{"text": "Python", "box": "yellow"}, {"text": "automate it"}],
+   "image": {"type": "code", "file": "totals.py", "lines": ["import pandas as pd", "df = pd.read_csv(\"sales.csv\")", "t = df.groupby(\"region\")[\"sales\"].sum()", "print(t.sort_values(ascending=False))"], "highlight": [2],
+     "output": ["region", "North    630", "South    400", "East     120"]},
+   "face": "thinking", "palette": "purple",
+   "say": "Python with pandas does the same, but you can run it every day automatically, and clean messy data too."
+  },
+  {
+   "title": [{"text": "Same answer!", "box": "red"}],
+   "image": {"type": "chart", "title": "Total sales by region", "highlight": 0, "bars": [["North", 630], ["South", 400], ["East", 120]]},
+   "face": "happy", "palette": "blue",
+   "say": "All three give the same answer. North wins with six hundred thirty. The tool just depends on your data size and job."
+  },
+  {
+   "title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 27", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check", "items": ["Excel: small, quick sheets", "SQL: big databases", "Python: automate + clean", "Start with Excel, then SQL"]},
+   "banner": "Next: Part 28 - Portfolio project ideas",
+   "note": "Excel, SQL or Python?\nPick 1!",
+   "face": "happy", "palette": "orange",
+   "say": "Your turn. Excel, SQL or Python? Pick one in the comments! Follow CareerWithCode for Part 28, portfolio project ideas."
+  }
+ ]
+}
