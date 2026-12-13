@@ -127,19 +127,6 @@
  },
  "log": [
   {
-   "date": "2026-11-09",
-   "slot": "data_analytics",
-   "time": "22:00",
-   "title": "Data Analytics Part 9: SQL SELECT and WHERE #shorts",
-   "video": "2026-11-08_2200_data_analytics-p09-sql-select-where.mp4",
-   "spec": "specs/2026-11-08_2200_data_analytics-p09-sql-select-where.json",
-   "status": "not posted: Zapier task limit reached (failed at the YouTube channel check, 21:51 IST). Reused the already-rendered Part 9 video; next_part left at 9 so the next run can post it as-is.",
-   "youtube": "not posted: Zapier task limit reached",
-   "facebook": "not posted: Zapier task limit reached",
-   "instagram": "skipped",
-   "first_comments": "not posted"
-  },
-  {
    "date": "2026-11-10",
    "slot": "morning-qa",
    "time": "09:00",
@@ -1599,6 +1586,17 @@
    "yt_first_comment": "UgzV3RWXB642J1xfENN4AaABAg",
    "fb_first_comment": "no Zapier action",
    "posted_ist": "22:00"
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "morning-qa",
+   "title": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+   "video": "2026-12-13_0900_morning-qa-ctxtimeout-pctdrop-sumempty.mp4",
+   "youtube_id": "byP5bxDTfu8",
+   "facebook_id": "2628376424292936",
+   "yt_first_comment": "UgzuiccidpfjZ7Y05m54AaABAg",
+   "fb_first_comment": "no Zapier action",
+   "status": "posted YouTube + Facebook 09:00 IST"
   }
  ],
  "inspiring": {
@@ -1852,6 +1850,13 @@
     "da_part": "Part 25: What makes a good dashboard",
     "interview": "Zero value of var n int in Go: 0 or nil?",
     "status": "posted YouTube + Facebook 09:00 IST"
+   },
+   {
+    "date": "2026-12-13",
+    "go_part": "Part 45: context for timeouts",
+    "da_part": "Part 26: Data storytelling",
+    "interview": "SQL SUM on an empty table: 0 or NULL?",
+    "status": "posted YouTube + Facebook 09:00 IST"
    }
   ],
   "interview_asked": [
@@ -1889,7 +1894,8 @@
    "SQL AVG of 10, 20 and NULL: 15 or 10?",
    "Unused variable in Go (x := 5): works or error?",
    "SQL COUNT(DISTINCT city) on Delhi, Delhi, Pune: 3 or 2?",
-   "Zero value of var n int in Go: 0 or nil?"
+   "Zero value of var n int in Go: 0 or nil?",
+   "SQL SUM on an empty table: 0 or NULL?"
   ]
  }
 }

@@ -1,0 +1,53 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 1,
+ "title_yt": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+ "scenes": [
+  {
+   "title": [{"text": "3 questions", "box": "red"}, {"text": "Get all 3?"}, {"text": "Morning Quiz", "box": "yellow"}],
+   "image": {"type": "check", "kind": "steps", "items": ["Go: context timeout", "Data: percent change", "Interview: SUM of no rows"]},
+   "face": "happy", "palette": "purple",
+   "say": "Three questions. Can you get all three? Morning quiz!"
+  },
+  {
+   "title": [{"text": "Q1 Go", "box": "yellow"}, {"text": "what prints?"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["ctx, cancel := context.WithTimeout(", "    context.Background(), 1*time.Second)", "defer cancel()", "select {", "case <-time.After(3 * time.Second):", "  fmt.Println(\"done\")", "case <-ctx.Done():", "  fmt.Println(ctx.Err())", "}"], "highlight": [1, 4], "output": ["???"]},
+   "face": "thinking", "palette": "blue",
+   "say": "Question one. A one second timeout, but the work needs three. What prints? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 1", "box": "yellow"}, {"text": "Timeout wins!"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["$ go run main.go"], "output": ["context deadline exceeded"]},
+   "face": "happy", "palette": "orange",
+   "say": "Context deadline exceeded! The timeout fires first, so done never prints."
+  },
+  {
+   "title": [{"text": "Q2 Data", "box": "yellow"}, {"text": "% change?"}],
+   "image": {"type": "table", "file": "visits.csv", "cols": ["month", "visits"], "rows": [["May", "800"], ["Jun", "600"]]},
+   "face": "thinking", "palette": "purple",
+   "say": "Question two. Visits went from eight hundred to six hundred. What is the percent change? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 2", "box": "yellow"}, {"text": "-25%"}],
+   "image": {"type": "code", "file": "change.py", "lines": ["old, new = 800, 600", "print((new - old) / old * 100)"], "highlight": [1], "output": ["-25.0"]},
+   "face": "happy", "palette": "blue",
+   "say": "Minus twenty five percent! Divide by the old value, not the new one."
+  },
+  {
+   "title": [{"text": "Q3 Interview", "box": "red"}, {"text": "0 or NULL?"}],
+   "image": {"type": "code", "file": "query.sql", "lines": ["-- orders table is empty", "SELECT SUM(amount)", "FROM orders;"], "highlight": [1], "output": ["???"]},
+   "face": "thinking", "palette": "orange",
+   "say": "Interview question. SUM on an empty table. Zero or NULL? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 3", "box": "yellow"}, {"text": "NULL!"}],
+   "image": {"type": "check", "kind": "check", "items": ["Q1: deadline exceeded", "Q2: -25%", "Q3: NULL", "Want 0? COALESCE(SUM(x), 0)"]},
+   "banner": "Follow CareerWithCode",
+   "note": "How many?\n1, 2 or 3?",
+   "face": "happy", "palette": "purple",
+   "say": "NULL! Use coalesce to get zero. How many did you get? One, two or three? Follow CareerWithCode!"
+  }
+ ]
+}
