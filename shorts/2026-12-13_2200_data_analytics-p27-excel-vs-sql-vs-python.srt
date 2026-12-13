@@ -1,0 +1,128 @@
+1
+00:00:00,250 --> 00:00:02,018
+Excel, SQL or Python?
+
+2
+00:00:02,238 --> 00:00:03,298
+Which one wins?
+
+3
+00:00:03,519 --> 00:00:04,569
+This is Data
+
+4
+00:00:04,569 --> 00:00:06,232
+Analytics, Part 27.
+
+5
+00:00:06,452 --> 00:00:08,126
+Let's answer one question
+
+6
+00:00:08,126 --> 00:00:09,532
+with all three: total
+
+7
+00:00:09,532 --> 00:00:11,006
+sales for each region.
+
+8
+00:00:11,726 --> 00:00:13,357
+Excel is perfect for small
+
+9
+00:00:13,357 --> 00:00:14,423
+data you can see.
+
+10
+00:00:14,643 --> 00:00:16,626
+One SUMIF formula per region.
+
+11
+00:00:16,846 --> 00:00:18,664
+North is six hundred thirty.
+
+12
+00:00:19,384 --> 00:00:20,576
+SQL is for data
+
+13
+00:00:20,576 --> 00:00:22,245
+stored in a database.
+
+14
+00:00:22,465 --> 00:00:23,763
+Millions of rows?
+
+15
+00:00:23,983 --> 00:00:24,964
+No problem.
+
+16
+00:00:25,184 --> 00:00:26,439
+GROUP BY gives every
+
+17
+00:00:26,439 --> 00:00:27,632
+total in one query.
+
+18
+00:00:28,352 --> 00:00:30,127
+Python with pandas does the
+
+19
+00:00:30,127 --> 00:00:31,507
+same, but you can run
+
+20
+00:00:31,507 --> 00:00:33,545
+it every day automatically, and
+
+21
+00:00:33,545 --> 00:00:34,926
+clean messy data too.
+
+22
+00:00:35,646 --> 00:00:36,492
+All three give
+
+23
+00:00:36,492 --> 00:00:37,459
+the same answer.
+
+24
+00:00:37,679 --> 00:00:38,620
+North wins with
+
+25
+00:00:38,620 --> 00:00:39,812
+six hundred thirty.
+
+26
+00:00:40,032 --> 00:00:41,532
+The tool just depends on
+
+27
+00:00:41,532 --> 00:00:42,969
+your data size and job.
+
+28
+00:00:43,689 --> 00:00:44,493
+Your turn.
+
+29
+00:00:44,713 --> 00:00:46,481
+Excel, SQL or Python?
+
+30
+00:00:46,701 --> 00:00:48,080
+Pick one in the comments!
+
+31
+00:00:48,300 --> 00:00:50,857
+Follow CareerWithCode for Part
+
+32
+00:00:50,857 --> 00:00:53,244
+28, portfolio project ideas.
+
