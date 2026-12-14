@@ -1,0 +1,128 @@
+1
+00:00:00,250 --> 00:00:01,899
+Titanic project again?
+
+2
+00:00:02,119 --> 00:00:02,843
+Skip it!
+
+3
+00:00:03,063 --> 00:00:03,993
+This is Data
+
+4
+00:00:03,993 --> 00:00:05,466
+Analytics, Part 28.
+
+5
+00:00:05,686 --> 00:00:07,474
+Recruiters have seen Titanic
+
+6
+00:00:07,474 --> 00:00:08,560
+a thousand times.
+
+7
+00:00:08,780 --> 00:00:09,949
+Build projects from
+
+8
+00:00:09,949 --> 00:00:11,057
+real life instead.
+
+9
+00:00:11,777 --> 00:00:13,449
+Project one: a shop
+
+10
+00:00:13,449 --> 00:00:15,210
+sales report in SQL.
+
+11
+00:00:15,430 --> 00:00:17,028
+Group the orders by month.
+
+12
+00:00:17,248 --> 00:00:18,391
+March is the best
+
+13
+00:00:18,391 --> 00:00:20,207
+month, three hundred sixty.
+
+14
+00:00:20,927 --> 00:00:22,426
+Project two: track your
+
+15
+00:00:22,426 --> 00:00:23,924
+own spending in Python.
+
+16
+00:00:24,144 --> 00:00:25,404
+Group by category.
+
+17
+00:00:25,624 --> 00:00:27,223
+Rent is first, then food
+
+18
+00:00:27,223 --> 00:00:28,689
+at forty five hundred.
+
+19
+00:00:29,409 --> 00:00:30,133
+Then show it
+
+20
+00:00:30,133 --> 00:00:30,796
+as a chart.
+
+21
+00:00:31,016 --> 00:00:32,392
+Food is the surprise!
+
+22
+00:00:32,612 --> 00:00:34,032
+That one insight makes
+
+23
+00:00:34,032 --> 00:00:35,517
+your project memorable.
+
+24
+00:00:36,237 --> 00:00:37,756
+For every project: ask
+
+25
+00:00:37,756 --> 00:00:39,619
+a question, clean, analyze,
+
+26
+00:00:39,619 --> 00:00:40,930
+tell one story, and
+
+27
+00:00:40,930 --> 00:00:42,241
+share it on GitHub.
+
+28
+00:00:42,962 --> 00:00:44,578
+Your first project:
+
+29
+00:00:44,578 --> 00:00:45,769
+SQL or Python?
+
+30
+00:00:45,989 --> 00:00:47,368
+Pick one in the comments!
+
+31
+00:00:47,588 --> 00:00:49,890
+Follow CareerWithCode for Part
+
+32
+00:00:49,890 --> 00:00:51,731
+29, interview questions.
+
