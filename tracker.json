@@ -1598,6 +1598,18 @@
    "youtube_first_comment": "UgxMgrexXBb1T4zo1SF4AaABAg",
    "fb_first_comment": "no Zapier action",
    "posted_at": "2026-12-13T22:00 IST"
+  },
+  {
+   "date": "2026-12-14",
+   "slot": "morning-qa",
+   "title": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+   "video": "2026-12-14_0900_morning-qa-workerpool-sumif-deadlock.mp4",
+   "status": "posted",
+   "youtube_id": "KdPon72Atzs",
+   "facebook_id": "2234275233853506",
+   "youtube_first_comment": "UgyHvxNyFXT4mn0vU7l4AaABAg",
+   "fb_first_comment": "no Zapier action",
+   "posted_at": "2026-12-14T09:00 IST"
   }
  ],
  "inspiring": {
@@ -1858,6 +1870,13 @@
     "da_part": "Part 26: Data storytelling",
     "interview": "SQL SUM on an empty table: 0 or NULL?",
     "status": "posted YouTube + Facebook 09:00 IST"
+   },
+   {
+    "date": "2026-12-14",
+    "go_part": "Part 46: Worker pools with goroutines",
+    "da_part": "Part 27: Excel vs SQL vs Python: when to use which",
+    "interview": "Send on an unbuffered Go channel with no receiver: works or deadlock?",
+    "status": "posted YouTube + Facebook 09:00 IST"
    }
   ],
   "interview_asked": [
@@ -1896,7 +1915,8 @@
    "Unused variable in Go (x := 5): works or error?",
    "SQL COUNT(DISTINCT city) on Delhi, Delhi, Pune: 3 or 2?",
    "Zero value of var n int in Go: 0 or nil?",
-   "SQL SUM on an empty table: 0 or NULL?"
+   "SQL SUM on an empty table: 0 or NULL?",
+   "Send on an unbuffered Go channel with no receiver: works or deadlock?"
   ]
  }
 }
