@@ -1,0 +1,50 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 3,
+ "scenes": [
+  {
+   "title": [{"text": "Titanic again?", "box": "red"}, {"text": "Skip it!"}, {"text": "Data Analytics 28", "box": "yellow"}],
+   "image": {"type": "table", "file": "my_projects.csv", "cols": ["project idea", "recruiter"],
+     "rows": [["Titanic", "seen it"], ["Iris", "seen it"], ["Shop sales", "wow"], ["My expenses", "wow"]],
+     "bad": [[0, -1], [1, -1]], "good_rows": [2, 3], "bad_label": "OVERUSED"},
+   "face": "thinking", "palette": "purple",
+   "say": "Titanic project again? Skip it! This is Data Analytics, Part 28. Recruiters have seen Titanic a thousand times. Build projects from real life instead."
+  },
+  {
+   "title": [{"text": "Project 1", "box": "yellow"}, {"text": "sales in SQL"}],
+   "image": {"type": "code", "file": "monthly_sales.sql", "lines": ["SELECT month,", "  SUM(amount) AS total", "FROM orders", "GROUP BY month", "ORDER BY total DESC;"], "highlight": [3],
+     "output": ["month | total", "Mar   |   360", "Feb   |   240", "Jan   |   200"]},
+   "face": "happy", "palette": "blue",
+   "say": "Project one: a shop sales report in SQL. Group the orders by month. March is the best month, three hundred sixty."
+  },
+  {
+   "title": [{"text": "Project 2", "box": "yellow"}, {"text": "your expenses"}],
+   "image": {"type": "code", "file": "expenses.py", "lines": ["import pandas as pd", "df = pd.read_csv(\"expenses.csv\")", "t = df.groupby(\"category\")[\"amount\"].sum()", "print(t.sort_values(ascending=False).head(3))"], "highlight": [2],
+     "output": ["category", "Rent        8000", "Food        4500", "Shopping    2700"]},
+   "face": "thinking", "palette": "orange",
+   "say": "Project two: track your own spending in Python. Group by category. Rent is first, then food at forty five hundred."
+  },
+  {
+   "title": [{"text": "Show a chart", "box": "red"}],
+   "image": {"type": "chart", "title": "My spending (Rs)", "highlight": 1, "bars": [["Rent", 8000], ["Food", 4500], ["Shopping", 2700], ["Travel", 1800], ["Bills", 1500]]},
+   "face": "happy", "palette": "purple",
+   "say": "Then show it as a chart. Food is the surprise! That one insight makes your project memorable."
+  },
+  {
+   "title": [{"text": "Every project", "box": "yellow"}, {"text": "5 steps"}],
+   "image": {"type": "flow", "steps": [["Question", "what do I want to know?"], ["Clean", "fix messy rows"], ["Analyze", "SQL or pandas"], ["Story", "one clear insight"], ["Share", "GitHub + LinkedIn"]]},
+   "face": "happy", "palette": "blue",
+   "say": "For every project: ask a question, clean, analyze, tell one story, and share it on GitHub."
+  },
+  {
+   "title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 28", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check", "items": ["Skip Titanic and Iris", "Use real-life data", "One clear insight", "Put it on GitHub"]},
+   "banner": "Next: Part 29 - Data analyst interview questions",
+   "note": "SQL or Python?\nPick 1!",
+   "face": "happy", "palette": "orange",
+   "say": "Your first project: SQL or Python? Pick one in the comments! Follow CareerWithCode for Part 29, interview questions."
+  }
+ ]
+}
