@@ -2,7 +2,7 @@
  "_note": "Updated automatically after every post. Edit next_part to jump a series forward/back.",
  "series": {
   "go": {
-   "next_part": 47,
+   "next_part": 48,
    "posted": [
     "Part 1: Hello World and package main",
     "Part 2: Variables: var vs :=",
@@ -49,7 +49,8 @@
     "Part 43: JSON encode/decode with struct tags",
     "Part 44: A tiny HTTP server with net/http",
     "Part 45: context for timeouts",
-    "Part 46: Worker pools with goroutines"
+    "Part 46: Worker pools with goroutines",
+    "Part 47: Rate limiting with time.Ticker"
    ]
   },
   "python": {
@@ -128,36 +129,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-11-10",
-   "slot": "data_analytics",
-   "time": "22:00",
-   "title": "Data Analytics Part 9: SQL SELECT and WHERE #shorts",
-   "video": "2026-11-08_2200_data_analytics-p09-sql-select-where.mp4",
-   "spec": "specs/2026-11-08_2200_data_analytics-p09-sql-select-where.json",
-   "status": "not posted: Zapier task limit reached (failed at the YouTube channel check, 21:47 and 22:00 IST). Reused the already-rendered Part 9 video; next_part left at 9 so the next run can post it as-is.",
-   "youtube": "not posted: Zapier task limit reached",
-   "facebook": "not posted: Zapier task limit reached",
-   "instagram": "skipped",
-   "first_comments": "not posted"
-  },
-  {
-   "date": "2026-11-11",
-   "slot": "morning-qa",
-   "time": "09:00",
-   "title": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
-   "video": "2026-11-11_0900_morning-qa-interfaces-sort-filter-left-join.mp4",
-   "spec": "specs/2026-11-11_0900_morning-qa-interfaces-sort-filter-left-join.json",
-   "duration_s": 54.7,
-   "go_part": "Part 24: Interfaces",
-   "da_part": "Part 6: Sorting and filtering data",
-   "interview": "INNER vs LEFT JOIN: which keeps customers with zero orders?",
-   "status": "rendered, not posted: Zapier task limit reached on every try (08:37, 09:00, 09:45, 10:25 IST, at the YouTube channel check). Video is ready in shorts/ to post as-is.",
-   "youtube": "not posted: Your Zapier account has reached its task limit for the current billing period.",
-   "facebook": "not posted: Your Zapier account has reached its task limit for the current billing period.",
-   "first_comments": "not posted",
-   "fb_first_comment": "no Zapier action"
-  },
   {
    "date": "2026-11-11",
    "slot": "go",
@@ -1610,6 +1581,21 @@
    "youtube_first_comment": "UgyHvxNyFXT4mn0vU7l4AaABAg",
    "fb_first_comment": "no Zapier action",
    "posted_at": "2026-12-14T09:00 IST"
+  },
+  {
+   "date": "2026-12-14",
+   "slot": "go",
+   "title": "Go Part 47: Rate limiting with time.Ticker #shorts",
+   "tone": "Friendly teacher",
+   "hook_format": "question",
+   "video": "2026-12-14_2130_go-p47-rate-limiting-ticker.mp4",
+   "status": "posted",
+   "youtube_id": "JcParzDKQb8",
+   "facebook_id": "1479062867721049",
+   "yt_first_comment": "UgwexbKUDNR-MeobIrh4AaABAg",
+   "fb_first_comment": "no Zapier action",
+   "posted_ist": "21:30",
+   "note": "curriculum go list ended at Part 47; appended Part 48 'Graceful shutdown with os/signal'"
   }
  ],
  "inspiring": {

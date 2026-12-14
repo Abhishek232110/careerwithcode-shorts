@@ -1,0 +1,26 @@
+{
+ "voice": "am_michael", "speed": 1.0, "theme": "light", "still_scene": 1,
+ "scenes": [
+  {"title": [{"text": "API says 429?", "box": "red"}, {"text": "Slow down!"}, {"text": "Go Part 47", "box": "yellow"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["ticker := time.NewTicker(", "    200 * time.Millisecond)", "defer ticker.Stop()"], "highlight": [0, 1]},
+   "face": "worried", "palette": "blue",
+   "say": "Your API keeps saying too many requests? This is Go, Part 47: rate limiting with a ticker. A ticker sends a tick every two hundred milliseconds."},
+  {"title": [{"text": "Wait for a tick", "box": "yellow"}, {"text": "<-ticker.C"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["for i := 1; i <= 5; i++ {", "    <-ticker.C", "    fmt.Printf(\"request %d at %dms\\n\",", "        i, ms)", "}"], "highlight": [1]},
+   "face": "thinking", "palette": "orange",
+   "say": "Before each request, we read from ticker dot C. That line blocks until the next tick. So the loop can never run faster than the ticker."},
+  {"title": [{"text": "How it flows", "box": "yellow"}, {"text": "5 requests per second"}],
+   "image": {"type": "flow", "steps": [["Tick", "every 200ms"], ["Wait", "<-ticker.C"], ["Send", "1 request"], ["Repeat", "max 5 per second"]]},
+   "face": "happy", "palette": "purple",
+   "say": "Tick, wait, send one request, repeat. Two hundred milliseconds apart means at most five requests per second."},
+  {"title": [{"text": "Run it!", "box": "yellow"}, {"text": "real output"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["$ go run main.go"], "highlight": [0], "output": ["request 1 at 200ms", "request 2 at 400ms", "request 3 at 600ms", "request 4 at 800ms", "request 5 at 1000ms"]},
+   "face": "happy", "palette": "blue",
+   "say": "Run it. Five requests, two hundred milliseconds apart. Perfectly spaced, and the server stays happy."},
+  {"title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 47", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check", "items": ["time.NewTicker(d)", "<-ticker.C before each call", "defer ticker.Stop()", "spacing = your rate limit"]},
+   "banner": "Next: Part 48 - graceful shutdown", "note": "Ticker or Sleep?\nPick 1!",
+   "face": "happy", "palette": "purple",
+   "say": "Always stop the ticker when done. Next time, graceful shutdown. Quick one: ticker or sleep? Pick one! Follow CareerWithCode."}
+ ]
+}
