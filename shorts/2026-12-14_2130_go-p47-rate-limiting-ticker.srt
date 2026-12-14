@@ -1,0 +1,112 @@
+1
+00:00:00,250 --> 00:00:01,641
+Your API keeps saying
+
+2
+00:00:01,641 --> 00:00:02,834
+too many requests?
+
+3
+00:00:03,054 --> 00:00:04,612
+This is Go, Part 47:
+
+4
+00:00:04,612 --> 00:00:06,794
+rate limiting with a ticker.
+
+5
+00:00:07,014 --> 00:00:08,346
+A ticker sends a tick
+
+6
+00:00:08,346 --> 00:00:10,312
+every two hundred milliseconds.
+
+7
+00:00:11,032 --> 00:00:12,986
+Before each request, we read
+
+8
+00:00:12,986 --> 00:00:14,242
+from ticker dot C.
+
+9
+00:00:14,462 --> 00:00:15,709
+That line blocks until
+
+10
+00:00:15,709 --> 00:00:16,503
+the next tick.
+
+11
+00:00:16,723 --> 00:00:17,848
+So the loop can never
+
+12
+00:00:17,848 --> 00:00:19,294
+run faster than the ticker.
+
+13
+00:00:20,014 --> 00:00:21,009
+Tick, wait, send
+
+14
+00:00:21,009 --> 00:00:22,253
+one request, repeat.
+
+15
+00:00:22,473 --> 00:00:24,352
+Two hundred milliseconds apart
+
+16
+00:00:24,352 --> 00:00:25,479
+means at most five
+
+17
+00:00:25,479 --> 00:00:26,731
+requests per second.
+
+18
+00:00:27,451 --> 00:00:28,117
+Run it.
+
+19
+00:00:28,337 --> 00:00:29,489
+Five requests, two
+
+20
+00:00:29,489 --> 00:00:31,217
+hundred milliseconds apart.
+
+21
+00:00:31,437 --> 00:00:32,993
+Perfectly spaced, and the
+
+22
+00:00:32,993 --> 00:00:34,175
+server stays happy.
+
+23
+00:00:34,895 --> 00:00:35,723
+Always stop the
+
+24
+00:00:35,723 --> 00:00:36,661
+ticker when done.
+
+25
+00:00:36,881 --> 00:00:38,743
+Next time, graceful shutdown.
+
+26
+00:00:38,963 --> 00:00:40,483
+Quick one: ticker or sleep?
+
+27
+00:00:40,703 --> 00:00:41,382
+Pick one!
+
+28
+00:00:41,602 --> 00:00:43,106
+Follow CareerWithCode.
+
