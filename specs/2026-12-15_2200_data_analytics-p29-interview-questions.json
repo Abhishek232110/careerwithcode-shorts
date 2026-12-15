@@ -1,0 +1,44 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 1,
+ "scenes": [
+  {
+   "title": [{"text": "Can you", "box": "red"}, {"text": "answer this?"}, {"text": "Data Analytics 29", "box": "yellow"}],
+   "image": {"type": "flow", "steps": [["SQL test", "write a query"], ["Excel / pandas", "clean the data"], ["Case question", "why did sales drop?"], ["Talk", "explain your project"]]},
+   "face": "thinking", "palette": "purple",
+   "say": "Can you answer these interview questions? This is Data Analytics, Part 29. Most data analyst interviews have these four rounds."
+  },
+  {
+   "title": [{"text": "Question 1", "box": "yellow"}, {"text": "2nd highest pay"}],
+   "image": {"type": "code", "file": "second_salary.sql", "lines": ["SELECT MAX(salary) AS second", "FROM emp", "WHERE salary <", "  (SELECT MAX(salary) FROM emp);"], "highlight": [2],
+     "output": ["second", "85000"]},
+   "face": "happy", "palette": "blue",
+   "say": "Question one: find the second highest salary. Take the max salary that is smaller than the top salary. The answer is eighty five thousand."
+  },
+  {
+   "title": [{"text": "Question 2", "box": "yellow"}, {"text": "find duplicates"}],
+   "image": {"type": "table", "file": "orders.csv", "cols": ["order_id", "amount"],
+     "rows": [["101", "250"], ["102", "400"], ["102", "400"], ["103", "150"], ["104", "300"], ["104", "300"]],
+     "bad": [[2, -1], [5, -1]], "bad_label": "DUPLICATE"},
+   "face": "worried", "palette": "orange",
+   "say": "Question two: this table has repeated orders. Can you spot them? Two rows are duplicates."
+  },
+  {
+   "title": [{"text": "Fix it", "box": "red"}, {"text": "in pandas"}],
+   "image": {"type": "code", "file": "dupes.py", "lines": ["print(df.duplicated().sum())", "df = df.drop_duplicates()", "print(len(df))"], "highlight": [1],
+     "output": ["2", "4"]},
+   "face": "happy", "palette": "purple",
+   "say": "In pandas, duplicated counts them: two. Then drop duplicates, and four clean rows are left."
+  },
+  {
+   "title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 29", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check", "items": ["Practice SQL subqueries", "Clean duplicates fast", "Explain your thinking", "Talk about your project"]},
+   "banner": "Next: Part 30 - Roadmap to your first data analyst job",
+   "note": "SQL or pandas?\nPick 1!",
+   "face": "happy", "palette": "blue",
+   "say": "Always explain your thinking out loud. Which round scares you more: SQL or pandas? Pick one in the comments! Follow CareerWithCode for Part 30, your job roadmap."
+  }
+ ]
+}

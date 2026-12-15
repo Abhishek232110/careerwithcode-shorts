@@ -63,7 +63,7 @@
    ]
   },
   "data_analytics": {
-   "next_part": 29,
+   "next_part": 30,
    "posted": [
     "Part 1: What is Data Analytics? (the 4 steps)",
     "Part 2: Types of data: numbers, text, dates, categories",
@@ -92,7 +92,8 @@
     "Part 25: What makes a good dashboard",
     "Part 26: Data storytelling",
     "Part 27: Excel vs SQL vs Python: when to use which",
-    "Part 28: Portfolio project ideas"
+    "Part 28: Portfolio project ideas",
+    "Part 29: Data analyst interview questions"
    ]
   }
  },
@@ -131,19 +132,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-11-12",
-   "slot": "go",
-   "time": "21:30",
-   "title": "Go Part 28: Errors as values #shorts",
-   "video": "2026-11-09_2130_go-p28-errors-as-values.mp4",
-   "spec": "specs/2026-11-09_2130_go-p28-errors-as-values.json",
-   "status": "not posted: Zapier task limit reached (failed at the YouTube channel check, 21:18 and 21:30 IST). Reused the already-rendered Part 28 video; next_part left at 28 so the next run can post it as-is.",
-   "youtube": "not posted: Zapier task limit reached",
-   "facebook": "not posted: Zapier task limit reached",
-   "instagram": "skipped",
-   "first_comments": "not posted"
-  },
   {
    "date": "2026-11-12",
    "slot": "data_analytics",
@@ -1596,6 +1584,20 @@
    "fb_first_comment": "no Zapier action",
    "posted_ist": "21:30",
    "note": "curriculum go list ended at Part 48; appended Part 49 'Reading files with os.ReadFile and bufio'"
+  },
+  {
+   "date": "2026-12-15",
+   "slot": "data_analytics",
+   "title": "Data Analytics Part 29: Data analyst interview questions #shorts",
+   "tone": "friendly teacher",
+   "hook_format": "quiz",
+   "video": "2026-12-15_2200_data_analytics-p29-interview-questions.mp4",
+   "status": "posted",
+   "youtube_id": "Fs7BnPQ9osY",
+   "facebook_id": "1706868101048694",
+   "youtube_first_comment": "UgzyLYu6mN1tB6LacHh4AaABAg",
+   "fb_first_comment": "no Zapier action",
+   "posted_at": "2026-12-15T22:00 IST"
   }
  ],
  "inspiring": {
