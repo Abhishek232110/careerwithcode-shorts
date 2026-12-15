@@ -1,0 +1,112 @@
+1
+00:00:00,250 --> 00:00:01,050
+Can you answer
+
+2
+00:00:01,050 --> 00:00:02,534
+these interview questions?
+
+3
+00:00:02,754 --> 00:00:03,748
+This is Data
+
+4
+00:00:03,748 --> 00:00:05,322
+Analytics, Part 29.
+
+5
+00:00:05,542 --> 00:00:07,311
+Most data analyst interviews
+
+6
+00:00:07,311 --> 00:00:08,764
+have these four rounds.
+
+7
+00:00:09,484 --> 00:00:10,970
+Question one: find the
+
+8
+00:00:10,970 --> 00:00:12,457
+second highest salary.
+
+9
+00:00:12,677 --> 00:00:13,897
+Take the max salary
+
+10
+00:00:13,897 --> 00:00:15,181
+that is smaller than
+
+11
+00:00:15,181 --> 00:00:16,144
+the top salary.
+
+12
+00:00:16,364 --> 00:00:17,162
+The answer is
+
+13
+00:00:17,162 --> 00:00:18,451
+eighty five thousand.
+
+14
+00:00:19,171 --> 00:00:20,896
+Question two: this table
+
+15
+00:00:20,896 --> 00:00:22,333
+has repeated orders.
+
+16
+00:00:22,553 --> 00:00:23,623
+Can you spot them?
+
+17
+00:00:23,843 --> 00:00:25,517
+Two rows are duplicates.
+
+18
+00:00:26,237 --> 00:00:27,678
+In pandas, duplicated
+
+19
+00:00:27,678 --> 00:00:28,844
+counts them: two.
+
+20
+00:00:29,064 --> 00:00:31,121
+Then drop duplicates, and four
+
+21
+00:00:31,121 --> 00:00:32,493
+clean rows are left.
+
+22
+00:00:33,213 --> 00:00:34,384
+Always explain your
+
+23
+00:00:34,384 --> 00:00:35,494
+thinking out loud.
+
+24
+00:00:35,714 --> 00:00:37,448
+Which round scares you
+
+25
+00:00:37,448 --> 00:00:39,024
+more: SQL or pandas?
+
+26
+00:00:39,244 --> 00:00:40,623
+Pick one in the comments!
+
+27
+00:00:40,843 --> 00:00:43,132
+Follow CareerWithCode for Part
+
+28
+00:00:43,132 --> 00:00:44,734
+30, your job roadmap.
+
