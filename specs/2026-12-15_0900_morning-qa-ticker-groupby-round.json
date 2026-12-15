@@ -1,0 +1,68 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 1,
+ "title_yt": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+ "scenes": [
+  {
+   "title": [{"text": "3 questions", "box": "red"}, {"text": "Get all 3?"}, {"text": "Morning Quiz", "box": "yellow"}],
+   "image": {"type": "check", "kind": "steps", "items": ["Go: time.Ticker", "Data: GROUP BY", "Interview: Excel ROUND"]},
+   "face": "happy", "palette": "orange",
+   "say": "Three questions. Can you get all three? Morning quiz!"
+  },
+  {
+   "title": [{"text": "Q1 Go", "box": "yellow"}, {"text": "how long?"}],
+   "image": {"type": "code", "file": "main.go", "lines": [
+     "ticker := time.NewTicker(",
+     "    200 * time.Millisecond)",
+     "start := time.Now()",
+     "for i := 1; i <= 5; i++ {",
+     "    <-ticker.C",
+     "}",
+     "fmt.Println(\"done in\", elapsed)"], "highlight": [1, 4], "output": ["???"]},
+   "face": "thinking", "palette": "blue",
+   "say": "Question one. A ticker every two hundred milliseconds. We wait for five ticks. How long does it take? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 1", "box": "yellow"}, {"text": "1 second!"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["$ go run main.go"], "output": ["done in 1s"]},
+   "face": "happy", "palette": "purple",
+   "say": "One second! Five ticks times two hundred milliseconds."
+  },
+  {
+   "title": [{"text": "Q2 Data", "box": "yellow"}, {"text": "first row?"}],
+   "image": {"type": "code", "file": "orders.sql", "lines": [
+     "-- Jan 120, Feb 240, Jan 80,",
+     "-- Mar 150, Mar 210",
+     "SELECT month,",
+     "  SUM(amount) AS total",
+     "FROM orders",
+     "GROUP BY month",
+     "ORDER BY total DESC;"], "highlight": [5, 6], "output": ["???"]},
+   "face": "thinking", "palette": "orange",
+   "say": "Question two. We group orders by month and sort by total, biggest first. Which month comes first? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 2", "box": "yellow"}, {"text": "March!"}],
+   "image": {"type": "code", "file": "result", "lines": ["Mar: 150 + 210", "Feb: 240", "Jan: 120 + 80"], "highlight": [0],
+     "output": ["month | total", "Mar   |   360", "Feb   |   240", "Jan   |   200"]},
+   "face": "happy", "palette": "blue",
+   "say": "March! Three sixty beats Feb's two forty."
+  },
+  {
+   "title": [{"text": "Q3 Interview", "box": "red"}, {"text": "2 or 3?"}],
+   "image": {"type": "code", "file": "prices.xlsx", "lines": ["A1:  2.5", "", "=ROUND(A1, 0)"], "highlight": [2], "output": ["???"]},
+   "face": "thinking", "palette": "purple",
+   "say": "Interview question. In Excel, round two point five to zero decimals. Two or three? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 3", "box": "yellow"}, {"text": "3!"}],
+   "image": {"type": "check", "kind": "check", "items": ["Q1: 1 second", "Q2: March, 360", "Q3: 3", "Excel rounds .5 away from zero"]},
+   "banner": "Follow CareerWithCode",
+   "note": "How many?\n1, 2 or 3?",
+   "face": "happy", "palette": "orange",
+   "say": "Three! Excel rounds point five up, away from zero. How many did you get? One, two or three? Follow CareerWithCode!"
+  }
+ ]
+}

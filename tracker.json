@@ -131,19 +131,6 @@
  },
  "log": [
   {
-   "date": "2026-11-11",
-   "slot": "data_analytics",
-   "time": "22:00",
-   "title": "Data Analytics Part 9: SQL SELECT and WHERE #shorts",
-   "video": "2026-11-08_2200_data_analytics-p09-sql-select-where.mp4",
-   "spec": "specs/2026-11-08_2200_data_analytics-p09-sql-select-where.json",
-   "status": "not posted: Zapier task limit reached (failed at the YouTube channel check, 21:47 and 22:00 IST). Reused the already-rendered Part 9 video; next_part left at 9 so the next run can post it as-is.",
-   "youtube": "not posted: Zapier task limit reached",
-   "facebook": "not posted: Zapier task limit reached",
-   "instagram": "skipped",
-   "first_comments": "not posted"
-  },
-  {
    "date": "2026-11-12",
    "slot": "morning-qa",
    "time": "09:00",
@@ -1598,6 +1585,18 @@
    "youtube_first_comment": "UgyMg8zsespKTNksNUN4AaABAg",
    "fb_first_comment": "no Zapier action",
    "posted_at": "2026-12-14T22:00 IST"
+  },
+  {
+   "date": "2026-12-15",
+   "slot": "morning-qa",
+   "title": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+   "video": "2026-12-15_0900_morning-qa-ticker-groupby-round.mp4",
+   "status": "posted",
+   "youtube_id": "6BRdDN_VS8Q",
+   "facebook_id": "1972993207415931",
+   "youtube_first_comment": "UgwuOrAsok5fY-kgc114AaABAg",
+   "fb_first_comment": "no Zapier action",
+   "posted_at": "2026-12-15T09:00 IST"
   }
  ],
  "inspiring": {
@@ -1865,6 +1864,13 @@
     "da_part": "Part 27: Excel vs SQL vs Python: when to use which",
     "interview": "Send on an unbuffered Go channel with no receiver: works or deadlock?",
     "status": "posted YouTube + Facebook 09:00 IST"
+   },
+   {
+    "date": "2026-12-15",
+    "go_part": "Part 47: Rate limiting with time.Ticker",
+    "da_part": "Part 28: Portfolio project ideas",
+    "interview": "Excel =ROUND(2.5, 0): 2 or 3?",
+    "status": "posted YouTube + Facebook 09:00 IST"
    }
   ],
   "interview_asked": [
@@ -1904,7 +1910,8 @@
    "SQL COUNT(DISTINCT city) on Delhi, Delhi, Pune: 3 or 2?",
    "Zero value of var n int in Go: 0 or nil?",
    "SQL SUM on an empty table: 0 or NULL?",
-   "Send on an unbuffered Go channel with no receiver: works or deadlock?"
+   "Send on an unbuffered Go channel with no receiver: works or deadlock?",
+   "Excel =ROUND(2.5, 0): 2 or 3?"
   ]
  }
 }
