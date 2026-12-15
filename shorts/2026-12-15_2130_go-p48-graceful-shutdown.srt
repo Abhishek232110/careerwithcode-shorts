@@ -1,0 +1,108 @@
+1
+00:00:00,250 --> 00:00:01,388
+Does Control C kill
+
+2
+00:00:01,388 --> 00:00:02,467
+your app mid-save?
+
+3
+00:00:02,687 --> 00:00:04,009
+This is Go, Part
+
+4
+00:00:04,009 --> 00:00:05,826
+48: graceful shutdown.
+
+5
+00:00:06,046 --> 00:00:08,580
+signal dot NotifyContext gives you
+
+6
+00:00:08,580 --> 00:00:10,369
+a context that ends when
+
+7
+00:00:10,369 --> 00:00:11,636
+a signal arrives.
+
+8
+00:00:12,356 --> 00:00:13,447
+Main waits on
+
+9
+00:00:13,447 --> 00:00:14,539
+ctx dot Done.
+
+10
+00:00:14,759 --> 00:00:16,527
+When the signal comes, that
+
+11
+00:00:16,527 --> 00:00:18,230
+line unblocks, and you get
+
+12
+00:00:18,230 --> 00:00:19,933
+time to close the database
+
+13
+00:00:19,933 --> 00:00:20,981
+and finish work.
+
+14
+00:00:21,701 --> 00:00:23,521
+Running, signal, cleanup, exit.
+
+15
+00:00:23,741 --> 00:00:25,509
+No half-written files and
+
+16
+00:00:25,509 --> 00:00:26,711
+no lost requests.
+
+17
+00:00:27,431 --> 00:00:28,112
+Run it and
+
+18
+00:00:28,112 --> 00:00:29,201
+press Control C.
+
+19
+00:00:29,421 --> 00:00:31,270
+It catches the signal, cleans
+
+20
+00:00:31,270 --> 00:00:32,353
+up, and says bye.
+
+21
+00:00:32,573 --> 00:00:33,572
+A clean exit.
+
+22
+00:00:34,292 --> 00:00:35,704
+Catch the signal, clean
+
+23
+00:00:35,704 --> 00:00:36,564
+up, then exit.
+
+24
+00:00:36,784 --> 00:00:38,453
+Next time, reading files.
+
+25
+00:00:38,673 --> 00:00:40,586
+Quick one: SIGINT or SIGTERM?
+
+26
+00:00:40,806 --> 00:00:41,486
+Pick one!
+
+27
+00:00:41,706 --> 00:00:43,209
+Follow CareerWithCode.
+

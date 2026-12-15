@@ -48,7 +48,8 @@
   "context for timeouts",
   "Worker pools with goroutines",
   "Rate limiting with time.Ticker",
-  "Graceful shutdown with os/signal"
+  "Graceful shutdown with os/signal",
+  "Reading files with os.ReadFile and bufio"
  ],
  "python": [
   "print and f-strings",

@@ -1,0 +1,26 @@
+{
+ "voice": "am_michael", "speed": 1.0, "theme": "light", "still_scene": 1,
+ "scenes": [
+  {"title": [{"text": "Ctrl+C lost data?", "box": "red"}, {"text": "Fix it!"}, {"text": "Go Part 48", "box": "yellow"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["ctx, stop := signal.NotifyContext(", "    context.Background(),", "    os.Interrupt, syscall.SIGTERM)", "defer stop()"], "highlight": [0]},
+   "face": "worried", "palette": "blue",
+   "say": "Does Control C kill your app mid-save? This is Go, Part 48: graceful shutdown. signal dot NotifyContext gives you a context that ends when a signal arrives."},
+  {"title": [{"text": "Wait, then clean", "box": "yellow"}, {"text": "<-ctx.Done()"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["fmt.Println(\"server running...\")", "<-ctx.Done()", "fmt.Println(\"signal received, cleaning up\")", "// close DB, finish requests", "fmt.Println(\"saved data, bye!\")"], "highlight": [1]},
+   "face": "thinking", "palette": "orange",
+   "say": "Main waits on ctx dot Done. When the signal comes, that line unblocks, and you get time to close the database and finish work."},
+  {"title": [{"text": "How it flows", "box": "yellow"}, {"text": "no lost data"}],
+   "image": {"type": "flow", "steps": [["Running", "serving work"], ["Signal", "Ctrl+C / SIGTERM"], ["Cleanup", "close, flush, save"], ["Exit", "clean, code 0"]]},
+   "face": "happy", "palette": "purple",
+   "say": "Running, signal, cleanup, exit. No half-written files and no lost requests."},
+  {"title": [{"text": "Run it!", "box": "yellow"}, {"text": "real output"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["$ go run main.go", "^C"], "highlight": [1], "output": ["server running...", "signal received, cleaning up", "saved data, bye!"]},
+   "face": "happy", "palette": "blue",
+   "say": "Run it and press Control C. It catches the signal, cleans up, and says bye. A clean exit."},
+  {"title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 48", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check", "items": ["signal.NotifyContext(...)", "catch Interrupt + SIGTERM", "<-ctx.Done() then clean up", "defer stop()"]},
+   "banner": "Next: Part 49 - reading files", "note": "SIGINT or SIGTERM?\nPick 1!",
+   "face": "happy", "palette": "purple",
+   "say": "Catch the signal, clean up, then exit. Next time, reading files. Quick one: SIGINT or SIGTERM? Pick one! Follow CareerWithCode."}
+ ]
+}
