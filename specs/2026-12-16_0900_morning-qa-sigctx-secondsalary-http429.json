@@ -1,0 +1,67 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 1,
+ "title_yt": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+ "scenes": [
+  {
+   "title": [{"text": "3 questions", "box": "red"}, {"text": "Get all 3?"}, {"text": "Morning Quiz", "box": "yellow"}],
+   "image": {"type": "check", "kind": "steps", "items": ["Go: graceful shutdown", "Data: 2nd highest salary", "Interview: HTTP 429"]},
+   "face": "happy", "palette": "orange",
+   "say": "Three questions. Can you get all three? Morning quiz!"
+  },
+  {
+   "title": [{"text": "Q1 Go", "box": "yellow"}, {"text": "after Ctrl+C?"}],
+   "image": {"type": "code", "file": "main.go", "lines": [
+     "ctx, stop := signal.NotifyContext(",
+     "    context.Background(), os.Interrupt)",
+     "defer stop()",
+     "fmt.Println(\"running...\")",
+     "<-ctx.Done()",
+     "fmt.Println(\"cleanup\")",
+     "fmt.Println(ctx.Err())"], "highlight": [6], "output": ["???"]},
+   "face": "thinking", "palette": "blue",
+   "say": "Question one. We press Control C. What does ctx dot Err print? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 1", "box": "yellow"}, {"text": "context canceled"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["$ go run main.go", "^C"], "output": ["running...", "cleanup", "context canceled"]},
+   "face": "happy", "palette": "purple",
+   "say": "Context canceled! The signal cancels the context, so Done unblocks."
+  },
+  {
+   "title": [{"text": "Q2 Data", "box": "yellow"}, {"text": "2nd highest?"}],
+   "image": {"type": "code", "file": "second_salary.sql", "lines": [
+     "-- salaries: 90000, 85000,",
+     "--           90000, 70000",
+     "SELECT MAX(salary) AS second",
+     "FROM emp",
+     "WHERE salary <",
+     "  (SELECT MAX(salary) FROM emp);"], "highlight": [4, 5], "output": ["???"]},
+   "face": "thinking", "palette": "orange",
+   "say": "Question two. The top salary appears twice. What does this query return? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 2", "box": "yellow"}, {"text": "85000!"}],
+   "image": {"type": "code", "file": "result", "lines": ["top = 90000", "less than 90000: 85000, 70000", "MAX of those = 85000"], "highlight": [2],
+     "output": ["second", "85000"]},
+   "face": "happy", "palette": "blue",
+   "say": "Eighty five thousand! Duplicates of the top salary are skipped."
+  },
+  {
+   "title": [{"text": "Q3 Interview", "box": "red"}, {"text": "what is 429?"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["$ curl -i api.example.com/data", "# 101st call in one minute"], "highlight": [1], "output": ["HTTP/1.1 429 ???"]},
+   "face": "thinking", "palette": "purple",
+   "say": "Interview question. An API returns status four twenty nine. Rate limited, or server error? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 3", "box": "yellow"}, {"text": "rate limited!"}],
+   "image": {"type": "check", "kind": "check", "items": ["Q1: context canceled", "Q2: 85000", "Q3: 429 Too Many Requests", "Slow down, then retry"]},
+   "banner": "Follow CareerWithCode",
+   "note": "How many?\n1, 2 or 3?",
+   "face": "happy", "palette": "orange",
+   "say": "Rate limited! Four twenty nine means too many requests. How many did you get? One, two or three? Follow CareerWithCode!"
+  }
+ ]
+}

@@ -1598,6 +1598,20 @@
    "youtube_first_comment": "UgzyLYu6mN1tB6LacHh4AaABAg",
    "fb_first_comment": "no Zapier action",
    "posted_at": "2026-12-15T22:00 IST"
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "morning-qa",
+   "title": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+   "video": "2026-12-16_0900_morning-qa-sigctx-secondsalary-http429.mp4",
+   "spec": "specs/2026-12-16_0900_morning-qa-sigctx-secondsalary-http429.json",
+   "status": "posted",
+   "youtube_id": "Lgxrsrz7Iyw",
+   "facebook_id": "1708733784319732",
+   "yt_first_comment": "UgyJD45pcQj2wXkc4Sl4AaABAg",
+   "fb_first_comment": "no Zapier action",
+   "posted_ist": "09:00",
+   "duration_s": 45.7
   }
  ],
  "inspiring": {
@@ -1872,6 +1886,13 @@
     "da_part": "Part 28: Portfolio project ideas",
     "interview": "Excel =ROUND(2.5, 0): 2 or 3?",
     "status": "posted YouTube + Facebook 09:00 IST"
+   },
+   {
+    "date": "2026-12-16",
+    "go_part": "Part 48: Graceful shutdown with os/signal",
+    "da_part": "Part 29: Data analyst interview questions",
+    "interview": "HTTP 429: rate limited or server error?",
+    "status": "posted YouTube + Facebook 09:00 IST"
    }
   ],
   "interview_asked": [
@@ -1912,7 +1933,8 @@
    "Zero value of var n int in Go: 0 or nil?",
    "SQL SUM on an empty table: 0 or NULL?",
    "Send on an unbuffered Go channel with no receiver: works or deadlock?",
-   "Excel =ROUND(2.5, 0): 2 or 3?"
+   "Excel =ROUND(2.5, 0): 2 or 3?",
+   "HTTP 429: rate limited or server error?"
   ]
  }
 }
