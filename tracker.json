@@ -2,7 +2,7 @@
  "_note": "Updated automatically after every post. Edit next_part to jump a series forward/back.",
  "series": {
   "go": {
-   "next_part": 49,
+   "next_part": 50,
    "posted": [
     "Part 1: Hello World and package main",
     "Part 2: Variables: var vs :=",
@@ -51,7 +51,8 @@
     "Part 45: context for timeouts",
     "Part 46: Worker pools with goroutines",
     "Part 47: Rate limiting with time.Ticker",
-    "Part 48: Graceful shutdown with os/signal"
+    "Part 48: Graceful shutdown with os/signal",
+    "Part 49: Reading files with os.ReadFile and bufio"
    ]
   },
   "python": {
@@ -132,37 +133,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-11-12",
-   "slot": "data_analytics",
-   "time": "22:00",
-   "title": "Data Analytics Part 9: SQL SELECT and WHERE #shorts",
-   "video": "2026-11-08_2200_data_analytics-p09-sql-select-where.mp4",
-   "spec": "specs/2026-11-08_2200_data_analytics-p09-sql-select-where.json",
-   "duration_s": 40.3,
-   "status": "not posted: Zapier task limit reached (failed at the YouTube channel check, 21:47 and 22:00 IST). Reused the already-rendered Part 9 video; next_part left at 9 so the next run can post it as-is.",
-   "youtube": "not posted: Zapier task limit reached",
-   "facebook": "not posted: Zapier task limit reached",
-   "instagram": "skipped",
-   "first_comments": "not posted"
-  },
-  {
-   "date": "2026-11-13",
-   "slot": "morning-qa",
-   "time": "09:00",
-   "title": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
-   "video": "2026-11-13_0900_morning-qa-receivers-median-count-null.mp4",
-   "spec": "specs/2026-11-13_0900_morning-qa-receivers-median-count-null.json",
-   "duration_s": 47.4,
-   "go_part": "Part 22: Pointer vs value receivers",
-   "da_part": "Part 4: Mean vs median: which average to trust",
-   "interview": "COUNT(*) vs COUNT(column): which skips NULLs?",
-   "status": "rendered, not posted: Zapier task limit reached at the YouTube channel check (08:40 and 09:01 IST). No new series parts since Nov 9, so earlier unquizzed parts were used. Video is ready in shorts/ to post as-is.",
-   "youtube": "not posted: Your Zapier account has reached its task limit for the current billing period.",
-   "facebook": "not posted: Your Zapier account has reached its task limit for the current billing period.",
-   "first_comments": "not posted",
-   "fb_first_comment": "no Zapier action"
-  },
   {
    "date": "2026-11-13",
    "slot": "go",
@@ -1612,6 +1582,21 @@
    "fb_first_comment": "no Zapier action",
    "posted_ist": "09:00",
    "duration_s": 45.7
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "go",
+   "title": "Go Part 49: Reading files with os.ReadFile and bufio #shorts",
+   "tone": "Friendly teacher",
+   "hook_format": "question",
+   "video": "2026-12-16_2130_go-p49-reading-files.mp4",
+   "status": "posted",
+   "youtube_id": "rleRT9aZbOc",
+   "facebook_id": "1502647945112740",
+   "yt_first_comment": "Ugy0N038rY08lW1k2VV4AaABAg",
+   "fb_first_comment": "no Zapier action",
+   "posted_ist": "21:30",
+   "note": "curriculum go list ended at Part 49; appended Part 50 'Writing files with os.WriteFile and os.Create'"
   }
  ],
  "inspiring": {

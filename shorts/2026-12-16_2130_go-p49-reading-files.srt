@@ -1,0 +1,112 @@
+1
+00:00:00,250 --> 00:00:01,257
+Read a whole file
+
+2
+00:00:01,257 --> 00:00:01,968
+in one line?
+
+3
+00:00:02,188 --> 00:00:03,637
+This is Go, Part
+
+4
+00:00:03,637 --> 00:00:05,268
+49: reading files.
+
+5
+00:00:05,488 --> 00:00:06,907
+os dot ReadFile gives
+
+6
+00:00:06,907 --> 00:00:08,123
+you all the bytes,
+
+7
+00:00:08,123 --> 00:00:09,069
+plus an error.
+
+8
+00:00:09,789 --> 00:00:11,353
+Our file has three fruits.
+
+9
+00:00:11,574 --> 00:00:12,821
+Convert the bytes to
+
+10
+00:00:12,821 --> 00:00:14,007
+a string, print it,
+
+11
+00:00:14,007 --> 00:00:15,129
+and the whole file
+
+12
+00:00:15,129 --> 00:00:16,252
+comes out at once.
+
+13
+00:00:16,972 --> 00:00:18,088
+For a big file,
+
+14
+00:00:18,088 --> 00:00:19,204
+open it and use
+
+15
+00:00:19,204 --> 00:00:20,394
+a bufio Scanner.
+
+16
+00:00:20,614 --> 00:00:22,327
+Each Scan reads one line,
+
+17
+00:00:22,327 --> 00:00:23,834
+so memory stays small.
+
+18
+00:00:24,554 --> 00:00:25,433
+If the file is
+
+19
+00:00:25,433 --> 00:00:26,624
+missing, you get an
+
+20
+00:00:26,624 --> 00:00:27,816
+error, not a crash.
+
+21
+00:00:28,036 --> 00:00:29,472
+Always check err before
+
+22
+00:00:29,472 --> 00:00:30,408
+using the data.
+
+23
+00:00:31,128 --> 00:00:32,743
+Small file, ReadFile.
+
+24
+00:00:32,963 --> 00:00:34,218
+Big file, Scanner.
+
+25
+00:00:34,438 --> 00:00:36,212
+Next time, writing files.
+
+26
+00:00:36,432 --> 00:00:38,376
+Quick one: ReadFile or Scanner?
+
+27
+00:00:38,596 --> 00:00:39,276
+Pick one!
+
+28
+00:00:39,496 --> 00:00:40,999
+Follow CareerWithCode.
+
