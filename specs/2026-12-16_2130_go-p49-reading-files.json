@@ -1,0 +1,26 @@
+{
+ "voice": "am_michael", "speed": 1.0, "theme": "light", "still_scene": 1,
+ "scenes": [
+  {"title": [{"text": "Read a file?", "box": "red"}, {"text": "One line!"}, {"text": "Go Part 49", "box": "yellow"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["data, err := os.ReadFile(\"notes.txt\")", "if err != nil {", "    fmt.Println(\"error:\", err)", "    return", "}", "fmt.Print(string(data))"], "highlight": [0]},
+   "face": "happy", "palette": "blue",
+   "say": "Read a whole file in one line? This is Go, Part 49: reading files. os dot ReadFile gives you all the bytes, plus an error."},
+  {"title": [{"text": "Real output", "box": "yellow"}, {"text": "whole file"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["$ cat notes.txt", "apple", "banana", "cherry", "$ go run main.go"], "highlight": [4], "output": ["apple", "banana", "cherry"]},
+   "face": "happy", "palette": "orange",
+   "say": "Our file has three fruits. Convert the bytes to a string, print it, and the whole file comes out at once."},
+  {"title": [{"text": "Big file?", "box": "yellow"}, {"text": "line by line"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["f, _ := os.Open(\"notes.txt\")", "defer f.Close()", "sc := bufio.NewScanner(f)", "for sc.Scan() {", "    n++", "    fmt.Println(n, sc.Text())", "}"], "highlight": [3], "output": ["1 apple", "2 banana", "3 cherry"]},
+   "face": "thinking", "palette": "purple",
+   "say": "For a big file, open it and use a bufio Scanner. Each Scan reads one line, so memory stays small."},
+  {"title": [{"text": "Missing file?", "box": "red"}, {"text": "check err"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["_, err = os.ReadFile(\"missing.txt\")", "fmt.Println(\"error:\", err)"], "highlight": [0], "output": ["error: open missing.txt:", "no such file or directory"]},
+   "face": "worried", "palette": "orange",
+   "say": "If the file is missing, you get an error, not a crash. Always check err before using the data."},
+  {"title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 49", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check", "items": ["os.ReadFile = whole file", "string(data) to print", "bufio.Scanner = line by line", "always check err"]},
+   "banner": "Next: Part 50 - writing files", "note": "ReadFile or Scanner?\nPick 1!",
+   "face": "happy", "palette": "blue",
+   "say": "Small file, ReadFile. Big file, Scanner. Next time, writing files. Quick one: ReadFile or Scanner? Pick one! Follow CareerWithCode."}
+ ]
+}
