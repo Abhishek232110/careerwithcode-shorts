@@ -1,0 +1,92 @@
+1
+00:00:00,250 --> 00:00:01,148
+No degree?
+
+2
+00:00:01,368 --> 00:00:02,767
+Just follow this map!
+
+3
+00:00:02,987 --> 00:00:03,884
+This is Data
+
+4
+00:00:03,884 --> 00:00:05,304
+Analytics, Part 30.
+
+5
+00:00:05,524 --> 00:00:07,037
+Five skills, in this order.
+
+6
+00:00:07,757 --> 00:00:09,335
+Give it about twelve weeks.
+
+7
+00:00:09,555 --> 00:00:10,837
+Spend the most time
+
+8
+00:00:10,837 --> 00:00:12,051
+on SQL and Python,
+
+9
+00:00:12,051 --> 00:00:13,198
+three weeks each.
+
+10
+00:00:13,918 --> 00:00:15,466
+This one query shows up
+
+11
+00:00:15,466 --> 00:00:17,553
+everywhere: group by, then sum.
+
+12
+00:00:17,773 --> 00:00:19,106
+Delhi sells the most,
+
+13
+00:00:19,106 --> 00:00:20,375
+three hundred fifty.
+
+14
+00:00:21,095 --> 00:00:22,616
+Then put two or three
+
+15
+00:00:22,616 --> 00:00:24,644
+projects on GitHub, fix your
+
+16
+00:00:24,644 --> 00:00:26,816
+resume and LinkedIn, and apply
+
+17
+00:00:26,816 --> 00:00:28,554
+to five jobs every week.
+
+18
+00:00:29,274 --> 00:00:30,616
+Small steps every day
+
+19
+00:00:30,616 --> 00:00:31,511
+get you hired.
+
+20
+00:00:31,731 --> 00:00:33,100
+What will you learn
+
+21
+00:00:33,100 --> 00:00:34,614
+first: SQL or Python?
+
+22
+00:00:34,834 --> 00:00:36,213
+Pick one in the comments!
+
+23
+00:00:36,433 --> 00:00:38,938
+Follow CareerWithCode for Part 31.
+
