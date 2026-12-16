@@ -64,7 +64,7 @@
    ]
   },
   "data_analytics": {
-   "next_part": 30,
+   "next_part": 31,
    "posted": [
     "Part 1: What is Data Analytics? (the 4 steps)",
     "Part 2: Types of data: numbers, text, dates, categories",
@@ -94,7 +94,8 @@
     "Part 26: Data storytelling",
     "Part 27: Excel vs SQL vs Python: when to use which",
     "Part 28: Portfolio project ideas",
-    "Part 29: Data analyst interview questions"
+    "Part 29: Data analyst interview questions",
+    "Part 30: Roadmap to your first data analyst job"
    ]
   }
  },
@@ -133,19 +134,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-11-13",
-   "slot": "go",
-   "time": "21:30",
-   "title": "Go Part 28: Errors as values #shorts",
-   "video": "2026-11-09_2130_go-p28-errors-as-values.mp4",
-   "spec": "specs/2026-11-09_2130_go-p28-errors-as-values.json",
-   "status": "not posted: Zapier task limit reached (failed at the YouTube channel check, 21:52 IST). Run started late (21:51 IST). Reused the already-rendered Part 28 video; next_part left at 28 so the next run can post it as-is.",
-   "youtube": "not posted: Zapier task limit reached",
-   "facebook": "not posted: Zapier task limit reached",
-   "instagram": "skipped",
-   "first_comments": "not posted"
-  },
   {
    "date": "2026-11-13",
    "slot": "data_analytics",
@@ -1597,6 +1585,20 @@
    "fb_first_comment": "no Zapier action",
    "posted_ist": "21:30",
    "note": "curriculum go list ended at Part 49; appended Part 50 'Writing files with os.WriteFile and os.Create'"
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "data_analytics",
+   "title": "Data Analytics Part 30: Roadmap to your first data analyst job #shorts",
+   "tone": "friendly teacher",
+   "hook_format": "bold-claim",
+   "video": "2026-12-16_2200_data_analytics-p30-roadmap-first-job.mp4",
+   "status": "posted",
+   "youtube_id": "nh6Gvk9hFJQ",
+   "facebook_id": "1847988592912323",
+   "youtube_first_comment": "UgxMzjPGuYDm9Rv5j_V4AaABAg",
+   "fb_first_comment": "no Zapier action",
+   "posted_at": "2026-12-16T22:00 IST"
   }
  ],
  "inspiring": {
