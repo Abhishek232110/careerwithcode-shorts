@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 1,
+ "scenes": [
+  {
+   "title": [{"text": "No degree?", "box": "red"}, {"text": "Follow this map"}, {"text": "Data Analytics 30", "box": "yellow"}],
+   "image": {"type": "flow", "steps": [["Excel", "formulas, pivots"], ["SQL", "SELECT, GROUP BY, JOIN"], ["Python", "pandas basics"], ["Charts", "tell the story"], ["Projects", "show your work"]]},
+   "face": "happy", "palette": "purple",
+   "say": "No degree? Just follow this map! This is Data Analytics, Part 30. Five skills, in this order."
+  },
+  {
+   "title": [{"text": "12 weeks", "box": "yellow"}, {"text": "your plan"}],
+   "image": {"type": "chart", "title": "Weeks per step (12 total)", "highlight": 1, "bars": [["Excel", 2], ["SQL", 3], ["Python", 3], ["Charts", 2], ["Projects", 2]]},
+   "face": "thinking", "palette": "blue",
+   "say": "Give it about twelve weeks. Spend the most time on SQL and Python, three weeks each."
+  },
+  {
+   "title": [{"text": "Master this", "box": "red"}, {"text": "one query"}],
+   "image": {"type": "code", "file": "sales.sql", "lines": ["SELECT city, SUM(amount) AS total", "FROM sales", "GROUP BY city", "ORDER BY total DESC;"], "highlight": [2],
+     "output": ["Delhi  | 350", "Pune   | 210", "Mumbai | 60"]},
+   "face": "happy", "palette": "orange",
+   "say": "This one query shows up everywhere: group by, then sum. Delhi sells the most, three hundred fifty."
+  },
+  {
+   "title": [{"text": "Then apply", "box": "yellow"}, {"text": "step by step"}],
+   "image": {"type": "check", "kind": "steps", "items": ["2-3 projects on GitHub", "Resume with real numbers", "LinkedIn profile ready", "Apply to 5 jobs a week"]},
+   "face": "happy", "palette": "purple",
+   "say": "Then put two or three projects on GitHub, fix your resume and LinkedIn, and apply to five jobs every week."
+  },
+  {
+   "title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 30", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check", "items": ["Excel, then SQL", "Python and charts", "Build real projects", "Apply every week"]},
+   "banner": "Next: Part 31 - SQL window functions: RANK and ROW_NUMBER",
+   "note": "SQL or Python?\nPick 1!",
+   "face": "happy", "palette": "blue",
+   "say": "Small steps every day get you hired. What will you learn first: SQL or Python? Pick one in the comments! Follow CareerWithCode for Part 31."
+  }
+ ]
+}
