@@ -1599,6 +1599,18 @@
    "youtube_first_comment": "UgxMzjPGuYDm9Rv5j_V4AaABAg",
    "fb_first_comment": "no Zapier action",
    "posted_at": "2026-12-16T22:00 IST"
+  },
+  {
+   "date": "2026-12-17",
+   "slot": "morning-qa",
+   "title": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+   "video": "2026-12-17_0900_morning-qa-scanner-groupby-rank.mp4",
+   "status": "posted",
+   "youtube_id": "HfLrD1KCyQ8",
+   "facebook_id": "1513500957380133",
+   "yt_first_comment": "Ugw8E0Vw8PRV5OLP_c54AaABAg",
+   "fb_first_comment": "no Zapier action",
+   "posted_ist": "09:00"
   }
  ],
  "inspiring": {
@@ -1880,6 +1892,13 @@
     "da_part": "Part 29: Data analyst interview questions",
     "interview": "HTTP 429: rate limited or server error?",
     "status": "posted YouTube + Facebook 09:00 IST"
+   },
+   {
+    "date": "2026-12-17",
+    "go_part": "Part 49: Reading files with os.ReadFile and bufio",
+    "da_part": "Part 30: Roadmap to your first data analyst job",
+    "interview": "SQL RANK vs ROW_NUMBER: which gives ties the same number?",
+    "status": "posted YouTube + Facebook 09:00 IST"
    }
   ],
   "interview_asked": [
@@ -1921,7 +1940,8 @@
    "SQL SUM on an empty table: 0 or NULL?",
    "Send on an unbuffered Go channel with no receiver: works or deadlock?",
    "Excel =ROUND(2.5, 0): 2 or 3?",
-   "HTTP 429: rate limited or server error?"
+   "HTTP 429: rate limited or server error?",
+   "SQL RANK vs ROW_NUMBER: which gives ties the same number?"
   ]
  }
 }
