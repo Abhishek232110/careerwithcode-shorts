@@ -1,0 +1,26 @@
+{
+ "voice": "am_michael", "speed": 1.0, "theme": "light", "still_scene": 1,
+ "scenes": [
+  {"title": [{"text": "It erased my file!", "box": "red"}, {"text": "Go Part 50", "box": "yellow"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["err := os.WriteFile(\"notes.txt\",", "    []byte(\"hello\\n\"), 0644)", "if err != nil {", "    fmt.Println(\"error:\", err)", "    return", "}"], "highlight": [0]},
+   "face": "worried", "palette": "blue",
+   "say": "This one line can erase your file! This is Go, Part 50: writing files. os dot WriteFile saves bytes to a file in one call."},
+  {"title": [{"text": "Real output", "box": "yellow"}, {"text": "it saved!"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["$ go run main.go", "$ cat notes.txt"], "highlight": [1], "output": ["hello"]},
+   "face": "happy", "palette": "orange",
+   "say": "Run it, then look inside notes dot text. Our hello is saved. The number 0644 sets who can read and write the file."},
+  {"title": [{"text": "Run it again?", "box": "red"}, {"text": "old text gone"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["os.WriteFile(\"notes.txt\",", "    []byte(\"bye\\n\"), 0644)", "data, _ := os.ReadFile(\"notes.txt\")", "fmt.Print(string(data))"], "highlight": [0], "output": ["bye"]},
+   "face": "thinking", "palette": "purple",
+   "say": "Here is the surprise. WriteFile again with bye, and hello is gone. WriteFile replaces the whole file every time."},
+  {"title": [{"text": "Many lines?", "box": "yellow"}, {"text": "os.Create"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["f, err := os.Create(\"log.txt\")", "defer f.Close()", "fmt.Fprintln(f, \"line 1\")", "fmt.Fprintln(f, \"line 2\")", "n, _ := f.WriteString(\"line 3\\n\")", "fmt.Println(\"wrote\", n, \"bytes\")"], "highlight": [0], "output": ["wrote 7 bytes"]},
+   "face": "happy", "palette": "orange",
+   "say": "To write step by step, use os dot Create. It gives you a file. Write lines with Fprintln or WriteString, and defer Close."},
+  {"title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 50", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check", "items": ["os.WriteFile = one shot", "it overwrites the file", "os.Create + Fprintln", "defer f.Close()"]},
+   "banner": "Next: Part 51 - appending to files", "note": "WriteFile or Create?\nPick 1!",
+   "face": "happy", "palette": "blue",
+   "say": "Quick save, WriteFile. Many lines, Create. Next time, appending without erasing. Quick one: WriteFile or Create? Pick one! Follow CareerWithCode."}
+ ]
+}
