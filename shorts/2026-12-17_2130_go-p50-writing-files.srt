@@ -1,0 +1,116 @@
+1
+00:00:00,250 --> 00:00:01,285
+This one line can
+
+2
+00:00:01,285 --> 00:00:02,259
+erase your file!
+
+3
+00:00:02,479 --> 00:00:03,789
+This is Go, Part
+
+4
+00:00:03,789 --> 00:00:05,262
+50: writing files.
+
+5
+00:00:05,482 --> 00:00:07,068
+os dot WriteFile saves
+
+6
+00:00:07,068 --> 00:00:08,150
+bytes to a file
+
+7
+00:00:08,150 --> 00:00:09,015
+in one call.
+
+8
+00:00:09,735 --> 00:00:10,872
+Run it, then look
+
+9
+00:00:10,872 --> 00:00:12,344
+inside notes dot text.
+
+10
+00:00:12,564 --> 00:00:13,795
+Our hello is saved.
+
+11
+00:00:14,015 --> 00:00:15,647
+The number 0644 sets
+
+12
+00:00:15,647 --> 00:00:16,953
+who can read and
+
+13
+00:00:16,953 --> 00:00:18,177
+write the file.
+
+14
+00:00:18,897 --> 00:00:20,217
+Here is the surprise.
+
+15
+00:00:20,437 --> 00:00:22,079
+WriteFile again with bye,
+
+16
+00:00:22,079 --> 00:00:23,261
+and hello is gone.
+
+17
+00:00:23,481 --> 00:00:25,373
+WriteFile replaces the whole
+
+18
+00:00:25,373 --> 00:00:26,454
+file every time.
+
+19
+00:00:27,174 --> 00:00:28,838
+To write step by step,
+
+20
+00:00:28,838 --> 00:00:30,200
+use os dot Create.
+
+21
+00:00:30,420 --> 00:00:31,572
+It gives you a file.
+
+22
+00:00:31,792 --> 00:00:33,741
+Write lines with Fprintln or
+
+23
+00:00:33,741 --> 00:00:35,760
+WriteString, and defer Close.
+
+24
+00:00:36,480 --> 00:00:37,929
+Quick save, WriteFile.
+
+25
+00:00:38,149 --> 00:00:39,429
+Many lines, Create.
+
+26
+00:00:39,649 --> 00:00:41,883
+Next time, appending without erasing.
+
+27
+00:00:42,103 --> 00:00:43,904
+Quick one: WriteFile or Create?
+
+28
+00:00:44,124 --> 00:00:44,804
+Pick one!
+
+29
+00:00:45,024 --> 00:00:46,527
+Follow CareerWithCode.
+
