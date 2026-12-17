@@ -65,7 +65,7 @@
    ]
   },
   "data_analytics": {
-   "next_part": 31,
+   "next_part": 32,
    "posted": [
     "Part 1: What is Data Analytics? (the 4 steps)",
     "Part 2: Types of data: numbers, text, dates, categories",
@@ -96,7 +96,8 @@
     "Part 27: Excel vs SQL vs Python: when to use which",
     "Part 28: Portfolio project ideas",
     "Part 29: Data analyst interview questions",
-    "Part 30: Roadmap to your first data analyst job"
+    "Part 30: Roadmap to your first data analyst job",
+    "Part 31: SQL window functions: RANK and ROW_NUMBER"
    ]
   }
  },
@@ -135,19 +136,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-11-14",
-   "slot": "go",
-   "time": "21:30",
-   "title": "Go Part 28: Errors as values #shorts",
-   "video": "2026-11-09_2130_go-p28-errors-as-values.mp4",
-   "spec": "specs/2026-11-09_2130_go-p28-errors-as-values.json",
-   "status": "not posted: Zapier task limit reached (failed at the YouTube channel check, 21:18 and 21:30 IST). Reused the already-rendered Part 28 video; next_part left at 28 so the next run can post it as-is.",
-   "youtube": "not posted: Zapier task limit reached",
-   "facebook": "not posted: Zapier task limit reached",
-   "instagram": "skipped",
-   "first_comments": "not posted"
-  },
   {
    "date": "2026-11-14",
    "slot": "data_analytics",
@@ -1598,6 +1586,20 @@
    "posted_ist": "21:30",
    "duration_s": 47.0,
    "note": "curriculum go list ended at Part 50; appended Part 51 'Appending to files with os.OpenFile and O_APPEND'"
+  },
+  {
+   "date": "2026-12-17",
+   "slot": "data_analytics",
+   "title": "Data Analytics Part 31: SQL window functions: RANK and ROW_NUMBER #shorts",
+   "tone": "friendly teacher",
+   "hook_format": "question",
+   "video": "2026-12-17_2200_data_analytics-p31-rank-row-number.mp4",
+   "status": "posted",
+   "youtube_id": "inTTBSFAquE",
+   "facebook_id": "1180759480996216",
+   "youtube_first_comment": "Ugz1BjFc0Qr8XF2V45h4AaABAg",
+   "fb_first_comment": "no Zapier action",
+   "posted_at": "2026-12-17T22:00 IST"
   }
  ],
  "inspiring": {

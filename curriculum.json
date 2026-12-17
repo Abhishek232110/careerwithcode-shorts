@@ -175,6 +175,7 @@
   "Portfolio project ideas",
   "Data analyst interview questions",
   "Roadmap to your first data analyst job",
-  "SQL window functions: RANK and ROW_NUMBER"
+  "SQL window functions: RANK and ROW_NUMBER",
+  "Running totals with SUM() OVER"
  ]
 }
