@@ -1600,6 +1600,18 @@
    "youtube_first_comment": "Ugz1BjFc0Qr8XF2V45h4AaABAg",
    "fb_first_comment": "no Zapier action",
    "posted_at": "2026-12-17T22:00 IST"
+  },
+  {
+   "date": "2026-12-18",
+   "slot": "morning-qa",
+   "title": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+   "video": "2026-12-18_0900_morning-qa-overwrite-rankskip-switch.mp4",
+   "status": "posted",
+   "youtube_id": "TosfSrkdxzQ",
+   "facebook_id": "1171046268650352",
+   "youtube_first_comment": "UgwAzRCq95oZyFSwybF4AaABAg",
+   "fb_first_comment": "no Zapier action",
+   "posted_at": "2026-12-18T09:00 IST"
   }
  ],
  "inspiring": {
@@ -1888,6 +1900,13 @@
     "da_part": "Part 30: Roadmap to your first data analyst job",
     "interview": "SQL RANK vs ROW_NUMBER: which gives ties the same number?",
     "status": "posted YouTube + Facebook 09:00 IST"
+   },
+   {
+    "date": "2026-12-18",
+    "go_part": "Part 50: Writing files with os.WriteFile and os.Create",
+    "da_part": "Part 31: SQL window functions: RANK and ROW_NUMBER",
+    "interview": "Does a Go switch fall through to the next case: yes or no?",
+    "status": "posted YouTube + Facebook 09:00 IST"
    }
   ],
   "interview_asked": [
@@ -1930,7 +1949,8 @@
    "Send on an unbuffered Go channel with no receiver: works or deadlock?",
    "Excel =ROUND(2.5, 0): 2 or 3?",
    "HTTP 429: rate limited or server error?",
-   "SQL RANK vs ROW_NUMBER: which gives ties the same number?"
+   "SQL RANK vs ROW_NUMBER: which gives ties the same number?",
+   "Does a Go switch fall through to the next case: yes or no?"
   ]
  }
 }

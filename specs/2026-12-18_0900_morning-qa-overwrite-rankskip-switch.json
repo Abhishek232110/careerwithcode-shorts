@@ -1,0 +1,74 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 1,
+ "title_yt": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+ "scenes": [
+  {
+   "title": [{"text": "3 questions", "box": "red"}, {"text": "Get all 3?"}, {"text": "Morning Quiz", "box": "yellow"}],
+   "image": {"type": "check", "kind": "steps", "items": ["Go: writing files", "Data: RANK after a tie", "Interview: Go switch"]},
+   "face": "happy", "palette": "orange",
+   "say": "Three questions. Can you get all three? Morning quiz!"
+  },
+  {
+   "title": [{"text": "Q1 Go", "box": "yellow"}, {"text": "what prints?"}],
+   "image": {"type": "code", "file": "main.go", "lines": [
+     "os.WriteFile(\"notes.txt\",",
+     "    []byte(\"hello\\n\"), 0644)",
+     "os.WriteFile(\"notes.txt\",",
+     "    []byte(\"bye\\n\"), 0644)",
+     "data, _ := os.ReadFile(\"notes.txt\")",
+     "fmt.Print(string(data))"],
+    "highlight": [2], "output": ["???"]},
+   "face": "thinking", "palette": "blue",
+   "say": "Question one. We write hello, then bye, to the same file. What prints? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 1", "box": "yellow"}, {"text": "bye"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["$ go run main.go"], "output": ["bye"]},
+   "face": "happy", "palette": "purple",
+   "say": "Just bye! WriteFile overwrites the whole file."
+  },
+  {
+   "title": [{"text": "Q2 Data", "box": "yellow"}, {"text": "Ravi's rank?"}],
+   "image": {"type": "code", "file": "rank.sql", "lines": [
+     "-- Asha 90, Neha 90, Ravi 85",
+     "SELECT name,",
+     "  RANK() OVER (",
+     "    ORDER BY score DESC) AS rk",
+     "FROM scores;"],
+    "highlight": [2], "output": ["Ravi | 85 | ?"]},
+   "face": "thinking", "palette": "orange",
+   "say": "Question two. Asha and Neha tie at the top. With RANK, what rank does Ravi get? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 2", "box": "yellow"}, {"text": "3, not 2!"}],
+   "image": {"type": "code", "file": "result", "lines": ["Asha  | 90 | 1", "Neha  | 90 | 1", "Ravi  | 85 | 3"], "highlight": [2], "output": ["RANK skips 2"]},
+   "face": "happy", "palette": "blue",
+   "say": "Three! The tie uses up rank two, so RANK skips it."
+  },
+  {
+   "title": [{"text": "Q3 Interview", "box": "red"}, {"text": "falls through?"}],
+   "image": {"type": "code", "file": "main.go", "lines": [
+     "x := 1",
+     "switch x {",
+     "case 1:",
+     "    fmt.Println(\"one\")",
+     "case 2:",
+     "    fmt.Println(\"two\")",
+     "}"],
+    "highlight": [2], "output": ["???"]},
+   "face": "thinking", "palette": "purple",
+   "say": "Interview question. Does a Go switch fall through to the next case? Yes or no? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 3", "box": "yellow"}, {"text": "No!"}],
+   "image": {"type": "check", "kind": "check", "items": ["Q1: bye (overwritten)", "Q2: Ravi gets 3", "Q3: prints only one", "Go has no auto fall through"]},
+   "banner": "Follow CareerWithCode",
+   "note": "How many?\n1, 2 or 3?",
+   "face": "happy", "palette": "orange",
+   "say": "No! It prints only one, no break needed. How many did you get? One, two or three? Follow CareerWithCode!"
+  }
+ ]
+}
