@@ -177,6 +177,7 @@
   "Data analyst interview questions",
   "Roadmap to your first data analyst job",
   "SQL window functions: RANK and ROW_NUMBER",
-  "Running totals with SUM() OVER"
+  "Running totals with SUM() OVER",
+  "SQL LAG: compare with the previous row"
  ]
 }

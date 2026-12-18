@@ -1,0 +1,42 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 2,
+ "scenes": [
+  {
+   "title": [{"text": "Total so far?", "box": "red"}, {"text": "Data Analytics 32", "box": "yellow"}],
+   "image": {"type": "table", "file": "sales.csv", "cols": ["day", "sales", "so far"], "rows": [["1", "100", "?"], ["2", "50", "?"], ["3", "80", "?"], ["4", "70", "?"]], "bad": [[0, 2], [1, 2], [2, 2], [3, 2]], "blank_label": ""},
+   "face": "thinking", "palette": "orange",
+   "say": "How much have we sold so far? This is Data Analytics, Part 32: running totals. Each day, we add today's sales to everything before it."
+  },
+  {
+   "title": [{"text": "Keep adding", "box": "yellow"}, {"text": "day by day"}],
+   "image": {"type": "flow", "steps": [["100", "Day 1"], ["150", "Day 2: 100 + 50"], ["230", "Day 3: 150 + 80"], ["300", "Day 4: 230 + 70"]]},
+   "face": "happy", "palette": "blue",
+   "say": "Start with one hundred. Add fifty, that's one fifty. Add eighty, two thirty. Add seventy, three hundred."
+  },
+  {
+   "title": [{"text": "SUM() OVER", "box": "yellow"}, {"text": "does it for you"}],
+   "image": {"type": "code", "file": "running.sql", "lines": ["SELECT day, sales,", "  SUM(sales) OVER (", "    ORDER BY day) AS so_far", "FROM sales;"], "highlight": [1, 2],
+     "output": ["1 | 100 | 100", "2 |  50 | 150", "3 |  80 | 230", "4 |  70 | 300"]},
+   "face": "happy", "palette": "purple",
+   "say": "In SQL, write sum of sales, over, order by day. Every row stays, and gets its own total so far."
+  },
+  {
+   "title": [{"text": "Common mistake", "box": "red"}, {"text": "no ORDER BY"}],
+   "image": {"type": "code", "file": "oops.sql", "lines": ["SELECT day, sales,", "  SUM(sales) OVER ()", "    AS total", "FROM sales;"], "highlight": [1],
+     "output": ["1 | 100 | 300", "2 |  50 | 300", "3 |  80 | 300", "4 |  70 | 300"]},
+   "face": "worried", "palette": "orange",
+   "say": "But forget order by, and every row shows the grand total, three hundred. Order by is what makes it run."
+  },
+  {
+   "title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 32", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check", "items": ["Running = total so far", "SUM(x) OVER (...)", "ORDER BY makes it run", "Every row stays"]},
+   "banner": "Next: Part 33 - SQL LAG",
+   "note": "SUM or RANK for\na running total? Pick 1!",
+   "face": "happy", "palette": "blue",
+   "say": "Quick one: for a running total, sum or rank? Pick one in the comments! Follow CareerWithCode for Part 33."
+  }
+ ]
+}

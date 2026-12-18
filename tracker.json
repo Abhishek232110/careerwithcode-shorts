@@ -66,7 +66,7 @@
    ]
   },
   "data_analytics": {
-   "next_part": 32,
+   "next_part": 33,
    "posted": [
     "Part 1: What is Data Analytics? (the 4 steps)",
     "Part 2: Types of data: numbers, text, dates, categories",
@@ -98,7 +98,8 @@
     "Part 28: Portfolio project ideas",
     "Part 29: Data analyst interview questions",
     "Part 30: Roadmap to your first data analyst job",
-    "Part 31: SQL window functions: RANK and ROW_NUMBER"
+    "Part 31: SQL window functions: RANK and ROW_NUMBER",
+    "Part 32: Running totals with SUM() OVER"
    ]
   }
  },
@@ -137,19 +138,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-11-15",
-   "slot": "go",
-   "time": "21:30",
-   "title": "Go Part 28: Errors as values #shorts",
-   "video": "2026-11-09_2130_go-p28-errors-as-values.mp4",
-   "spec": "specs/2026-11-09_2130_go-p28-errors-as-values.json",
-   "status": "not posted: Zapier task limit reached (failed at the YouTube channel check, 21:17 IST; not retried per runbook). Reused the already-rendered Part 28 video; next_part left at 28 so the next run can post it as-is.",
-   "youtube": "not posted: Zapier task limit reached",
-   "facebook": "not posted: Zapier task limit reached",
-   "instagram": "skipped",
-   "first_comments": "not posted"
-  },
   {
    "date": "2026-11-15",
    "slot": "data_analytics",
@@ -1599,6 +1587,21 @@
    "posted_ist": "21:30",
    "duration_s": 45.7,
    "note": "curriculum go list ended at Part 51; appended Part 52 'Checking if a file exists with os.Stat and errors.Is'"
+  },
+  {
+   "date": "2026-12-18",
+   "slot": "data_analytics",
+   "title": "Data Analytics Part 32: Running totals with SUM() OVER #shorts",
+   "tone": "friendly teacher",
+   "hook_format": "question",
+   "video": "2026-12-18_2200_data_analytics-p32-running-totals.mp4",
+   "status": "posted",
+   "youtube_id": "4_1PeU_E1dM",
+   "facebook_id": "2713911309043607",
+   "youtube_first_comment": "Ugx9R6blVd_o4d2zk0l4AaABAg",
+   "fb_first_comment": "no Zapier action",
+   "posted_at": "2026-12-18T22:00 IST",
+   "note": "curriculum data_analytics list ended at Part 32; appended Part 33 'SQL LAG: compare with the previous row'"
   }
  ],
  "inspiring": {

@@ -1,0 +1,92 @@
+1
+00:00:00,250 --> 00:00:01,302
+How much have we
+
+2
+00:00:01,302 --> 00:00:02,090
+sold so far?
+
+3
+00:00:02,310 --> 00:00:04,087
+This is Data Analytics,
+
+4
+00:00:04,087 --> 00:00:05,941
+Part 32: running totals.
+
+5
+00:00:06,161 --> 00:00:07,575
+Each day, we add today's
+
+6
+00:00:07,575 --> 00:00:09,344
+sales to everything before it.
+
+7
+00:00:10,064 --> 00:00:11,439
+Start with one hundred.
+
+8
+00:00:11,659 --> 00:00:13,438
+Add fifty, that's one fifty.
+
+9
+00:00:13,658 --> 00:00:15,014
+Add eighty, two thirty.
+
+10
+00:00:15,234 --> 00:00:16,844
+Add seventy, three hundred.
+
+11
+00:00:17,564 --> 00:00:19,047
+In SQL, write sum of
+
+12
+00:00:19,047 --> 00:00:20,975
+sales, over, order by day.
+
+13
+00:00:21,195 --> 00:00:23,073
+Every row stays, and gets
+
+14
+00:00:23,073 --> 00:00:24,650
+its own total so far.
+
+15
+00:00:25,370 --> 00:00:26,968
+But forget order by, and
+
+16
+00:00:26,968 --> 00:00:28,633
+every row shows the grand
+
+17
+00:00:28,633 --> 00:00:30,032
+total, three hundred.
+
+18
+00:00:30,252 --> 00:00:31,299
+Order by is what
+
+19
+00:00:31,299 --> 00:00:32,151
+makes it run.
+
+20
+00:00:32,871 --> 00:00:34,197
+Quick one: for a running
+
+21
+00:00:34,197 --> 00:00:35,246
+total, sum or rank?
+
+22
+00:00:35,466 --> 00:00:36,845
+Pick one in the comments!
+
+23
+00:00:37,065 --> 00:00:39,571
+Follow CareerWithCode for Part 33.
+
