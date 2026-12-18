@@ -1,0 +1,124 @@
+1
+00:00:00,250 --> 00:00:00,820
+How do you
+
+2
+00:00:00,820 --> 00:00:01,961
+add without erasing?
+
+3
+00:00:02,181 --> 00:00:03,548
+This is Go, Part
+
+4
+00:00:03,548 --> 00:00:05,514
+51: appending to files.
+
+5
+00:00:05,734 --> 00:00:07,174
+Use os dot OpenFile
+
+6
+00:00:07,174 --> 00:00:08,767
+with the append flag.
+
+7
+00:00:09,487 --> 00:00:11,352
+Run it three times, then
+
+8
+00:00:11,352 --> 00:00:12,751
+open log dot text.
+
+9
+00:00:12,971 --> 00:00:13,951
+Three lines!
+
+10
+00:00:14,171 --> 00:00:15,404
+Each run added one
+
+11
+00:00:15,404 --> 00:00:16,501
+line at the end,
+
+12
+00:00:16,501 --> 00:00:17,941
+and nothing was lost.
+
+13
+00:00:18,661 --> 00:00:19,960
+What do the flags mean?
+
+14
+00:00:20,180 --> 00:00:21,623
+Append adds at the end.
+
+15
+00:00:21,843 --> 00:00:23,001
+Create makes the file
+
+16
+00:00:23,001 --> 00:00:23,939
+if it is missing.
+
+17
+00:00:24,159 --> 00:00:25,152
+Write only opens
+
+18
+00:00:25,152 --> 00:00:26,083
+it for writing.
+
+19
+00:00:26,803 --> 00:00:27,686
+Watch out!
+
+20
+00:00:27,906 --> 00:00:29,648
+Forget write only, and the
+
+21
+00:00:29,648 --> 00:00:31,524
+file opens just for reading.
+
+22
+00:00:31,744 --> 00:00:32,953
+The write fails with
+
+23
+00:00:32,953 --> 00:00:34,162
+bad file descriptor.
+
+24
+00:00:34,382 --> 00:00:35,877
+So always check the error.
+
+25
+00:00:36,597 --> 00:00:37,475
+For a log file,
+
+26
+00:00:37,475 --> 00:00:38,469
+what do you need?
+
+27
+00:00:38,689 --> 00:00:40,083
+Append or overwrite?
+
+28
+00:00:40,303 --> 00:00:40,983
+Pick one!
+
+29
+00:00:41,203 --> 00:00:42,583
+Next time, checking if
+
+30
+00:00:42,583 --> 00:00:43,461
+a file exists.
+
+31
+00:00:43,681 --> 00:00:45,184
+Follow CareerWithCode.
+

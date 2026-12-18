@@ -1,0 +1,26 @@
+{
+ "voice": "am_michael", "speed": 1.0, "theme": "light", "still_scene": 1,
+ "scenes": [
+  {"title": [{"text": "Add, don't erase?", "box": "red"}, {"text": "Go Part 51", "box": "yellow"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["f, err := os.OpenFile(\"log.txt\",", "    os.O_APPEND|", "    os.O_CREATE|", "    os.O_WRONLY, 0644)", "if err != nil { return }", "defer f.Close()", "fmt.Fprintln(f, \"app started\")"], "highlight": [1]},
+   "face": "thinking", "palette": "purple",
+   "say": "How do you add without erasing? This is Go, Part 51: appending to files. Use os dot OpenFile with the append flag."},
+  {"title": [{"text": "Run it 3 times", "box": "yellow"}, {"text": "3 lines stay!"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["$ go run main.go  # 3 times", "$ cat log.txt"], "highlight": [1], "output": ["app started", "app started", "app started"]},
+   "face": "happy", "palette": "blue",
+   "say": "Run it three times, then open log dot text. Three lines! Each run added one line at the end, and nothing was lost."},
+  {"title": [{"text": "3 small flags", "box": "yellow"}, {"text": "joined with |"}],
+   "image": {"type": "check", "kind": "steps", "items": ["O_APPEND: add at the end", "O_CREATE: make it if missing", "O_WRONLY: open for writing"]},
+   "face": "happy", "palette": "orange",
+   "say": "What do the flags mean? Append adds at the end. Create makes the file if it is missing. Write only opens it for writing."},
+  {"title": [{"text": "Common mistake", "box": "red"}, {"text": "no O_WRONLY"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["f, _ := os.OpenFile(\"log.txt\",", "    os.O_APPEND, 0644)", "_, err := f.WriteString(\"hi\\n\")", "fmt.Println(err)"], "highlight": [1], "output": ["write log.txt:", "bad file descriptor"]},
+   "face": "worried", "palette": "purple",
+   "say": "Watch out! Forget write only, and the file opens just for reading. The write fails with bad file descriptor. So always check the error."},
+  {"title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 51", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check", "items": ["os.OpenFile + O_APPEND", "O_CREATE if missing", "O_WRONLY to write", "check err, defer Close"]},
+   "banner": "Next: Part 52 - does a file exist?", "note": "Append or overwrite?\nPick 1!",
+   "face": "happy", "palette": "blue",
+   "say": "For a log file, what do you need? Append or overwrite? Pick one! Next time, checking if a file exists. Follow CareerWithCode."}
+ ]
+}
