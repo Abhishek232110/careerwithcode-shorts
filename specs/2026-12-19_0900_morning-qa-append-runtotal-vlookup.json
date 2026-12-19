@@ -1,0 +1,68 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 1,
+ "title_yt": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+ "scenes": [
+  {
+   "title": [{"text": "3 questions", "box": "red"}, {"text": "Get all 3?"}, {"text": "Morning Quiz", "box": "yellow"}],
+   "image": {"type": "check", "kind": "steps", "items": ["Go: appending to files", "Data: running totals", "Interview: Excel VLOOKUP"]},
+   "face": "happy", "palette": "orange",
+   "say": "Three questions. Can you get all three? Morning quiz!"
+  },
+  {
+   "title": [{"text": "Q1 Go", "box": "yellow"}, {"text": "what prints?"}],
+   "image": {"type": "code", "file": "main.go", "lines": [
+     "os.WriteFile(\"log.txt\",",
+     "    []byte(\"hello\\n\"), 0644)",
+     "f, _ := os.OpenFile(\"log.txt\",",
+     "    os.O_APPEND|os.O_WRONLY, 0644)",
+     "f.WriteString(\"bye\\n\")",
+     "f.Close()",
+     "data, _ := os.ReadFile(\"log.txt\")",
+     "fmt.Print(string(data))"],
+    "highlight": [3], "output": ["???"]},
+   "face": "thinking", "palette": "blue",
+   "say": "Question one. We write hello, then open the file with O_APPEND and write bye. What prints? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 1", "box": "yellow"}, {"text": "hello + bye"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["$ go run main.go"], "output": ["hello", "bye"]},
+   "face": "happy", "palette": "purple",
+   "say": "Both lines! O_APPEND adds to the end instead of overwriting."
+  },
+  {
+   "title": [{"text": "Q2 Data", "box": "yellow"}, {"text": "day 3 total?"}],
+   "image": {"type": "code", "file": "running.sql", "lines": [
+     "-- day 1: 100, day 2: 200, day 3: 50",
+     "SELECT day, amt,",
+     "  SUM(amt) OVER (",
+     "    ORDER BY day) AS running",
+     "FROM sales;"],
+    "highlight": [2], "output": ["3 | 50 | ?"]},
+   "face": "thinking", "palette": "orange",
+   "say": "Question two. Sales are 100, 200, then 50. What is the running total on day three? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 2", "box": "yellow"}, {"text": "350"}],
+   "image": {"type": "code", "file": "result", "lines": ["1 | 100 | 100", "2 | 200 | 300", "3 |  50 | 350"], "highlight": [2], "output": ["adds every row so far"]},
+   "face": "happy", "palette": "blue",
+   "say": "Three fifty! It adds every row up to today."
+  },
+  {
+   "title": [{"text": "Q3 Interview", "box": "red"}, {"text": "look left?"}],
+   "image": {"type": "check", "kind": "steps", "items": ["A: Name   B: ID   C: Salary", "Lookup by ID (column B)", "Return the Name (column A)", "Can VLOOKUP do it?"]},
+   "face": "thinking", "palette": "purple",
+   "say": "Interview question. Can Excel VLOOKUP return a value from a column to the left? Yes or no? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 3", "box": "yellow"}, {"text": "No!"}],
+   "image": {"type": "check", "kind": "check", "items": ["Q1: hello, then bye", "Q2: running total 350", "Q3: VLOOKUP looks right only", "Use XLOOKUP or INDEX MATCH"]},
+   "banner": "Follow CareerWithCode",
+   "note": "How many?\n1, 2 or 3?",
+   "face": "happy", "palette": "orange",
+   "say": "No! VLOOKUP only looks right. Use XLOOKUP. How many did you get? One, two or three? Follow CareerWithCode!"
+  }
+ ]
+}
