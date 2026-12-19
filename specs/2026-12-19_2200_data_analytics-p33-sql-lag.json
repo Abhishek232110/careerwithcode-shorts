@@ -1,0 +1,42 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 2,
+ "scenes": [
+  {
+   "title": [{"text": "Up or down?", "box": "red"}, {"text": "Data Analytics 33", "box": "yellow"}],
+   "image": {"type": "table", "file": "sales.csv", "cols": ["month", "sales", "last month"], "rows": [["Jan", "100", "?"], ["Feb", "150", "?"], ["Mar", "120", "?"], ["Apr", "180", "?"]], "bad": [[0, 2], [1, 2], [2, 2], [3, 2]], "blank_label": ""},
+   "face": "thinking", "palette": "purple",
+   "say": "Did sales go up or down? This is Data Analytics, Part 33: SQL lag. To answer, each month needs last month's number next to it."
+  },
+  {
+   "title": [{"text": "LAG looks back", "box": "yellow"}, {"text": "one row up"}],
+   "image": {"type": "flow", "steps": [["100", "Jan: no row before"], ["150", "Feb: LAG gives 100"], ["120", "Mar: LAG gives 150"], ["180", "Apr: LAG gives 120"]]},
+   "face": "happy", "palette": "blue",
+   "say": "Lag looks one row back. In February it brings January's one hundred. In March it brings one fifty."
+  },
+  {
+   "title": [{"text": "LAG() OVER", "box": "yellow"}, {"text": "in SQL"}],
+   "image": {"type": "code", "file": "lag.sql", "lines": ["SELECT month, sales,", "  LAG(sales) OVER (", "    ORDER BY id) AS prev", "FROM sales;"], "highlight": [1, 2],
+     "output": ["Jan | 100 | NULL", "Feb | 150 | 100", "Mar | 120 | 150", "Apr | 180 | 120"]},
+   "face": "happy", "palette": "orange",
+   "say": "Write lag of sales, over, order by id. January shows null, because there is no row before it."
+  },
+  {
+   "title": [{"text": "Now subtract", "box": "yellow"}, {"text": "see the change"}],
+   "image": {"type": "code", "file": "change.sql", "lines": ["SELECT month,", "  sales - LAG(sales)", "    OVER (ORDER BY id)", "    AS change", "FROM sales;"], "highlight": [1, 2],
+     "output": ["Jan | NULL", "Feb | 50", "Mar | -30", "Apr | 60"]},
+   "face": "thinking", "palette": "purple",
+   "say": "Now subtract. February is up fifty, March is down thirty, and April is up sixty. Easy to spot!"
+  },
+  {
+   "title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 33", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check", "items": ["LAG = previous row", "LEAD = next row", "ORDER BY sets the order", "First row gives NULL"]},
+   "banner": "Next: Part 34 - SQL CTEs (WITH)",
+   "note": "LAG or LEAD for\nlast month? Pick 1!",
+   "face": "happy", "palette": "blue",
+   "say": "Lead does the opposite: it looks at the next row. So for last month, lag or lead? Pick one in the comments! Follow CareerWithCode for Part 34."
+  }
+ ]
+}

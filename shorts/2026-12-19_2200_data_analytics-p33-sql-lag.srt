@@ -1,0 +1,108 @@
+1
+00:00:00,250 --> 00:00:01,075
+Did sales go
+
+2
+00:00:01,075 --> 00:00:01,831
+up or down?
+
+3
+00:00:02,051 --> 00:00:04,195
+This is Data Analytics,
+
+4
+00:00:04,195 --> 00:00:05,780
+Part 33: SQL lag.
+
+5
+00:00:06,000 --> 00:00:07,265
+To answer, each month
+
+6
+00:00:07,265 --> 00:00:08,771
+needs last month's number
+
+7
+00:00:08,771 --> 00:00:09,434
+next to it.
+
+8
+00:00:10,154 --> 00:00:11,704
+Lag looks one row back.
+
+9
+00:00:11,924 --> 00:00:13,420
+In February it brings
+
+10
+00:00:13,420 --> 00:00:14,988
+January's one hundred.
+
+11
+00:00:15,208 --> 00:00:15,926
+In March it
+
+12
+00:00:15,926 --> 00:00:17,035
+brings one fifty.
+
+13
+00:00:17,755 --> 00:00:19,169
+Write lag of sales,
+
+14
+00:00:19,169 --> 00:00:20,508
+over, order by id.
+
+15
+00:00:20,728 --> 00:00:22,919
+January shows null, because there
+
+16
+00:00:22,919 --> 00:00:24,247
+is no row before it.
+
+17
+00:00:24,967 --> 00:00:26,072
+Now subtract.
+
+18
+00:00:26,292 --> 00:00:28,301
+February is up fifty, March
+
+19
+00:00:28,301 --> 00:00:30,161
+is down thirty, and April
+
+20
+00:00:30,161 --> 00:00:31,054
+is up sixty.
+
+21
+00:00:31,274 --> 00:00:32,249
+Easy to spot!
+
+22
+00:00:32,969 --> 00:00:34,586
+Lead does the opposite: it
+
+23
+00:00:34,586 --> 00:00:35,954
+looks at the next row.
+
+24
+00:00:36,174 --> 00:00:37,465
+So for last month,
+
+25
+00:00:37,465 --> 00:00:38,325
+lag or lead?
+
+26
+00:00:38,545 --> 00:00:39,924
+Pick one in the comments!
+
+27
+00:00:40,144 --> 00:00:42,755
+Follow CareerWithCode for Part 34.
+

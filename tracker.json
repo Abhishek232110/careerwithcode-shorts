@@ -67,7 +67,7 @@
    ]
   },
   "data_analytics": {
-   "next_part": 33,
+   "next_part": 34,
    "posted": [
     "Part 1: What is Data Analytics? (the 4 steps)",
     "Part 2: Types of data: numbers, text, dates, categories",
@@ -100,7 +100,8 @@
     "Part 29: Data analyst interview questions",
     "Part 30: Roadmap to your first data analyst job",
     "Part 31: SQL window functions: RANK and ROW_NUMBER",
-    "Part 32: Running totals with SUM() OVER"
+    "Part 32: Running totals with SUM() OVER",
+    "Part 33: SQL LAG: compare with the previous row"
    ]
   }
  },
@@ -139,19 +140,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-11-16",
-   "slot": "go",
-   "time": "21:30",
-   "title": "Go Part 28: Errors as values #shorts",
-   "video": "2026-11-09_2130_go-p28-errors-as-values.mp4",
-   "spec": "specs/2026-11-09_2130_go-p28-errors-as-values.json",
-   "status": "not posted: Zapier task limit reached (failed at the YouTube channel check, 21:18 IST; not retried per runbook). Reused the already-rendered Part 28 video; next_part left at 28 so the next run can post it as-is.",
-   "youtube": "not posted: Zapier task limit reached",
-   "facebook": "not posted: Zapier task limit reached",
-   "instagram": "skipped",
-   "first_comments": "not posted"
-  },
   {
    "date": "2026-11-16",
    "slot": "data_analytics",
@@ -1603,6 +1591,23 @@
    "posted_ist": "21:30",
    "duration_s": 45.1,
    "note": "curriculum go list ended at Part 52; appended Part 53 'Deleting and renaming files with os.Remove and os.Rename'"
+  },
+  {
+   "date": "2026-12-19",
+   "slot": "data_analytics",
+   "title": "Data Analytics Part 33: SQL LAG - compare with the previous row #shorts",
+   "tone": "friendly teacher",
+   "hook_format": "question",
+   "video": "2026-12-19_2200_data_analytics-p33-sql-lag.mp4",
+   "spec": "specs/2026-12-19_2200_data_analytics-p33-sql-lag.json",
+   "status": "posted",
+   "youtube_id": "aPY5CqpCXuE",
+   "facebook_id": "1457143156449265",
+   "youtube_first_comment": "Ugx918JJT7L18uyQNQp4AaABAg",
+   "fb_first_comment": "no Zapier action",
+   "posted_at": "2026-12-19T22:00 IST",
+   "duration_s": 43.2,
+   "note": "curriculum data_analytics list ended at Part 33; appended Part 34 'SQL CTEs: cleaner queries with WITH'"
   }
  ],
  "inspiring": {
