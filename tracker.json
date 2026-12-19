@@ -2,7 +2,7 @@
  "_note": "Updated automatically after every post. Edit next_part to jump a series forward/back.",
  "series": {
   "go": {
-   "next_part": 52,
+   "next_part": 53,
    "posted": [
     "Part 1: Hello World and package main",
     "Part 2: Variables: var vs :=",
@@ -54,7 +54,8 @@
     "Part 48: Graceful shutdown with os/signal",
     "Part 49: Reading files with os.ReadFile and bufio",
     "Part 50: Writing files with os.WriteFile and os.Create",
-    "Part 51: Appending to files with os.OpenFile and O_APPEND"
+    "Part 51: Appending to files with os.OpenFile and O_APPEND",
+    "Part 52: Checking if a file exists with os.Stat and errors.Is"
    ]
   },
   "python": {
@@ -138,37 +139,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-11-15",
-   "slot": "data_analytics",
-   "time": "22:00",
-   "title": "Data Analytics Part 9: SQL SELECT and WHERE #shorts",
-   "video": "2026-11-08_2200_data_analytics-p09-sql-select-where.mp4",
-   "spec": "specs/2026-11-08_2200_data_analytics-p09-sql-select-where.json",
-   "duration_s": 40.3,
-   "status": "not posted: Zapier task limit reached (failed at the YouTube channel check, 21:47 IST; not retried per runbook). Reused the already-rendered Part 9 video; next_part left at 9 so the next run can post it as-is.",
-   "youtube": "not posted: Zapier task limit reached",
-   "facebook": "not posted: Zapier task limit reached",
-   "instagram": "skipped",
-   "first_comments": "not posted"
-  },
-  {
-   "date": "2026-11-16",
-   "slot": "morning-qa",
-   "time": "09:00",
-   "title": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
-   "video": "2026-11-16_0900_morning-qa-commaok-4steps-201.mp4",
-   "spec": "specs/2026-11-16_0900_morning-qa-commaok-4steps-201.json",
-   "duration_s": 58.2,
-   "go_part": "Part 19: Checking if a map key exists (comma ok)",
-   "da_part": "Part 1: What is Data Analytics? (the 4 steps)",
-   "interview": "HTTP 200 vs 201: which means created?",
-   "status": "rendered, not posted: Zapier task limit reached at the YouTube channel check (08:38 and again 09:00 IST). No new series parts since Nov 9, so earlier unquizzed parts were used. Video is ready in shorts/ to post as-is.",
-   "youtube": "not posted: Your Zapier account has reached its task limit for the current billing period.",
-   "facebook": "not posted: Your Zapier account has reached its task limit for the current billing period.",
-   "first_comments": "not posted",
-   "fb_first_comment": "no Zapier action"
-  },
   {
    "date": "2026-11-16",
    "slot": "go",
@@ -1616,6 +1586,23 @@
    "fb_first_comment": "no Zapier action",
    "posted_at": "2026-12-19T09:00 IST",
    "duration_s": 47.7
+  },
+  {
+   "date": "2026-12-19",
+   "slot": "go",
+   "title": "Go Part 52: Check if a file exists with os.Stat and errors.Is #shorts",
+   "tone": "Friendly teacher",
+   "hook_format": "question",
+   "video": "2026-12-19_2130_go-p52-file-exists.mp4",
+   "spec": "specs/2026-12-19_2130_go-p52-file-exists.json",
+   "status": "posted",
+   "youtube_id": "XY1ZTJO5fys",
+   "facebook_id": "1678265184075098",
+   "yt_first_comment": "UgySepDSH3fbGJvh8bl4AaABAg",
+   "fb_first_comment": "no Zapier action",
+   "posted_ist": "21:30",
+   "duration_s": 45.1,
+   "note": "curriculum go list ended at Part 52; appended Part 53 'Deleting and renaming files with os.Remove and os.Rename'"
   }
  ],
  "inspiring": {

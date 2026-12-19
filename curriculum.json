@@ -52,7 +52,8 @@
   "Reading files with os.ReadFile and bufio",
   "Writing files with os.WriteFile and os.Create",
   "Appending to files with os.OpenFile and O_APPEND",
-  "Checking if a file exists with os.Stat and errors.Is"
+  "Checking if a file exists with os.Stat and errors.Is",
+  "Deleting and renaming files with os.Remove and os.Rename"
  ],
  "python": [
   "print and f-strings",

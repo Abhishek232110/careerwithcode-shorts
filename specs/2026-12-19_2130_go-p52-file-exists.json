@@ -1,0 +1,26 @@
+{
+ "voice": "am_michael", "speed": 1.0, "theme": "light", "still_scene": 1,
+ "scenes": [
+  {"title": [{"text": "Is the file there?", "box": "red"}, {"text": "Go Part 52", "box": "yellow"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["_, err := os.Stat(\"config.txt\")", "if errors.Is(err,", "    os.ErrNotExist) {", "    fmt.Println(\"not found\")", "} else if err != nil {", "    fmt.Println(\"error:\", err)", "} else {", "    fmt.Println(\"found it\")", "}"], "highlight": [0, 2]},
+   "face": "thinking", "palette": "blue",
+   "say": "Is the file really there? This is Go, Part 52: checking if a file exists. Call os dot Stat, then look at the error."},
+  {"title": [{"text": "Run it twice", "box": "yellow"}, {"text": "before and after"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["$ go run main.go", "not found", "$ touch config.txt", "$ go run main.go"], "highlight": [2], "output": ["found it"]},
+   "face": "happy", "palette": "orange",
+   "say": "First run: not found. Now create the file and run it again. Found it! Same code, two different answers."},
+  {"title": [{"text": "3 answers", "box": "yellow"}, {"text": "from os.Stat"}],
+   "image": {"type": "check", "kind": "steps", "items": ["err is nil: file exists", "ErrNotExist: it is missing", "other error: not sure"]},
+   "face": "happy", "palette": "purple",
+   "say": "Stat gives you three answers. Nil error means it exists. Error not exist means it is missing. Any other error means you can't be sure."},
+  {"title": [{"text": "Common mistake", "box": "red"}, {"text": "err != nil"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["_, err := os.Stat(\"private/a.txt\")", "if err != nil {", "    fmt.Println(\"missing!\")", "    fmt.Println(err)", "}"], "highlight": [1], "output": ["missing!", "stat private/a.txt:", "permission denied"]},
+   "face": "worried", "palette": "blue",
+   "say": "Watch out! Not every error means missing. Here the file is there, but the folder is locked. So check with errors dot Is."},
+  {"title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 52", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check", "items": ["os.Stat asks about a file", "nil error = it exists", "errors.Is + ErrNotExist", "handle other errors too"]},
+   "banner": "Next: Part 53 - delete and rename", "note": "err is nil: exists\nor missing? Pick 1!",
+   "face": "happy", "palette": "orange",
+   "say": "Quick question. If the error is nil, is the file there? Exists or missing? Pick one! Next time, deleting and renaming files. Follow CareerWithCode."}
+ ]
+}

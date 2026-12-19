@@ -1,0 +1,120 @@
+1
+00:00:00,250 --> 00:00:01,709
+Is the file really there?
+
+2
+00:00:01,929 --> 00:00:03,520
+This is Go, Part 52:
+
+3
+00:00:03,520 --> 00:00:05,588
+checking if a file exists.
+
+4
+00:00:05,808 --> 00:00:07,296
+Call os dot Stat, then
+
+5
+00:00:07,296 --> 00:00:08,514
+look at the error.
+
+6
+00:00:09,234 --> 00:00:10,761
+First run: not found.
+
+7
+00:00:10,981 --> 00:00:12,104
+Now create the file
+
+8
+00:00:12,104 --> 00:00:13,108
+and run it again.
+
+9
+00:00:13,328 --> 00:00:14,027
+Found it!
+
+10
+00:00:14,247 --> 00:00:16,179
+Same code, two different answers.
+
+11
+00:00:16,899 --> 00:00:18,480
+Stat gives you three answers.
+
+12
+00:00:18,700 --> 00:00:20,348
+Nil error means it exists.
+
+13
+00:00:20,568 --> 00:00:21,766
+Error not exist means
+
+14
+00:00:21,766 --> 00:00:22,565
+it is missing.
+
+15
+00:00:22,785 --> 00:00:23,967
+Any other error means
+
+16
+00:00:23,967 --> 00:00:24,979
+you can't be sure.
+
+17
+00:00:25,699 --> 00:00:26,582
+Watch out!
+
+18
+00:00:26,802 --> 00:00:28,515
+Not every error means missing.
+
+19
+00:00:28,735 --> 00:00:30,068
+Here the file is there,
+
+20
+00:00:30,068 --> 00:00:31,516
+but the folder is locked.
+
+21
+00:00:31,736 --> 00:00:32,590
+So check with
+
+22
+00:00:32,590 --> 00:00:33,508
+errors dot Is.
+
+23
+00:00:34,228 --> 00:00:35,167
+Quick question.
+
+24
+00:00:35,387 --> 00:00:36,627
+If the error is nil,
+
+25
+00:00:36,627 --> 00:00:37,743
+is the file there?
+
+26
+00:00:37,963 --> 00:00:39,195
+Exists or missing?
+
+27
+00:00:39,415 --> 00:00:40,094
+Pick one!
+
+28
+00:00:40,314 --> 00:00:41,628
+Next time, deleting
+
+29
+00:00:41,628 --> 00:00:42,942
+and renaming files.
+
+30
+00:00:43,162 --> 00:00:44,665
+Follow CareerWithCode.
+
