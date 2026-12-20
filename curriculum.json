@@ -53,7 +53,8 @@
   "Writing files with os.WriteFile and os.Create",
   "Appending to files with os.OpenFile and O_APPEND",
   "Checking if a file exists with os.Stat and errors.Is",
-  "Deleting and renaming files with os.Remove and os.Rename"
+  "Deleting and renaming files with os.Remove and os.Rename",
+  "Creating folders with os.Mkdir and os.MkdirAll"
  ],
  "python": [
   "print and f-strings",

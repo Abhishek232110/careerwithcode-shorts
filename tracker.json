@@ -2,7 +2,7 @@
  "_note": "Updated automatically after every post. Edit next_part to jump a series forward/back.",
  "series": {
   "go": {
-   "next_part": 53,
+   "next_part": 54,
    "posted": [
     "Part 1: Hello World and package main",
     "Part 2: Variables: var vs :=",
@@ -55,7 +55,8 @@
     "Part 49: Reading files with os.ReadFile and bufio",
     "Part 50: Writing files with os.WriteFile and os.Create",
     "Part 51: Appending to files with os.OpenFile and O_APPEND",
-    "Part 52: Checking if a file exists with os.Stat and errors.Is"
+    "Part 52: Checking if a file exists with os.Stat and errors.Is",
+    "Part 53: Deleting and renaming files with os.Remove and os.Rename"
    ]
   },
   "python": {
@@ -140,37 +141,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-11-16",
-   "slot": "data_analytics",
-   "time": "22:00",
-   "title": "Data Analytics Part 9: SQL SELECT and WHERE #shorts",
-   "video": "2026-11-08_2200_data_analytics-p09-sql-select-where.mp4",
-   "spec": "specs/2026-11-08_2200_data_analytics-p09-sql-select-where.json",
-   "duration_s": 40.3,
-   "status": "not posted: Zapier task limit reached (failed at the YouTube channel check, 21:49 IST; not retried per runbook). Reused the already-rendered Part 9 video; next_part left at 9 so the next run can post it as-is.",
-   "youtube": "not posted: Zapier task limit reached",
-   "facebook": "not posted: Zapier task limit reached",
-   "instagram": "skipped",
-   "first_comments": "not posted"
-  },
-  {
-   "date": "2026-11-17",
-   "slot": "morning-qa",
-   "time": "09:00",
-   "title": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
-   "video": "2026-11-17_0900_morning-qa-map-delete-pivot-count-orderby.mp4",
-   "spec": "specs/2026-11-17_0900_morning-qa-map-delete-pivot-count-orderby.json",
-   "duration_s": 55.4,
-   "go_part": "Part 18: Maps: create, read, delete",
-   "da_part": "Part 7: Pivot tables in 60 seconds (re-quizzed with a new question: count vs sum; every posted DA part was already quizzed)",
-   "interview": "ORDER BY default: ASC or DESC?",
-   "status": "rendered, not posted: Zapier task limit reached at the YouTube channel check (08:37 and 09:00 IST). No new series parts since Nov 9. Video is ready in shorts/ to post as-is.",
-   "youtube": "not posted: Your Zapier account has reached its task limit for the current billing period.",
-   "facebook": "not posted: Your Zapier account has reached its task limit for the current billing period.",
-   "first_comments": "not posted",
-   "fb_first_comment": "no Zapier action"
-  },
   {
    "date": "2026-11-17",
    "slot": "go",
@@ -1622,6 +1592,23 @@
    "fb_first_comment": "no Zapier action",
    "posted_at": "2026-12-20T09:00 IST",
    "duration_s": 42.3
+  },
+  {
+   "date": "2026-12-20",
+   "slot": "go",
+   "title": "Go Part 53: Delete and rename files with os.Remove and os.Rename #shorts",
+   "tone": "Friendly teacher",
+   "hook_format": "bold-claim",
+   "video": "2026-12-20_2130_go-p53-delete-rename.mp4",
+   "spec": "specs/2026-12-20_2130_go-p53-delete-rename.json",
+   "status": "posted",
+   "youtube_id": "YSVUL3tE3YI",
+   "facebook_id": "1732618804919811",
+   "yt_first_comment": "Ugwq9k3dtAgQnQ1htPF4AaABAg",
+   "fb_first_comment": "no Zapier action",
+   "posted_ist": "21:30",
+   "duration_s": 48.8,
+   "note": "curriculum go list ended at Part 53; appended Part 54 'Creating folders with os.Mkdir and os.MkdirAll'"
   }
  ],
  "inspiring": {

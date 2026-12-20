@@ -1,0 +1,171 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 1,
+ "scenes": [
+  {
+   "title": [
+    {
+     "text": "No undo button!",
+     "box": "red"
+    },
+    {
+     "text": "Go Part 53",
+     "box": "yellow"
+    }
+   ],
+   "image": {
+    "type": "code",
+    "file": "main.go",
+    "lines": [
+     "// give it a new name",
+     "err := os.Rename(",
+     "    \"draft.txt\", \"final.txt\")",
+     "fmt.Println(\"rename:\", err)",
+     "",
+     "// delete it",
+     "err = os.Remove(\"final.txt\")",
+     "fmt.Println(\"remove:\", err)"
+    ],
+    "highlight": [
+     1,
+     6
+    ],
+    "output": [
+     "rename: <nil>",
+     "remove: <nil>"
+    ]
+   },
+   "face": "worried",
+   "palette": "purple",
+   "say": "Deleting in Go has no undo button! This is Go, Part 53: renaming and deleting files. Rename takes the old name, then the new name. Remove deletes the file."
+  },
+  {
+   "title": [
+    {
+     "text": "Delete it twice",
+     "box": "yellow"
+    },
+    {
+     "text": "you get an error"
+    }
+   ],
+   "image": {
+    "type": "code",
+    "file": "main.go",
+    "lines": [
+     "// final.txt is already gone",
+     "err = os.Remove(\"final.txt\")",
+     "fmt.Println(err)"
+    ],
+    "highlight": [
+     1
+    ],
+    "output": [
+     "remove final.txt: no such",
+     "file or directory"
+    ]
+   },
+   "face": "thinking",
+   "palette": "blue",
+   "say": "Nil means it worked. But remove the same file again, and you get an error: no such file. So always check the error."
+  },
+  {
+   "title": [
+    {
+     "text": "Rename trap",
+     "box": "red"
+    },
+    {
+     "text": "it overwrites"
+    }
+   ],
+   "image": {
+    "type": "code",
+    "file": "main.go",
+    "lines": [
+     "// report.txt already exists",
+     "err := os.Rename(",
+     "    \"new.txt\", \"report.txt\")",
+     "fmt.Println(err)",
+     "",
+     "data, _ := os.ReadFile(",
+     "    \"report.txt\")",
+     "fmt.Println(string(data))"
+    ],
+    "highlight": [
+     2
+    ],
+    "output": [
+     "<nil>",
+     "new report"
+    ]
+   },
+   "face": "worried",
+   "palette": "orange",
+   "say": "Here is a trap. If the new name is already taken, rename replaces that file. No warning, no error. The old report is lost."
+  },
+  {
+   "title": [
+    {
+     "text": "Full folder?",
+     "box": "yellow"
+    },
+    {
+     "text": "use RemoveAll"
+    }
+   ],
+   "image": {
+    "type": "code",
+    "file": "main.go",
+    "lines": [
+     "// logs has a file inside",
+     "err := os.Remove(\"logs\")",
+     "fmt.Println(err)",
+     "",
+     "err = os.RemoveAll(\"logs\")",
+     "fmt.Println(err)"
+    ],
+    "highlight": [
+     1,
+     4
+    ],
+    "output": [
+     "remove logs: directory not empty",
+     "<nil>"
+    ]
+   },
+   "face": "happy",
+   "palette": "purple",
+   "say": "And folders? Remove refuses a folder with files inside. Remove All deletes the folder and everything in it. Use it with care."
+  },
+  {
+   "title": [
+    {
+     "text": "Recap",
+     "box": "yellow"
+    },
+    {
+     "text": "Part 53",
+     "color": "yellow"
+    }
+   ],
+   "image": {
+    "type": "check",
+    "kind": "check",
+    "items": [
+     "Rename: old name, new name",
+     "Rename can overwrite a file",
+     "Remove: file or empty folder",
+     "RemoveAll: folder + contents"
+    ]
+   },
+   "banner": "Next: Part 54 - creating folders",
+   "note": "Full folder: Remove\nor RemoveAll? Pick 1!",
+   "face": "happy",
+   "palette": "blue",
+   "say": "Quick question. Which one deletes a full folder? Remove, or Remove All? Pick one! Next time, creating folders. Follow CareerWithCode."
+  }
+ ]
+}
