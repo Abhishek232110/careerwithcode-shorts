@@ -1,0 +1,42 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 3,
+ "scenes": [
+  {
+   "title": [{"text": "Stop nesting SQL", "box": "red"}, {"text": "Data Analytics 34", "box": "yellow"}],
+   "image": {"type": "code", "file": "nested.sql", "lines": ["SELECT * FROM (", "  SELECT name,", "    SUM(amount) AS total", "  FROM orders", "  GROUP BY name", ") AS t", "WHERE total > 500;"], "highlight": [0, 5]},
+   "face": "worried", "palette": "purple",
+   "say": "Stop nesting your SQL queries! This is Data Analytics, Part 34: SQL CTEs. A query inside a query is hard to read."
+  },
+  {
+   "title": [{"text": "The question", "box": "yellow"}, {"text": "who spent > 500?"}],
+   "image": {"type": "table", "file": "orders", "cols": ["name", "amount"], "rows": [["Asha", "300"], ["Ravi", "200"], ["Asha", "400"], ["Meena", "600"], ["Ravi", "100"]]},
+   "face": "thinking", "palette": "blue",
+   "say": "Here are five orders. We want customers who spent more than five hundred in total."
+  },
+  {
+   "title": [{"text": "Step 1: WITH", "box": "yellow"}, {"text": "name your result"}],
+   "image": {"type": "code", "file": "step1.sql", "lines": ["WITH totals AS (", "  SELECT name,", "    SUM(amount) AS total", "  FROM orders", "  GROUP BY name", ")", "SELECT * FROM totals;"], "highlight": [0],
+     "output": ["Asha | 700", "Meena | 600", "Ravi | 300"]},
+   "face": "happy", "palette": "orange",
+   "say": "Start with the word with, and give the result a name: totals. Inside, add up the amount for each customer."
+  },
+  {
+   "title": [{"text": "Step 2: use it", "box": "yellow"}, {"text": "like a table"}],
+   "image": {"type": "code", "file": "step2.sql", "lines": ["WITH totals AS (", "  SELECT name,", "    SUM(amount) AS total", "  FROM orders", "  GROUP BY name", ")", "SELECT * FROM totals", "WHERE total > 500;"], "highlight": [6, 7],
+     "output": ["Asha | 700", "Meena | 600"]},
+   "face": "happy", "palette": "purple",
+   "say": "Now use totals like a normal table, and keep only totals above five hundred. Asha and Meena! You read it top to bottom."
+  },
+  {
+   "title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 34", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check", "items": ["WITH names a result", "Use it like a table", "Lives for one query only", "Easier to read and fix"]},
+   "banner": "Next: Part 35 - SQL CASE WHEN",
+   "note": "Nested or WITH?\nPick 1!",
+   "face": "happy", "palette": "blue",
+   "say": "A CTE lives only for that one query. So, nested or with? Pick one in the comments! Follow CareerWithCode for Part 35."
+  }
+ ]
+}
