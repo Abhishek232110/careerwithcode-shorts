@@ -1,0 +1,65 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 1,
+ "title_yt": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+ "scenes": [
+  {
+   "title": [{"text": "3 questions", "box": "red"}, {"text": "Get all 3?"}, {"text": "Morning Quiz", "box": "yellow"}],
+   "image": {"type": "check", "kind": "steps", "items": ["Go: does the file exist?", "Data: SQL LAG", "Interview: Go errors"]},
+   "face": "happy", "palette": "orange",
+   "say": "Three questions. Can you get all three? Morning quiz!"
+  },
+  {
+   "title": [{"text": "Q1 Go", "box": "yellow"}, {"text": "what prints?"}],
+   "image": {"type": "code", "file": "main.go", "lines": [
+     "// notes.txt does not exist",
+     "_, err := os.Stat(\"notes.txt\")",
+     "fmt.Println(err == nil)",
+     "fmt.Println(errors.Is(err,",
+     "    os.ErrNotExist))"],
+    "highlight": [2, 3], "output": ["???", "???"]},
+   "face": "thinking", "palette": "blue",
+   "say": "Question one. The file is missing. What do these two lines print? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 1", "box": "yellow"}, {"text": "false, true"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["$ go run main.go"], "output": ["false", "true"]},
+   "face": "happy", "palette": "purple",
+   "say": "False, then true! The error is not nil, and it is ErrNotExist."
+  },
+  {
+   "title": [{"text": "Q2 Data", "box": "yellow"}, {"text": "Jan prev = ?"}],
+   "image": {"type": "code", "file": "lag.sql", "lines": [
+     "-- Jan 100, Feb 150, Mar 120",
+     "SELECT month, sales,",
+     "  LAG(sales) OVER (",
+     "    ORDER BY id) AS prev",
+     "FROM sales;"],
+    "highlight": [2], "output": ["Jan | 100 | ?"]},
+   "face": "thinking", "palette": "orange",
+   "say": "Question two. What does lag give for January, the first row? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 2", "box": "yellow"}, {"text": "NULL"}],
+   "image": {"type": "code", "file": "result", "lines": ["Jan | 100 | NULL", "Feb | 150 | 100", "Mar | 120 | 150"], "highlight": [0], "output": ["no row before January"]},
+   "face": "happy", "palette": "blue",
+   "say": "Null! There is no row before January."
+  },
+  {
+   "title": [{"text": "Q3 Interview", "box": "red"}, {"text": "try / catch?"}],
+   "image": {"type": "check", "kind": "steps", "items": ["Java has try / catch", "Python has try / except", "Does Go have try / catch?", "Yes or no?"]},
+   "face": "thinking", "palette": "purple",
+   "say": "Interview question. Does Go have try and catch? Yes or no? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 3", "box": "yellow"}, {"text": "No!"}],
+   "image": {"type": "check", "kind": "check", "items": ["Q1: false, then true", "Q2: LAG gives NULL", "Q3: no try/catch in Go", "Go returns errors as values"]},
+   "banner": "Follow CareerWithCode",
+   "note": "How many?\n1, 2 or 3?",
+   "face": "happy", "palette": "orange",
+   "say": "No! Go returns errors as values, and you check if err is not nil. How many did you get? One, two or three? Follow CareerWithCode!"
+  }
+ ]
+}

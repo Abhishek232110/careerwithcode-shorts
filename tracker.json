@@ -1608,6 +1608,20 @@
    "posted_at": "2026-12-19T22:00 IST",
    "duration_s": 43.2,
    "note": "curriculum data_analytics list ended at Part 33; appended Part 34 'SQL CTEs: cleaner queries with WITH'"
+  },
+  {
+   "date": "2026-12-20",
+   "slot": "morning-qa",
+   "title": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+   "video": "2026-12-20_0900_morning-qa-stat-lag-trycatch.mp4",
+   "spec": "specs/2026-12-20_0900_morning-qa-stat-lag-trycatch.json",
+   "status": "posted",
+   "youtube_id": "Xh8LfFCnfKs",
+   "facebook_id": "4745382002417258",
+   "youtube_first_comment": "Ugy2j1XMgFLbqHV-eyt4AaABAg",
+   "fb_first_comment": "no Zapier action",
+   "posted_at": "2026-12-20T09:00 IST",
+   "duration_s": 42.3
   }
  ],
  "inspiring": {
@@ -1910,6 +1924,13 @@
     "da_part": "Part 32: Running totals with SUM() OVER",
     "interview": "Can Excel VLOOKUP return a value from a column to the left: yes or no?",
     "status": "posted YouTube + Facebook 09:00 IST"
+   },
+   {
+    "date": "2026-12-20",
+    "go_part": "Part 52: Checking if a file exists with os.Stat and errors.Is",
+    "da_part": "Part 33: SQL LAG: compare with the previous row",
+    "interview": "Does Go have try/catch: yes or no?",
+    "status": "posted YouTube + Facebook 09:00 IST"
    }
   ],
   "interview_asked": [
@@ -1954,7 +1975,8 @@
    "HTTP 429: rate limited or server error?",
    "SQL RANK vs ROW_NUMBER: which gives ties the same number?",
    "Does a Go switch fall through to the next case: yes or no?",
-   "Can Excel VLOOKUP return a value from a column to the left: yes or no?"
+   "Can Excel VLOOKUP return a value from a column to the left: yes or no?",
+   "Does Go have try/catch: yes or no?"
   ]
  }
 }
