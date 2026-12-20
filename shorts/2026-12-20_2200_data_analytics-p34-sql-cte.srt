@@ -1,0 +1,100 @@
+1
+00:00:00,250 --> 00:00:02,397
+Stop nesting your SQL queries!
+
+2
+00:00:02,617 --> 00:00:04,839
+This is Data Analytics,
+
+3
+00:00:04,839 --> 00:00:06,578
+Part 34: SQL CTEs.
+
+4
+00:00:06,798 --> 00:00:08,369
+A query inside a query
+
+5
+00:00:08,369 --> 00:00:09,511
+is hard to read.
+
+6
+00:00:10,231 --> 00:00:11,541
+Here are five orders.
+
+7
+00:00:11,761 --> 00:00:13,072
+We want customers who
+
+8
+00:00:13,072 --> 00:00:14,321
+spent more than five
+
+9
+00:00:14,321 --> 00:00:15,383
+hundred in total.
+
+10
+00:00:16,103 --> 00:00:17,255
+Start with the word
+
+11
+00:00:17,255 --> 00:00:18,347
+with, and give the
+
+12
+00:00:18,347 --> 00:00:19,681
+result a name: totals.
+
+13
+00:00:19,901 --> 00:00:20,953
+Inside, add up the
+
+14
+00:00:20,953 --> 00:00:22,415
+amount for each customer.
+
+15
+00:00:23,135 --> 00:00:24,614
+Now use totals like a
+
+16
+00:00:24,614 --> 00:00:26,516
+normal table, and keep only
+
+17
+00:00:26,516 --> 00:00:28,348
+totals above five hundred.
+
+18
+00:00:28,568 --> 00:00:29,529
+Asha and Meena!
+
+19
+00:00:29,749 --> 00:00:30,402
+You read it
+
+20
+00:00:30,402 --> 00:00:31,234
+top to bottom.
+
+21
+00:00:31,954 --> 00:00:33,240
+A CTE lives only
+
+22
+00:00:33,240 --> 00:00:34,768
+for that one query.
+
+23
+00:00:34,988 --> 00:00:36,288
+So, nested or with?
+
+24
+00:00:36,508 --> 00:00:37,887
+Pick one in the comments!
+
+25
+00:00:38,107 --> 00:00:40,701
+Follow CareerWithCode for Part 35.
+
