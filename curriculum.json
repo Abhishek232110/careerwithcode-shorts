@@ -54,7 +54,8 @@
   "Appending to files with os.OpenFile and O_APPEND",
   "Checking if a file exists with os.Stat and errors.Is",
   "Deleting and renaming files with os.Remove and os.Rename",
-  "Creating folders with os.Mkdir and os.MkdirAll"
+  "Creating folders with os.Mkdir and os.MkdirAll",
+  "Listing files in a folder with os.ReadDir"
  ],
  "python": [
   "print and f-strings",

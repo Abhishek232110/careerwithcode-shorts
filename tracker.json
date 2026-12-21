@@ -2,7 +2,7 @@
  "_note": "Updated automatically after every post. Edit next_part to jump a series forward/back.",
  "series": {
   "go": {
-   "next_part": 54,
+   "next_part": 55,
    "posted": [
     "Part 1: Hello World and package main",
     "Part 2: Variables: var vs :=",
@@ -56,7 +56,8 @@
     "Part 50: Writing files with os.WriteFile and os.Create",
     "Part 51: Appending to files with os.OpenFile and O_APPEND",
     "Part 52: Checking if a file exists with os.Stat and errors.Is",
-    "Part 53: Deleting and renaming files with os.Remove and os.Rename"
+    "Part 53: Deleting and renaming files with os.Remove and os.Rename",
+    "Part 54: Creating folders with os.Mkdir and os.MkdirAll"
    ]
   },
   "python": {
@@ -142,23 +143,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-11-18",
-   "slot": "morning-qa",
-   "time": "09:00",
-   "title": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
-   "video": "2026-11-18_0900_morning-qa-slice-share-average-500.mp4",
-   "spec": "specs/2026-11-18_0900_morning-qa-slice-share-average-500.json",
-   "duration_s": 49.8,
-   "go_part": "Part 17: Slicing a slice",
-   "da_part": "Part 5: Spreadsheet basics (AVERAGE skips blanks)",
-   "interview": "HTTP 404 vs 500: which means the server broke?",
-   "status": "rendered, not posted: Zapier task limit reached at the YouTube channel check (08:38 and 08:42 IST). No new series parts since Nov 9. Video is ready in shorts/ to post as-is.",
-   "youtube": "not posted: Your Zapier account has reached its task limit for the current billing period.",
-   "facebook": "not posted: Your Zapier account has reached its task limit for the current billing period.",
-   "first_comments": "not posted",
-   "fb_first_comment": "no Zapier action"
-  },
   {
    "date": "2026-11-18",
    "slot": "go",
@@ -1614,6 +1598,23 @@
    "fb_first_comment": "no Zapier action",
    "posted_ist": "09:00",
    "duration_s": 46.6
+  },
+  {
+   "date": "2026-12-21",
+   "slot": "go",
+   "title": "Go Part 54: Create folders with os.Mkdir and os.MkdirAll #shorts",
+   "tone": "Friendly teacher",
+   "hook_format": "common-mistake",
+   "video": "2026-12-21_2130_go-p54-create-folders.mp4",
+   "spec": "specs/2026-12-21_2130_go-p54-create-folders.json",
+   "status": "posted",
+   "youtube_id": "_nq_5xGzQgk",
+   "facebook_id": "1225929053626307",
+   "yt_first_comment": "UgytAVLueynsrearajx4AaABAg",
+   "fb_first_comment": "no Zapier action",
+   "posted_ist": "21:30",
+   "duration_s": 49.0,
+   "note": "curriculum go list ended at Part 54; appended Part 55 'Listing files in a folder with os.ReadDir'"
   }
  ],
  "inspiring": {

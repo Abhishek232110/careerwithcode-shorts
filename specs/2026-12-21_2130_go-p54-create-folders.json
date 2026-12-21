@@ -1,0 +1,26 @@
+{
+ "voice": "am_michael", "speed": 1.0, "theme": "light", "still_scene": 1,
+ "scenes": [
+  {"title": [{"text": "Why does it fail?", "box": "red"}, {"text": "Go Part 54", "box": "yellow"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["// app folder is not there yet", "err := os.Mkdir(", "    \"app/logs\", 0755)", "fmt.Println(err)"], "highlight": [1, 2], "output": ["mkdir app/logs: no such", "file or directory"]},
+   "face": "worried", "palette": "orange",
+   "say": "Why does this simple folder code fail? This is Go, Part 54: creating folders. We ask for logs inside app. But app does not exist yet."},
+  {"title": [{"text": "The easy fix", "box": "yellow"}, {"text": "os.MkdirAll"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["// makes app AND logs", "err := os.MkdirAll(", "    \"app/logs\", 0755)", "fmt.Println(err)"], "highlight": [1], "output": ["<nil>"]},
+   "face": "happy", "palette": "blue",
+   "say": "Mkdir makes only one folder. Mkdir All makes every missing folder in the path. The error is nil, so it worked."},
+  {"title": [{"text": "Run it again", "box": "yellow"}, {"text": "who complains?"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["// app/logs already exists", "err := os.Mkdir(", "    \"app/logs\", 0755)", "fmt.Println(err)", "", "err = os.MkdirAll(", "    \"app/logs\", 0755)", "fmt.Println(err)"], "highlight": [1, 5], "output": ["mkdir app/logs: file exists", "<nil>"]},
+   "face": "thinking", "palette": "purple",
+   "say": "Now the folder is already there. Mkdir gives an error: file exists. Mkdir All stays calm and returns nil. Safe to run again and again."},
+  {"title": [{"text": "What is 0755?", "box": "yellow"}, {"text": "who can do what"}],
+   "image": {"type": "table", "file": "0755", "cols": ["Digit", "Who", "Can do"], "rows": [["7", "you", "full access"], ["5", "your group", "read, open"], ["5", "others", "read, open"]]},
+   "face": "happy", "palette": "blue",
+   "say": "And that number, seven five five? It is the permission. You can do everything. Others can only read and open the folder."},
+  {"title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 54", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check", "items": ["Mkdir: one new folder", "MkdirAll: the full path", "MkdirAll is safe to repeat", "0755: usual permission"]},
+   "banner": "Next: Part 55 - list a folder", "note": "For a/b/c: Mkdir or\nMkdirAll? Pick 1!",
+   "face": "happy", "palette": "orange",
+   "say": "Quick question. You need three folders, one inside the other. Mkdir, or Mkdir All? Pick one! Next time, listing the files in a folder. Follow CareerWithCode."}
+ ]
+}
