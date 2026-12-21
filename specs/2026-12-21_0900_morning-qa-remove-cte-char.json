@@ -1,0 +1,65 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 1,
+ "title_yt": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+ "scenes": [
+  {
+   "title": [{"text": "3 questions", "box": "red"}, {"text": "Get all 3?"}, {"text": "Morning Quiz", "box": "yellow"}],
+   "image": {"type": "check", "kind": "steps", "items": ["Go: delete a folder", "Data: SQL CTE", "Interview: CHAR vs VARCHAR"]},
+   "face": "happy", "palette": "blue",
+   "say": "Three questions. Can you get all three? Morning quiz!"
+  },
+  {
+   "title": [{"text": "Q1 Go", "box": "yellow"}, {"text": "what prints?"}],
+   "image": {"type": "code", "file": "main.go", "lines": [
+     "// logs has a file inside",
+     "err := os.Remove(\"logs\")",
+     "fmt.Println(err == nil)"],
+    "highlight": [1, 2], "output": ["???"]},
+   "face": "thinking", "palette": "orange",
+   "say": "Question one. The logs folder has a file inside. Does remove work? What prints? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 1", "box": "yellow"}, {"text": "false"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["$ go run main.go"], "output": ["false"]},
+   "face": "happy", "palette": "purple",
+   "say": "False! Remove only deletes a file or an empty folder. Use remove all."
+  },
+  {
+   "title": [{"text": "Q2 Data", "box": "yellow"}, {"text": "how many?"}],
+   "image": {"type": "code", "file": "cte.sql", "lines": [
+     "-- Asha 700, Meena 600, Ravi 300",
+     "WITH totals AS (",
+     "  SELECT name, SUM(amount)",
+     "    AS total FROM orders",
+     "  GROUP BY name)",
+     "SELECT COUNT(*) FROM totals",
+     "WHERE total > 500;"],
+    "highlight": [5, 6], "output": ["?"]},
+   "face": "thinking", "palette": "blue",
+   "say": "Question two. This query counts totals above five hundred. What number comes out? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 2", "box": "yellow"}, {"text": "2"}],
+   "image": {"type": "code", "file": "result", "lines": ["Asha  | 700  yes", "Meena | 600  yes", "Ravi  | 300  no"], "highlight": [0, 1], "output": ["COUNT(*) = 2"]},
+   "face": "happy", "palette": "orange",
+   "say": "Two! Asha and Meena are above five hundred."
+  },
+  {
+   "title": [{"text": "Q3 Interview", "box": "red"}, {"text": "fixed length?"}],
+   "image": {"type": "check", "kind": "steps", "items": ["CHAR(10)", "VARCHAR(10)", "Which one is fixed length?"]},
+   "face": "thinking", "palette": "purple",
+   "say": "Interview question. Char or varchar. Which one is fixed length? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 3", "box": "yellow"}, {"text": "CHAR"}],
+   "image": {"type": "check", "kind": "check", "items": ["Q1: false, use RemoveAll", "Q2: the count is 2", "Q3: CHAR is fixed length", "VARCHAR fits the text"]},
+   "banner": "Follow CareerWithCode",
+   "note": "How many?\n1, 2 or 3?",
+   "face": "happy", "palette": "blue",
+   "say": "Char! It pads short text with spaces. Varchar only uses what it needs. How many did you get? One, two or three? Follow CareerWithCode!"
+  }
+ ]
+}
