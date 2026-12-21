@@ -183,6 +183,7 @@
   "Running totals with SUM() OVER",
   "SQL LAG: compare with the previous row",
   "SQL CTEs: cleaner queries with WITH",
-  "SQL CASE WHEN: turn numbers into labels"
+  "SQL CASE WHEN: turn numbers into labels",
+  "SQL COALESCE: replace NULL with a default value"
  ]
 }

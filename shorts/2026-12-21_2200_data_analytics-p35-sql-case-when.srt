@@ -1,0 +1,116 @@
+1
+00:00:00,250 --> 00:00:01,206
+Can SQL turn
+
+2
+00:00:01,206 --> 00:00:02,800
+numbers into labels?
+
+3
+00:00:03,020 --> 00:00:03,632
+Yes!
+
+4
+00:00:03,852 --> 00:00:06,368
+This is Data Analytics, Part
+
+5
+00:00:06,368 --> 00:00:07,986
+35: SQL case when.
+
+6
+00:00:08,206 --> 00:00:09,381
+We have scores, and
+
+7
+00:00:09,381 --> 00:00:10,309
+we want grades.
+
+8
+00:00:11,029 --> 00:00:12,489
+First, write your rules
+
+9
+00:00:12,489 --> 00:00:13,442
+in plain words.
+
+10
+00:00:13,662 --> 00:00:15,175
+Ninety or more is top.
+
+11
+00:00:15,395 --> 00:00:16,960
+Fifty or more is pass.
+
+12
+00:00:17,180 --> 00:00:18,753
+Anything else is retry.
+
+13
+00:00:19,473 --> 00:00:20,753
+Now write each rule as
+
+14
+00:00:20,753 --> 00:00:21,801
+a when and a then.
+
+15
+00:00:22,021 --> 00:00:23,734
+Else catches everyone left,
+
+16
+00:00:23,734 --> 00:00:24,876
+and end closes it.
+
+17
+00:00:25,096 --> 00:00:26,657
+Every row gets a grade!
+
+18
+00:00:27,377 --> 00:00:28,041
+Careful!
+
+19
+00:00:28,261 --> 00:00:29,972
+Put the fifty rule first,
+
+20
+00:00:29,972 --> 00:00:31,614
+and Asha with ninety two
+
+21
+00:00:31,614 --> 00:00:32,777
+only gets a pass.
+
+22
+00:00:32,997 --> 00:00:34,426
+SQL stops at the first
+
+23
+00:00:34,426 --> 00:00:35,595
+rule that is true.
+
+24
+00:00:36,315 --> 00:00:36,911
+So put the
+
+25
+00:00:36,911 --> 00:00:38,163
+strictest rule first.
+
+26
+00:00:38,383 --> 00:00:40,040
+Quick quiz: which true rule
+
+27
+00:00:40,040 --> 00:00:41,267
+wins, first or last?
+
+28
+00:00:41,487 --> 00:00:42,167
+Pick one!
+
+29
+00:00:42,387 --> 00:00:45,014
+Follow CareerWithCode for Part 36.
+

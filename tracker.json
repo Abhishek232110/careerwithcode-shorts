@@ -69,7 +69,7 @@
    ]
   },
   "data_analytics": {
-   "next_part": 35,
+   "next_part": 36,
    "posted": [
     "Part 1: What is Data Analytics? (the 4 steps)",
     "Part 2: Types of data: numbers, text, dates, categories",
@@ -104,7 +104,8 @@
     "Part 31: SQL window functions: RANK and ROW_NUMBER",
     "Part 32: Running totals with SUM() OVER",
     "Part 33: SQL LAG: compare with the previous row",
-    "Part 34: SQL CTEs: cleaner queries with WITH"
+    "Part 34: SQL CTEs: cleaner queries with WITH",
+    "Part 35: SQL CASE WHEN: turn numbers into labels"
    ]
   }
  },
@@ -143,19 +144,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-11-18",
-   "slot": "go",
-   "time": "21:30",
-   "title": "Go Part 28: Errors as values #shorts",
-   "video": "2026-11-09_2130_go-p28-errors-as-values.mp4",
-   "spec": "specs/2026-11-09_2130_go-p28-errors-as-values.json",
-   "status": "not posted: Zapier task limit reached (failed at the YouTube channel check, 21:17 IST; not retried per runbook). Part 28 video is ready (44 s); next_part left at 28 so the next run can post it as-is.",
-   "youtube": "not posted: Zapier task limit reached",
-   "facebook": "not posted: Zapier task limit reached",
-   "instagram": "skipped",
-   "first_comments": "not posted"
-  },
   {
    "date": "2026-11-18",
    "slot": "data_analytics",
@@ -1615,6 +1603,23 @@
    "posted_ist": "21:30",
    "duration_s": 49.0,
    "note": "curriculum go list ended at Part 54; appended Part 55 'Listing files in a folder with os.ReadDir'"
+  },
+  {
+   "date": "2026-12-21",
+   "slot": "data_analytics",
+   "title": "Data Analytics Part 35: SQL CASE WHEN - turn numbers into labels #shorts",
+   "tone": "friendly teacher",
+   "hook_format": "question",
+   "video": "2026-12-21_2200_data_analytics-p35-sql-case-when.mp4",
+   "spec": "specs/2026-12-21_2200_data_analytics-p35-sql-case-when.json",
+   "status": "posted",
+   "youtube_id": "mu8XjgZKkSo",
+   "facebook_id": "1815711357222477",
+   "youtube_first_comment": "Ugzt4wMEZbZkNngexbh4AaABAg",
+   "fb_first_comment": "no Zapier action",
+   "posted_at": "2026-12-21T22:00 IST",
+   "duration_s": 45.5,
+   "note": "curriculum data_analytics list ended at Part 35; appended Part 36 'SQL COALESCE: replace NULL with a default value'"
   }
  ],
  "inspiring": {

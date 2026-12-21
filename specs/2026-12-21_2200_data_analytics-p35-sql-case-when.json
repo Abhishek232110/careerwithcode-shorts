@@ -1,0 +1,42 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 2,
+ "scenes": [
+  {
+   "title": [{"text": "SQL writes labels?", "box": "red"}, {"text": "Data Analytics 35", "box": "yellow"}],
+   "image": {"type": "table", "file": "marks", "cols": ["name", "score", "grade"], "rows": [["Asha", "92", "?"], ["Ravi", "65", "?"], ["Meena", "40", "?"], ["John", "90", "?"]]},
+   "face": "thinking", "palette": "blue",
+   "say": "Can SQL turn numbers into labels? Yes! This is Data Analytics, Part 35: SQL case when. We have scores, and we want grades."
+  },
+  {
+   "title": [{"text": "The rules", "box": "yellow"}, {"text": "top to bottom"}],
+   "image": {"type": "flow", "steps": [["Top", "score 90 or more"], ["Pass", "score 50 or more"], ["Retry", "anything else"]]},
+   "face": "happy", "palette": "orange",
+   "say": "First, write your rules in plain words. Ninety or more is top. Fifty or more is pass. Anything else is retry."
+  },
+  {
+   "title": [{"text": "CASE WHEN", "box": "yellow"}, {"text": "if this, then that"}],
+   "image": {"type": "code", "file": "grades.sql", "lines": ["SELECT name,", "CASE", "  WHEN score >= 90 THEN 'Top'", "  WHEN score >= 50 THEN 'Pass'", "  ELSE 'Retry'", "END AS grade", "FROM marks;"], "highlight": [2, 3, 4],
+     "output": ["Asha | Top", "Ravi | Pass", "Meena | Retry", "John | Top"]},
+   "face": "happy", "palette": "purple",
+   "say": "Now write each rule as a when and a then. Else catches everyone left, and end closes it. Every row gets a grade!"
+  },
+  {
+   "title": [{"text": "Wrong order!", "box": "red"}, {"text": "where is Top?"}],
+   "image": {"type": "code", "file": "oops.sql", "lines": ["SELECT name,", "CASE", "  WHEN score >= 50 THEN 'Pass'", "  WHEN score >= 90 THEN 'Top'", "  ELSE 'Retry'", "END AS grade", "FROM marks;"], "highlight": [2],
+     "output": ["Asha | Pass", "Ravi | Pass", "Meena | Retry", "John | Pass"]},
+   "face": "worried", "palette": "blue",
+   "say": "Careful! Put the fifty rule first, and Asha with ninety two only gets a pass. SQL stops at the first rule that is true."
+  },
+  {
+   "title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 35", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check", "items": ["WHEN rule THEN label", "ELSE catches the rest", "END closes the CASE", "Strictest rule goes first"]},
+   "banner": "Next: Part 36 - SQL COALESCE",
+   "note": "First or last?\nPick 1!",
+   "face": "happy", "palette": "orange",
+   "say": "So put the strictest rule first. Quick quiz: which true rule wins, first or last? Pick one! Follow CareerWithCode for Part 36."
+  }
+ ]
+}
