@@ -1,0 +1,100 @@
+1
+00:00:00,250 --> 00:00:01,069
+NULL plus five
+
+2
+00:00:01,069 --> 00:00:01,889
+is still NULL!
+
+3
+00:00:02,109 --> 00:00:04,140
+This is Data Analytics,
+
+4
+00:00:04,140 --> 00:00:06,082
+Part 36: SQL coalesce.
+
+5
+00:00:06,302 --> 00:00:07,458
+Look, Ravi and John
+
+6
+00:00:07,458 --> 00:00:08,491
+have empty cells.
+
+7
+00:00:09,211 --> 00:00:10,909
+Add five to every discount.
+
+8
+00:00:11,129 --> 00:00:12,897
+Asha gets fifteen, but Ravi
+
+9
+00:00:12,897 --> 00:00:14,076
+and John get NULL.
+
+10
+00:00:14,296 --> 00:00:15,043
+Any math with
+
+11
+00:00:15,043 --> 00:00:15,963
+NULL gives NULL.
+
+12
+00:00:16,683 --> 00:00:18,754
+Coalesce returns the first value
+
+13
+00:00:18,754 --> 00:00:19,855
+that is not NULL.
+
+14
+00:00:20,075 --> 00:00:21,882
+So a NULL discount becomes
+
+15
+00:00:21,882 --> 00:00:23,412
+zero, and now Ravi and
+
+16
+00:00:23,412 --> 00:00:24,385
+John get five.
+
+17
+00:00:25,105 --> 00:00:26,462
+It works for text too.
+
+18
+00:00:26,682 --> 00:00:28,765
+Empty phone numbers now say,
+
+19
+00:00:28,765 --> 00:00:30,550
+no phone, so your report
+
+20
+00:00:30,550 --> 00:00:31,889
+has no blank gaps.
+
+21
+00:00:32,609 --> 00:00:34,392
+Quick quiz: coalesce of NULL
+
+22
+00:00:34,392 --> 00:00:35,665
+and zero, plus five.
+
+23
+00:00:35,885 --> 00:00:37,127
+Is it five or NULL?
+
+24
+00:00:37,347 --> 00:00:38,027
+Pick one!
+
+25
+00:00:38,247 --> 00:00:40,914
+Follow CareerWithCode for Part 37.
+
