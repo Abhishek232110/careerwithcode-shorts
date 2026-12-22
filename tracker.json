@@ -1620,6 +1620,21 @@
    "posted_at": "2026-12-21T22:00 IST",
    "duration_s": 45.5,
    "note": "curriculum data_analytics list ended at Part 35; appended Part 36 'SQL COALESCE: replace NULL with a default value'"
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "morning-qa",
+   "title": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+   "video": "2026-12-22_0900_morning-qa-mkdirall-case-return.mp4",
+   "spec": "specs/2026-12-22_0900_morning-qa-mkdirall-case-return.json",
+   "status": "posted facebook only",
+   "youtube_id": null,
+   "youtube_error": "8 upload_video tries 09:00-09:35 IST: 5x '429 (Too Many Requests)', then 3x 'This action has been throttled without retry.' No duplicate on channel (search forMine checked).",
+   "facebook_id": "1855928079069449",
+   "yt_first_comment": null,
+   "fb_first_comment": "no Zapier action",
+   "posted_ist": "09:02",
+   "duration_s": 45.0
   }
  ],
  "inspiring": {
@@ -1936,6 +1951,13 @@
     "da_part": "Part 34: SQL CTEs: cleaner queries with WITH",
     "interview": "CHAR vs VARCHAR: which is fixed length?",
     "status": "posted YouTube + Facebook 09:00 IST"
+   },
+   {
+    "date": "2026-12-22",
+    "go_part": "Part 54: Creating folders with os.Mkdir and os.MkdirAll",
+    "da_part": "Part 35: SQL CASE WHEN: turn numbers into labels",
+    "interview": "Can a Go function return more than one value: yes or no?",
+    "status": "posted Facebook 09:02 IST; YouTube failed (Zapier 429 / throttled without retry, 8 tries 09:00-09:35 IST)"
    }
   ],
   "interview_asked": [
@@ -1982,7 +2004,8 @@
    "Does a Go switch fall through to the next case: yes or no?",
    "Can Excel VLOOKUP return a value from a column to the left: yes or no?",
    "Does Go have try/catch: yes or no?",
-   "CHAR vs VARCHAR: which is fixed length?"
+   "CHAR vs VARCHAR: which is fixed length?",
+   "Can a Go function return more than one value: yes or no?"
   ]
  }
 }

@@ -1,0 +1,66 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 1,
+ "title_yt": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+ "scenes": [
+  {
+   "title": [{"text": "3 questions", "box": "red"}, {"text": "Get all 3?"}, {"text": "Morning Quiz", "box": "yellow"}],
+   "image": {"type": "check", "kind": "steps", "items": ["Go: MkdirAll twice", "Data: SQL CASE WHEN", "Interview: Go return values"]},
+   "face": "happy", "palette": "blue",
+   "say": "Three questions. Can you get all three? Morning quiz!"
+  },
+  {
+   "title": [{"text": "Q1 Go", "box": "yellow"}, {"text": "what prints?"}],
+   "image": {"type": "code", "file": "main.go", "lines": [
+     "// app/logs already exists",
+     "err := os.MkdirAll(",
+     "    \"app/logs\", 0755)",
+     "fmt.Println(err == nil)"],
+    "highlight": [1, 2, 3], "output": ["???"]},
+   "face": "thinking", "palette": "orange",
+   "say": "Question one. The folder already exists. We call mkdir all again. What prints? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 1", "box": "yellow"}, {"text": "true"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["$ go run main.go"], "output": ["true"]},
+   "face": "happy", "palette": "purple",
+   "say": "True! Mkdir all returns nil when the folder is already there."
+  },
+  {
+   "title": [{"text": "Q2 Data", "box": "yellow"}, {"text": "which label?"}],
+   "image": {"type": "code", "file": "grade.sql", "lines": [
+     "-- Asha scored 92",
+     "SELECT name,",
+     "CASE",
+     "  WHEN score >= 50 THEN 'Pass'",
+     "  WHEN score >= 90 THEN 'Top'",
+     "  ELSE 'Retry'",
+     "END AS grade FROM marks;"],
+    "highlight": [3, 4], "output": ["Asha | ?"]},
+   "face": "thinking", "palette": "blue",
+   "say": "Question two. Asha scored ninety two. Which grade does she get? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 2", "box": "yellow"}, {"text": "Pass"}],
+   "image": {"type": "code", "file": "result", "lines": ["score >= 50  true  STOP", "score >= 90  never checked"], "highlight": [0], "output": ["Asha | Pass"]},
+   "face": "happy", "palette": "orange",
+   "say": "Pass! SQL stops at the first true rule. Put the strictest rule first."
+  },
+  {
+   "title": [{"text": "Q3 Interview", "box": "red"}, {"text": "yes or no?"}],
+   "image": {"type": "check", "kind": "steps", "items": ["One Go function", "Return two values?", "Yes or no?"]},
+   "face": "thinking", "palette": "purple",
+   "say": "Interview question. Can a Go function return more than one value? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 3", "box": "yellow"}, {"text": "YES"}],
+   "image": {"type": "check", "kind": "check", "items": ["Q1: true, MkdirAll is safe", "Q2: Pass, first rule wins", "Q3: yes, like value, err", "Errors come back as values"]},
+   "banner": "Follow CareerWithCode",
+   "note": "How many?\n1, 2 or 3?",
+   "face": "happy", "palette": "blue",
+   "say": "Yes! Go often returns a value and an error together. How many did you get? One, two or three? Follow CareerWithCode!"
+  }
+ ]
+}
