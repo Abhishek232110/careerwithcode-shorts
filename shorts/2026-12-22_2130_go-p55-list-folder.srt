@@ -1,0 +1,112 @@
+1
+00:00:00,250 --> 00:00:01,672
+What does this code print?
+
+2
+00:00:01,892 --> 00:00:03,561
+This is Go, Part 55:
+
+3
+00:00:03,561 --> 00:00:05,730
+listing files in a folder.
+
+4
+00:00:05,950 --> 00:00:07,578
+Read Dir gives you every
+
+5
+00:00:07,578 --> 00:00:09,273
+entry in the demo folder.
+
+6
+00:00:09,993 --> 00:00:11,446
+Each entry has a name.
+
+7
+00:00:11,666 --> 00:00:12,833
+Is Dir tells you if
+
+8
+00:00:12,833 --> 00:00:13,755
+it is a folder.
+
+9
+00:00:13,975 --> 00:00:15,195
+Photos is true, so
+
+10
+00:00:15,195 --> 00:00:16,212
+it is a folder.
+
+11
+00:00:16,432 --> 00:00:17,728
+The files are false.
+
+12
+00:00:18,448 --> 00:00:20,020
+Bonus: Read Dir always
+
+13
+00:00:20,020 --> 00:00:21,663
+returns the list sorted
+
+14
+00:00:21,663 --> 00:00:22,591
+by file name.
+
+15
+00:00:22,811 --> 00:00:23,785
+So the order is
+
+16
+00:00:23,785 --> 00:00:25,018
+the same every time
+
+17
+00:00:25,018 --> 00:00:25,733
+you run it.
+
+18
+00:00:26,453 --> 00:00:27,814
+If the folder does not
+
+19
+00:00:27,814 --> 00:00:29,300
+exist, you get an error,
+
+20
+00:00:29,300 --> 00:00:29,980
+not a list.
+
+21
+00:00:30,200 --> 00:00:31,679
+Always check err first.
+
+22
+00:00:32,399 --> 00:00:33,337
+Quick question.
+
+23
+00:00:33,557 --> 00:00:34,758
+For photos, is Is
+
+24
+00:00:34,758 --> 00:00:36,030
+Dir true or false?
+
+25
+00:00:36,250 --> 00:00:36,930
+Pick one!
+
+26
+00:00:37,150 --> 00:00:39,136
+Next time, walking through every
+
+27
+00:00:39,136 --> 00:00:40,563
+folder inside a folder.
+
+28
+00:00:40,783 --> 00:00:42,286
+Follow CareerWithCode.
+
