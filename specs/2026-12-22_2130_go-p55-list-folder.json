@@ -1,0 +1,26 @@
+{
+ "voice": "am_michael", "speed": 1.0, "theme": "light", "still_scene": 1,
+ "scenes": [
+  {"title": [{"text": "What prints here?", "box": "red"}, {"text": "Go Part 55", "box": "yellow"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["entries, err :=", "    os.ReadDir(\"demo\")", "for _, e := range entries {", "    fmt.Println(e.Name())", "}"], "highlight": [1], "output": ["a.txt", "b.go", "photos"]},
+   "face": "thinking", "palette": "blue",
+   "say": "What does this code print? This is Go, Part 55: listing files in a folder. Read Dir gives you every entry in the demo folder."},
+  {"title": [{"text": "File or folder?", "box": "yellow"}, {"text": "e.IsDir()"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["for _, e := range entries {", "    fmt.Println(e.Name(),", "        e.IsDir())", "}"], "highlight": [2], "output": ["a.txt false", "b.go false", "photos true"]},
+   "face": "happy", "palette": "purple",
+   "say": "Each entry has a name. Is Dir tells you if it is a folder. Photos is true, so it is a folder. The files are false."},
+  {"title": [{"text": "Sorted for you", "box": "yellow"}, {"text": "by file name"}],
+   "image": {"type": "table", "file": "demo/", "cols": ["Name", "IsDir", "Kind"], "rows": [["a.txt", "false", "file"], ["b.go", "false", "file"], ["photos", "true", "folder"]]},
+   "face": "happy", "palette": "orange",
+   "say": "Bonus: Read Dir always returns the list sorted by file name. So the order is the same every time you run it."},
+  {"title": [{"text": "Wrong folder?", "box": "red"}, {"text": "check err"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["_, err = os.ReadDir(\"nope\")", "if err != nil {", "    fmt.Println(err)", "}"], "highlight": [1, 2], "output": ["open nope: no such file", "or directory"]},
+   "face": "worried", "palette": "blue",
+   "say": "If the folder does not exist, you get an error, not a list. Always check err first."},
+  {"title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 55", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check", "items": ["os.ReadDir lists a folder", "e.Name() gives the name", "e.IsDir() spots folders", "Sorted by name, check err"]},
+   "banner": "Next: Part 56 - walk all folders", "note": "photos: IsDir true\nor false? Pick 1!",
+   "face": "happy", "palette": "orange",
+   "say": "Quick question. For photos, is Is Dir true or false? Pick one! Next time, walking through every folder inside a folder. Follow CareerWithCode."}
+ ]
+}

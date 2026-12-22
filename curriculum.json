@@ -55,7 +55,8 @@
   "Checking if a file exists with os.Stat and errors.Is",
   "Deleting and renaming files with os.Remove and os.Rename",
   "Creating folders with os.Mkdir and os.MkdirAll",
-  "Listing files in a folder with os.ReadDir"
+  "Listing files in a folder with os.ReadDir",
+  "Walking a folder tree with filepath.WalkDir"
  ],
  "python": [
   "print and f-strings",

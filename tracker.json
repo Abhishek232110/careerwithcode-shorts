@@ -2,7 +2,7 @@
  "_note": "Updated automatically after every post. Edit next_part to jump a series forward/back.",
  "series": {
   "go": {
-   "next_part": 55,
+   "next_part": 56,
    "posted": [
     "Part 1: Hello World and package main",
     "Part 2: Variables: var vs :=",
@@ -57,7 +57,8 @@
     "Part 51: Appending to files with os.OpenFile and O_APPEND",
     "Part 52: Checking if a file exists with os.Stat and errors.Is",
     "Part 53: Deleting and renaming files with os.Remove and os.Rename",
-    "Part 54: Creating folders with os.Mkdir and os.MkdirAll"
+    "Part 54: Creating folders with os.Mkdir and os.MkdirAll",
+    "Part 55: Listing files in a folder with os.ReadDir"
    ]
   },
   "python": {
@@ -144,37 +145,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-11-18",
-   "slot": "data_analytics",
-   "time": "22:00",
-   "title": "Data Analytics Part 9: SQL SELECT and WHERE #shorts",
-   "video": "2026-11-08_2200_data_analytics-p09-sql-select-where.mp4",
-   "spec": "specs/2026-11-08_2200_data_analytics-p09-sql-select-where.json",
-   "duration_s": 40.3,
-   "status": "not posted: Zapier task limit reached (failed at the YouTube channel check, 21:48 IST; not retried per runbook). Part 9 video is ready; next_part left at 9 so the next run can post it as-is.",
-   "youtube": "not posted: Zapier task limit reached",
-   "facebook": "not posted: Zapier task limit reached",
-   "instagram": "skipped",
-   "first_comments": "not posted"
-  },
-  {
-   "date": "2026-11-19",
-   "slot": "morning-qa",
-   "time": "09:00",
-   "title": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
-   "video": "2026-11-19_0900_morning-qa-capacity-filter-foreignkey.mp4",
-   "spec": "specs/2026-11-19_0900_morning-qa-capacity-filter-foreignkey.json",
-   "duration_s": 56.3,
-   "go_part": "Part 16: append and slice capacity",
-   "da_part": "Part 6: Sorting and filtering (filter greater than 100)",
-   "interview": "Primary key vs foreign key: which links two tables?",
-   "status": "rendered, not posted: Zapier task limit reached at the YouTube channel check (08:37 and 08:41 IST). No new series parts since Nov 9. Video is ready in shorts/ to post as-is.",
-   "youtube": "not posted: Your Zapier account has reached its task limit for the current billing period.",
-   "facebook": "not posted: Your Zapier account has reached its task limit for the current billing period.",
-   "first_comments": "not posted",
-   "fb_first_comment": "no Zapier action"
-  },
   {
    "date": "2026-11-19",
    "slot": "go",
@@ -1636,6 +1606,24 @@
    "posted_ist": "09:02",
    "duration_s": 45.0,
    "youtube_unposted": true
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "go",
+   "title": "Go Part 55: List files in a folder with os.ReadDir #shorts",
+   "tone": "Friendly teacher",
+   "hook_format": "quiz",
+   "video": "2026-12-22_2130_go-p55-list-folder.mp4",
+   "spec": "specs/2026-12-22_2130_go-p55-list-folder.json",
+   "status": "partial: facebook posted, youtube not posted",
+   "youtube_id": null,
+   "youtube_error": "Zapier upload_video: 'This action has been throttled without retry.' (2 tries at 21:30 IST; channel checked, no upload)",
+   "facebook_id": "1190201443580208",
+   "yt_first_comment": null,
+   "fb_first_comment": "no Zapier action",
+   "posted_ist": "21:30",
+   "duration_s": 42.8,
+   "note": "curriculum go list ended at Part 55; appended Part 56 'Walking a folder tree with filepath.WalkDir'. YouTube upload pending: video at shorts/2026-12-22_2130_go-p55-list-folder.mp4"
   }
  ],
  "inspiring": {
