@@ -1,0 +1,43 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 3,
+ "scenes": [
+  {
+   "title": [{"text": "NULL + 5 = NULL?!", "box": "red"}, {"text": "Data Analytics 36", "box": "yellow"}],
+   "image": {"type": "table", "file": "orders", "cols": ["name", "phone", "discount"], "rows": [["Asha", "98450", "10"], ["Ravi", "", ""], ["Meena", "99001", "5"], ["John", "", ""]], "bad": [[1, 1], [1, 2], [3, 1], [3, 2]], "blank_label": "NULL"},
+   "face": "worried", "palette": "blue",
+   "say": "NULL plus five is still NULL! This is Data Analytics, Part 36: SQL coalesce. Look, Ravi and John have empty cells."
+  },
+  {
+   "title": [{"text": "The mistake", "box": "red"}, {"text": "math with NULL"}],
+   "image": {"type": "code", "file": "oops.sql", "lines": ["SELECT name,", "  discount + 5", "FROM orders;"], "highlight": [1],
+     "output": ["Asha  | 15", "Ravi  | NULL", "Meena | 10", "John  | NULL"]},
+   "face": "thinking", "palette": "orange",
+   "say": "Add five to every discount. Asha gets fifteen, but Ravi and John get NULL. Any math with NULL gives NULL."
+  },
+  {
+   "title": [{"text": "COALESCE", "box": "yellow"}, {"text": "first non-NULL"}],
+   "image": {"type": "code", "file": "fix.sql", "lines": ["SELECT name,", "  COALESCE(discount, 0) + 5", "FROM orders;"], "highlight": [1],
+     "output": ["Asha  | 15", "Ravi  | 5", "Meena | 10", "John  | 5"]},
+   "face": "happy", "palette": "purple",
+   "say": "Coalesce returns the first value that is not NULL. So a NULL discount becomes zero, and now Ravi and John get five."
+  },
+  {
+   "title": [{"text": "Text too!", "box": "yellow"}, {"text": "a friendly label"}],
+   "image": {"type": "code", "file": "phone.sql", "lines": ["SELECT name,", "  COALESCE(phone, 'No phone')", "FROM orders;"], "highlight": [1],
+     "output": ["Asha  | 98450", "Ravi  | No phone", "Meena | 99001", "John  | No phone"]},
+   "face": "happy", "palette": "blue",
+   "say": "It works for text too. Empty phone numbers now say, no phone, so your report has no blank gaps."
+  },
+  {
+   "title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 36", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check", "items": ["Math with NULL gives NULL", "COALESCE(x, 0) fills a default", "Works for numbers and text", "First non-NULL value wins"]},
+   "banner": "Next: Part 37 - SQL NULLIF",
+   "note": "5 or NULL?\nPick 1!",
+   "face": "happy", "palette": "orange",
+   "say": "Quick quiz: coalesce of NULL and zero, plus five. Is it five or NULL? Pick one! Follow CareerWithCode for Part 37."
+  }
+ ]
+}

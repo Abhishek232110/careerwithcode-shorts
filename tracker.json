@@ -70,7 +70,7 @@
    ]
   },
   "data_analytics": {
-   "next_part": 36,
+   "next_part": 37,
    "posted": [
     "Part 1: What is Data Analytics? (the 4 steps)",
     "Part 2: Types of data: numbers, text, dates, categories",
@@ -106,7 +106,8 @@
     "Part 32: Running totals with SUM() OVER",
     "Part 33: SQL LAG: compare with the previous row",
     "Part 34: SQL CTEs: cleaner queries with WITH",
-    "Part 35: SQL CASE WHEN: turn numbers into labels"
+    "Part 35: SQL CASE WHEN: turn numbers into labels",
+    "Part 36: SQL COALESCE: replace NULL with a default value"
    ]
   }
  },
@@ -145,19 +146,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-11-19",
-   "slot": "go",
-   "time": "21:30",
-   "title": "Go Part 28: Errors as values #shorts",
-   "video": "2026-11-09_2130_go-p28-errors-as-values.mp4",
-   "spec": "specs/2026-11-09_2130_go-p28-errors-as-values.json",
-   "status": "not posted: Zapier task limit reached (failed at the YouTube channel check, 21:20 IST; not retried per runbook). Part 28 video is ready (44 s, public URL OK); next_part left at 28 so the next run can post it as-is.",
-   "youtube": "not posted: Zapier task limit reached",
-   "facebook": "not posted: Zapier task limit reached",
-   "instagram": "skipped",
-   "first_comments": "not posted"
-  },
   {
    "date": "2026-11-19",
    "slot": "data_analytics",
@@ -1624,6 +1612,24 @@
    "posted_ist": "21:30",
    "duration_s": 42.8,
    "note": "curriculum go list ended at Part 55; appended Part 56 'Walking a folder tree with filepath.WalkDir'. YouTube upload pending: video at shorts/2026-12-22_2130_go-p55-list-folder.mp4"
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "data_analytics",
+   "title": "Data Analytics Part 36: SQL COALESCE - replace NULL with a default #shorts",
+   "tone": "friendly teacher",
+   "hook_format": "bold-claim",
+   "video": "2026-12-22_2200_data_analytics-p36-sql-coalesce.mp4",
+   "spec": "specs/2026-12-22_2200_data_analytics-p36-sql-coalesce.json",
+   "status": "partial: facebook posted, youtube not posted",
+   "youtube_id": null,
+   "youtube_error": "Zapier upload_video: 'This action has been throttled without retry.' (2 tries at 22:00 IST; channel checked via search forMine, no upload)",
+   "facebook_id": "1876174116956311",
+   "yt_first_comment": null,
+   "fb_first_comment": "no Zapier action",
+   "posted_ist": "22:00",
+   "duration_s": 41.4,
+   "note": "curriculum data_analytics list ended at Part 36; appended Part 37 'SQL NULLIF: avoid divide-by-zero errors'. YouTube upload pending: video at shorts/2026-12-22_2200_data_analytics-p36-sql-coalesce.mp4"
   }
  ],
  "inspiring": {

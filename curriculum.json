@@ -185,6 +185,7 @@
   "SQL LAG: compare with the previous row",
   "SQL CTEs: cleaner queries with WITH",
   "SQL CASE WHEN: turn numbers into labels",
-  "SQL COALESCE: replace NULL with a default value"
+  "SQL COALESCE: replace NULL with a default value",
+  "SQL NULLIF: avoid divide-by-zero errors"
  ]
 }
