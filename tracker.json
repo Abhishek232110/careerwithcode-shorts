@@ -1629,12 +1629,13 @@
    "spec": "specs/2026-12-22_0900_morning-qa-mkdirall-case-return.json",
    "status": "posted facebook only",
    "youtube_id": null,
-   "youtube_error": "8 upload_video tries 09:00-09:35 IST: 5x '429 (Too Many Requests)', then 3x 'This action has been throttled without retry.' No duplicate on channel (search forMine checked).",
+   "youtube_error": "11 upload_video tries, all failed: 09:00-09:35 IST x8 (5x '429 (Too Many Requests)', 3x 'This action has been throttled without retry.'), then 10:37, 13:15 and 17:30 IST each 'This action has been throttled without retry.'. Zapier-side throttle: YouTube GET calls on the same connection worked, no YouTube quotaExceeded error. No duplicate on channel (search forMine checked before each retry).",
    "facebook_id": "1855928079069449",
    "yt_first_comment": null,
    "fb_first_comment": "no Zapier action",
    "posted_ist": "09:02",
-   "duration_s": 45.0
+   "duration_s": 45.0,
+   "youtube_unposted": true
   }
  ],
  "inspiring": {
@@ -1957,7 +1958,7 @@
     "go_part": "Part 54: Creating folders with os.Mkdir and os.MkdirAll",
     "da_part": "Part 35: SQL CASE WHEN: turn numbers into labels",
     "interview": "Can a Go function return more than one value: yes or no?",
-    "status": "posted Facebook 09:02 IST; YouTube failed (Zapier 429 / throttled without retry, 8 tries 09:00-09:35 IST)"
+    "status": "posted Facebook 09:02 IST; YouTube NOT posted: Zapier throttle on all 11 upload_video tries (09:00-09:35 x8, 10:37, 13:15, 17:30 IST)"
    }
   ],
   "interview_asked": [
