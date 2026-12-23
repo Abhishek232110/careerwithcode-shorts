@@ -1,0 +1,124 @@
+1
+00:00:00,250 --> 00:00:01,422
+One zero can crash
+
+2
+00:00:01,422 --> 00:00:02,528
+your whole query!
+
+3
+00:00:02,748 --> 00:00:05,275
+This is Data Analytics, Part
+
+4
+00:00:05,275 --> 00:00:06,719
+37: SQL null if.
+
+5
+00:00:06,939 --> 00:00:08,229
+Look, Ravi and John
+
+6
+00:00:08,229 --> 00:00:09,382
+have zero orders.
+
+7
+00:00:10,102 --> 00:00:11,447
+We want the average
+
+8
+00:00:11,447 --> 00:00:12,722
+order value, so we
+
+9
+00:00:12,722 --> 00:00:14,492
+divide revenue by orders.
+
+10
+00:00:14,712 --> 00:00:16,106
+But dividing by zero
+
+11
+00:00:16,106 --> 00:00:17,221
+is an error, and
+
+12
+00:00:17,221 --> 00:00:18,754
+the whole query fails.
+
+13
+00:00:19,474 --> 00:00:21,075
+Null if takes two values.
+
+14
+00:00:21,295 --> 00:00:22,398
+If they are equal,
+
+15
+00:00:22,398 --> 00:00:23,378
+it returns NULL.
+
+16
+00:00:23,598 --> 00:00:24,768
+If not, it returns
+
+17
+00:00:24,768 --> 00:00:25,808
+the first value.
+
+18
+00:00:26,528 --> 00:00:27,788
+So null if orders
+
+19
+00:00:27,788 --> 00:00:29,122
+comma zero turns a
+
+20
+00:00:29,122 --> 00:00:30,233
+zero into NULL.
+
+21
+00:00:30,453 --> 00:00:32,434
+Anything divided by NULL is
+
+22
+00:00:32,434 --> 00:00:34,122
+just NULL, so no crash.
+
+23
+00:00:34,842 --> 00:00:36,538
+Want zero instead of NULL?
+
+24
+00:00:36,758 --> 00:00:38,366
+Wrap it in coalesce,
+
+25
+00:00:38,366 --> 00:00:39,411
+from Part 36.
+
+26
+00:00:39,631 --> 00:00:41,312
+Clean report, no errors.
+
+27
+00:00:42,032 --> 00:00:43,263
+Quick quiz: null if
+
+28
+00:00:43,263 --> 00:00:44,300
+five comma five.
+
+29
+00:00:44,520 --> 00:00:45,908
+Is it NULL or five?
+
+30
+00:00:46,128 --> 00:00:46,808
+Pick one!
+
+31
+00:00:47,028 --> 00:00:49,549
+Follow CareerWithCode for Part 38.
+

@@ -71,7 +71,7 @@
    ]
   },
   "data_analytics": {
-   "next_part": 37,
+   "next_part": 38,
    "posted": [
     "Part 1: What is Data Analytics? (the 4 steps)",
     "Part 2: Types of data: numbers, text, dates, categories",
@@ -108,7 +108,8 @@
     "Part 33: SQL LAG: compare with the previous row",
     "Part 34: SQL CTEs: cleaner queries with WITH",
     "Part 35: SQL CASE WHEN: turn numbers into labels",
-    "Part 36: SQL COALESCE: replace NULL with a default value"
+    "Part 36: SQL COALESCE: replace NULL with a default value",
+    "Part 37: SQL NULLIF: avoid divide-by-zero errors"
    ]
   }
  },
@@ -147,19 +148,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-11-20",
-   "slot": "go",
-   "time": "21:30",
-   "title": "Go Part 28: Errors as values #shorts",
-   "video": "2026-11-09_2130_go-p28-errors-as-values.mp4",
-   "spec": "specs/2026-11-09_2130_go-p28-errors-as-values.json",
-   "status": "not posted: Zapier task limit reached (failed at the YouTube channel check, 21:19 IST; not retried per runbook). Part 28 video ready (public URL OK); next_part left at 28.",
-   "youtube": "not posted: Zapier task limit reached",
-   "facebook": "not posted: Zapier task limit reached",
-   "instagram": "skipped",
-   "first_comments": "not posted"
-  },
   {
    "date": "2026-11-20",
    "slot": "data_analytics",
@@ -1635,6 +1623,24 @@
    "posted_ist": "21:30",
    "duration_s": 51.4,
    "note": "curriculum go list ended at Part 56; appended Part 57 'Building file paths with filepath.Join'. YouTube upload pending: video at shorts/2026-12-23_2130_go-p56-walkdir.mp4"
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "data_analytics",
+   "title": "Data Analytics Part 37: SQL NULLIF - avoid divide-by-zero errors #shorts",
+   "tone": "Friendly teacher",
+   "hook_format": "bold-claim",
+   "video": "2026-12-23_2200_data_analytics-p37-sql-nullif.mp4",
+   "spec": "specs/2026-12-23_2200_data_analytics-p37-sql-nullif.json",
+   "status": "partial: facebook posted, youtube not posted",
+   "youtube_id": null,
+   "youtube_error": "Zapier upload_video: 'This action has been throttled without retry.' (2 tries at 22:00 IST; channel UCZ6m5Lh_vmFjOLL_RAHNTxw confirmed, search forMine checked, no duplicate)",
+   "facebook_id": "1702108494742694",
+   "yt_first_comment": null,
+   "fb_first_comment": "no Zapier action",
+   "posted_ist": "22:00",
+   "duration_s": 50.0,
+   "note": "curriculum data_analytics list ended at Part 37; appended Part 38 'SQL date functions: group sales by month'. YouTube upload pending: video at shorts/2026-12-23_2200_data_analytics-p37-sql-nullif.mp4"
   }
  ],
  "inspiring": {
