@@ -1,0 +1,26 @@
+{
+ "voice": "am_michael", "speed": 1.0, "theme": "light", "still_scene": 1,
+ "scenes": [
+  {"title": [{"text": "Every subfolder?", "box": "red"}, {"text": "Go Part 56", "box": "yellow"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["filepath.WalkDir(\"demo\",", "  func(p string, d fs.DirEntry,", "       err error) error {", "    if err != nil { return err }", "    fmt.Println(p)", "    return nil", "  })"], "highlight": [0]},
+   "face": "thinking", "palette": "purple",
+   "say": "Need files from every subfolder? This is Go, Part 56: walking a folder tree. Call filepath dot WalkDir with a folder and a small function."},
+  {"title": [{"text": "Real output", "box": "yellow"}, {"text": "goes deep!"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["$ go run main.go"], "highlight": [0], "output": ["demo", "demo/a.txt", "demo/docs", "demo/docs/b.txt", "demo/docs/img", "demo/docs/img/c.png"]},
+   "face": "happy", "palette": "blue",
+   "say": "Run it. It prints the folder, then every file and folder inside, even the image two levels down. Read dir stops at one level. Walk dir goes all the way."},
+  {"title": [{"text": "How it works", "box": "yellow"}, {"text": "1 call each"}],
+   "image": {"type": "check", "kind": "steps", "items": ["Go visits every path", "p = the path", "d = file or folder info", "return nil to keep going"]},
+   "face": "happy", "palette": "orange",
+   "say": "Your function runs once for every path. p is the path, d tells you if it is a folder. Return nil to keep walking."},
+  {"title": [{"text": "Skip a folder", "box": "red"}, {"text": "files only"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["if d.IsDir() && d.Name() == \"img\" {", "    return filepath.SkipDir", "}", "if !d.IsDir() {", "    fmt.Println(p)", "}"], "highlight": [1], "output": ["demo/a.txt", "demo/docs/b.txt"]},
+   "face": "worried", "palette": "purple",
+   "say": "Want to skip a folder? Return filepath dot SkipDir. Here we skip img and print only files. Now just two files show up."},
+  {"title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 56", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check", "items": ["filepath.WalkDir(root, fn)", "fn runs for every path", "d.IsDir() for folders", "SkipDir to skip one"]},
+   "banner": "Next: Part 57 - file paths with filepath.Join", "note": "ReadDir or WalkDir?\nPick 1!",
+   "face": "happy", "palette": "blue",
+   "say": "To find every file in a project, ReadDir or WalkDir? Pick one in the comments! Next time, building file paths with filepath dot Join. Follow CareerWithCode."}
+ ]
+}

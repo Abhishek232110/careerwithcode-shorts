@@ -56,7 +56,8 @@
   "Deleting and renaming files with os.Remove and os.Rename",
   "Creating folders with os.Mkdir and os.MkdirAll",
   "Listing files in a folder with os.ReadDir",
-  "Walking a folder tree with filepath.WalkDir"
+  "Walking a folder tree with filepath.WalkDir",
+  "Building file paths with filepath.Join"
  ],
  "python": [
   "print and f-strings",
