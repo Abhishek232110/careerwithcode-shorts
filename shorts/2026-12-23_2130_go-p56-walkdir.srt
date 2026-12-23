@@ -1,0 +1,132 @@
+1
+00:00:00,250 --> 00:00:02,286
+Need files from every subfolder?
+
+2
+00:00:02,506 --> 00:00:04,214
+This is Go, Part 56:
+
+3
+00:00:04,214 --> 00:00:06,093
+walking a folder tree.
+
+4
+00:00:06,313 --> 00:00:08,064
+Call filepath dot WalkDir
+
+5
+00:00:08,064 --> 00:00:09,255
+with a folder and
+
+6
+00:00:09,255 --> 00:00:10,445
+a small function.
+
+7
+00:00:11,165 --> 00:00:11,832
+Run it.
+
+8
+00:00:12,052 --> 00:00:13,576
+It prints the folder,
+
+9
+00:00:13,576 --> 00:00:14,954
+then every file and
+
+10
+00:00:14,954 --> 00:00:16,623
+folder inside, even the
+
+11
+00:00:16,623 --> 00:00:18,219
+image two levels down.
+
+12
+00:00:18,439 --> 00:00:19,399
+Read dir stops
+
+13
+00:00:19,399 --> 00:00:20,290
+at one level.
+
+14
+00:00:20,510 --> 00:00:21,364
+Walk dir goes
+
+15
+00:00:21,364 --> 00:00:22,153
+all the way.
+
+16
+00:00:22,873 --> 00:00:24,269
+Your function runs once
+
+17
+00:00:24,269 --> 00:00:25,180
+for every path.
+
+18
+00:00:25,400 --> 00:00:26,365
+p is the path,
+
+19
+00:00:26,365 --> 00:00:27,331
+d tells you if
+
+20
+00:00:27,331 --> 00:00:28,365
+it is a folder.
+
+21
+00:00:28,585 --> 00:00:30,326
+Return nil to keep walking.
+
+22
+00:00:31,046 --> 00:00:32,367
+Want to skip a folder?
+
+23
+00:00:32,587 --> 00:00:34,698
+Return filepath dot SkipDir.
+
+24
+00:00:34,918 --> 00:00:35,935
+Here we skip img
+
+25
+00:00:35,935 --> 00:00:37,270
+and print only files.
+
+26
+00:00:37,490 --> 00:00:38,244
+Now just two
+
+27
+00:00:38,244 --> 00:00:39,124
+files show up.
+
+28
+00:00:39,844 --> 00:00:41,527
+To find every file in
+
+29
+00:00:41,527 --> 00:00:43,933
+a project, ReadDir or WalkDir?
+
+30
+00:00:44,153 --> 00:00:45,532
+Pick one in the comments!
+
+31
+00:00:45,752 --> 00:00:47,718
+Next time, building file paths
+
+32
+00:00:47,718 --> 00:00:49,225
+with filepath dot Join.
+
+33
+00:00:49,445 --> 00:00:50,948
+Follow CareerWithCode.
+
