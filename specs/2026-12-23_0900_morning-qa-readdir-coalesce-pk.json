@@ -1,0 +1,218 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 1,
+ "title_yt": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+ "scenes": [
+  {
+   "title": [
+    {
+     "text": "3 questions",
+     "box": "red"
+    },
+    {
+     "text": "Get all 3?"
+    },
+    {
+     "text": "Morning Quiz",
+     "box": "yellow"
+    }
+   ],
+   "image": {
+    "type": "check",
+    "kind": "steps",
+    "items": [
+     "Go: os.ReadDir order",
+     "Data: SQL COALESCE",
+     "Interview: primary key"
+    ]
+   },
+   "face": "happy",
+   "palette": "blue",
+   "say": "Three questions. Can you get all three? Morning quiz!"
+  },
+  {
+   "title": [
+    {
+     "text": "Q1 Go",
+     "box": "yellow"
+    },
+    {
+     "text": "what prints?"
+    }
+   ],
+   "image": {
+    "type": "code",
+    "file": "main.go",
+    "lines": [
+     "// made in this order:",
+     "// c.txt, a.txt, b.txt",
+     "entries, _ := os.ReadDir(\"demo\")",
+     "fmt.Println(entries[0].Name())"
+    ],
+    "highlight": [
+     2,
+     3
+    ],
+    "output": [
+     "???"
+    ]
+   },
+   "face": "thinking",
+   "palette": "orange",
+   "say": "Question one. We made c, then a, then b. What does read dir print first? Pause and answer."
+  },
+  {
+   "title": [
+    {
+     "text": "Answer 1",
+     "box": "yellow"
+    },
+    {
+     "text": "a.txt"
+    }
+   ],
+   "image": {
+    "type": "code",
+    "file": "terminal",
+    "lines": [
+     "$ go run main.go"
+    ],
+    "output": [
+     "a.txt"
+    ]
+   },
+   "face": "happy",
+   "palette": "purple",
+   "say": "A dot t x t! Read dir sorts entries by file name."
+  },
+  {
+   "title": [
+    {
+     "text": "Q2 Data",
+     "box": "yellow"
+    },
+    {
+     "text": "what comes back?"
+    }
+   ],
+   "image": {
+    "type": "code",
+    "file": "quiz.sql",
+    "lines": [
+     "SELECT COALESCE(",
+     "  NULL, NULL, 7, 3",
+     ");"
+    ],
+    "highlight": [
+     1
+    ],
+    "output": [
+     "?"
+    ]
+   },
+   "face": "thinking",
+   "palette": "blue",
+   "say": "Question two. Coalesce of null, null, seven, three. What comes back? Pause and answer."
+  },
+  {
+   "title": [
+    {
+     "text": "Answer 2",
+     "box": "yellow"
+    },
+    {
+     "text": "7"
+    }
+   ],
+   "image": {
+    "type": "code",
+    "file": "result",
+    "lines": [
+     "NULL  skip",
+     "NULL  skip",
+     "7     first non-NULL  STOP"
+    ],
+    "highlight": [
+     2
+    ],
+    "output": [
+     "7"
+    ]
+   },
+   "face": "happy",
+   "palette": "orange",
+   "say": "Seven! Coalesce returns the first value that is not null."
+  },
+  {
+   "title": [
+    {
+     "text": "Q3 Interview",
+     "box": "red"
+    },
+    {
+     "text": "yes or no?"
+    }
+   ],
+   "image": {
+    "type": "table",
+    "file": "students",
+    "cols": [
+     "id (PK)",
+     "name"
+    ],
+    "rows": [
+     [
+      "1",
+      "Asha"
+     ],
+     [
+      "2",
+      "Ravi"
+     ],
+     [
+      "",
+      "Meena"
+     ]
+    ],
+    "bad": [
+     [
+      2,
+      0
+     ]
+    ],
+    "blank_label": "NULL"
+   },
+   "face": "thinking",
+   "palette": "purple",
+   "say": "Interview question. Can a primary key column hold null? Pause and answer."
+  },
+  {
+   "title": [
+    {
+     "text": "Answer 3",
+     "box": "yellow"
+    },
+    {
+     "text": "NO"
+    }
+   ],
+   "image": {
+    "type": "check",
+    "kind": "check",
+    "items": [
+     "Q1: a.txt, sorted by name",
+     "Q2: 7, first non-NULL",
+     "Q3: no NULL in a primary key",
+     "PK = unique + NOT NULL"
+    ]
+   },
+   "banner": "Follow CareerWithCode",
+   "note": "How many?\n1, 2 or 3?",
+   "face": "happy",
+   "palette": "blue",
+   "say": "No! A primary key must be unique and never null. How many did you get? One, two or three? Follow CareerWithCode!"
+  }
+ ]
+}
