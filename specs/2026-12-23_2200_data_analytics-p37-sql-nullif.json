@@ -1,0 +1,49 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 3,
+ "scenes": [
+  {
+   "title": [{"text": "Divide by zero?!", "box": "red"}, {"text": "Data Analytics 37", "box": "yellow"}],
+   "image": {"type": "table", "file": "shops", "cols": ["shop", "revenue", "orders"], "rows": [["Asha", "900", "3"], ["Ravi", "0", "0"], ["Meena", "800", "2"], ["John", "500", "0"]], "bad": [[1, 2], [3, 2]], "blank_label": "   ZERO!"},
+   "face": "worried", "palette": "blue",
+   "say": "One zero can crash your whole query! This is Data Analytics, Part 37: SQL null if. Look, Ravi and John have zero orders."
+  },
+  {
+   "title": [{"text": "The mistake", "box": "red"}, {"text": "revenue / orders"}],
+   "image": {"type": "code", "file": "oops.sql", "lines": ["SELECT shop,", "  revenue / orders", "FROM shops;"], "highlight": [1],
+     "output": ["ERROR: division by zero"]},
+   "face": "thinking", "palette": "orange",
+   "say": "We want the average order value, so we divide revenue by orders. But dividing by zero is an error, and the whole query fails."
+  },
+  {
+   "title": [{"text": "NULLIF(a, b)", "box": "yellow"}, {"text": "how it works"}],
+   "image": {"type": "flow", "steps": [["a = b ?", "same values"], ["Yes", "return NULL"], ["No", "return a"]]},
+   "face": "thinking", "palette": "purple",
+   "say": "Null if takes two values. If they are equal, it returns NULL. If not, it returns the first value."
+  },
+  {
+   "title": [{"text": "The fix", "box": "yellow"}, {"text": "NULLIF(orders, 0)"}],
+   "image": {"type": "code", "file": "fix.sql", "lines": ["SELECT shop,", "  revenue / NULLIF(orders, 0)", "FROM shops;"], "highlight": [1],
+     "output": ["Asha  | 300", "Ravi  | NULL", "Meena | 400", "John  | NULL"]},
+   "face": "happy", "palette": "blue",
+   "say": "So null if orders comma zero turns a zero into NULL. Anything divided by NULL is just NULL, so no crash."
+  },
+  {
+   "title": [{"text": "Pro combo", "box": "yellow"}, {"text": "+ COALESCE"}],
+   "image": {"type": "code", "file": "combo.sql", "lines": ["SELECT shop,", "  COALESCE(", "    revenue / NULLIF(orders, 0), 0)", "FROM shops;"], "highlight": [2],
+     "output": ["Asha  | 300", "Ravi  | 0", "Meena | 400", "John  | 0"]},
+   "face": "happy", "palette": "orange",
+   "say": "Want zero instead of NULL? Wrap it in coalesce, from Part 36. Clean report, no errors."
+  },
+  {
+   "title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 37", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check", "items": ["x / 0 gives an error", "NULLIF(a, b): NULL if a = b", "x / NULLIF(n, 0) is safe", "COALESCE turns NULL into 0"]},
+   "banner": "Next: Part 38 - SQL dates by month",
+   "note": "NULL or 5?\nPick 1!",
+   "face": "happy", "palette": "purple",
+   "say": "Quick quiz: null if five comma five. Is it NULL or five? Pick one! Follow CareerWithCode for Part 38."
+  }
+ ]
+}
