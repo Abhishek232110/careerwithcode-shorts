@@ -1641,6 +1641,22 @@
    "posted_ist": "22:00",
    "duration_s": 50.0,
    "note": "curriculum data_analytics list ended at Part 37; appended Part 38 'SQL date functions: group sales by month'. YouTube upload pending: video at shorts/2026-12-23_2200_data_analytics-p37-sql-nullif.mp4"
+  },
+  {
+   "date": "2026-12-24",
+   "slot": "morning-qa",
+   "title": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+   "video": "2026-12-24_0900_morning-qa-walkdir-nullif-classes.mp4",
+   "spec": "specs/2026-12-24_0900_morning-qa-walkdir-nullif-classes.json",
+   "status": "posted facebook only",
+   "youtube_id": null,
+   "youtube_error": "8 upload_video tries 09:00-09:15 IST, all failed: 5x '429 (Too Many Requests)', then 3x 'This action has been throttled without retry.'. Channel check (UCZ6m5Lh_vmFjOLL_RAHNTxw) and search forMine GETs worked; no duplicate upload found.",
+   "facebook_id": "29512424418451741",
+   "yt_first_comment": null,
+   "fb_first_comment": "no Zapier action",
+   "posted_ist": "09:00",
+   "duration_s": 47.2,
+   "youtube_unposted": true
   }
  ],
  "inspiring": {
@@ -1971,6 +1987,13 @@
     "da_part": "Part 36: SQL COALESCE: replace NULL with a default value",
     "interview": "Can a primary key column hold NULL: yes or no?",
     "status": "posted Facebook 09:00 IST; YouTube NOT posted: Zapier throttle on all 8 upload_video tries (09:00-09:15 IST)"
+   },
+   {
+    "date": "2026-12-24",
+    "go_part": "Part 56: Walking a folder tree with filepath.WalkDir",
+    "da_part": "Part 37: SQL NULLIF: avoid divide-by-zero errors",
+    "interview": "Does Go have classes: yes or no?",
+    "status": "posted Facebook 09:00 IST; YouTube NOT posted: Zapier throttle on all 8 upload_video tries (09:00-09:15 IST)"
    }
   ],
   "interview_asked": [
@@ -2019,7 +2042,8 @@
    "Does Go have try/catch: yes or no?",
    "CHAR vs VARCHAR: which is fixed length?",
    "Can a Go function return more than one value: yes or no?",
-   "Can a primary key column hold NULL: yes or no?"
+   "Can a primary key column hold NULL: yes or no?",
+   "Does Go have classes: yes or no?"
   ]
  }
 }
