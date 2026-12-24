@@ -1,0 +1,108 @@
+1
+00:00:00,250 --> 00:00:01,722
+Stop gluing file paths
+
+2
+00:00:01,722 --> 00:00:02,792
+with plus signs!
+
+3
+00:00:03,012 --> 00:00:05,029
+This is Go, Part 57.
+
+4
+00:00:05,249 --> 00:00:06,763
+Use filepath dot Join
+
+5
+00:00:06,763 --> 00:00:08,061
+and pass each part
+
+6
+00:00:08,061 --> 00:00:08,926
+of the path.
+
+7
+00:00:09,646 --> 00:00:11,048
+Run it and you
+
+8
+00:00:11,048 --> 00:00:12,950
+get data slash 2026
+
+9
+00:00:12,950 --> 00:00:15,052
+slash report dot csv.
+
+10
+00:00:15,272 --> 00:00:16,523
+On Windows, Go uses
+
+11
+00:00:16,523 --> 00:00:17,838
+backslashes for you.
+
+12
+00:00:18,558 --> 00:00:20,333
+Join also cleans the path.
+
+13
+00:00:20,553 --> 00:00:22,179
+Double slashes become one.
+
+14
+00:00:22,399 --> 00:00:24,180
+And dot dot goes back
+
+15
+00:00:24,180 --> 00:00:25,876
+one folder, so a, b,
+
+16
+00:00:25,876 --> 00:00:27,402
+dot dot, c gives a
+
+17
+00:00:27,402 --> 00:00:28,080
+slash c.
+
+18
+00:00:28,800 --> 00:00:30,128
+Need the pieces back?
+
+19
+00:00:30,348 --> 00:00:32,146
+Dir gives the folder, Base
+
+20
+00:00:32,146 --> 00:00:33,805
+gives the file name, and
+
+21
+00:00:33,805 --> 00:00:35,465
+Ext gives the extension.
+
+22
+00:00:36,185 --> 00:00:37,276
+To build a file
+
+23
+00:00:37,276 --> 00:00:38,658
+path, Join or plus?
+
+24
+00:00:38,878 --> 00:00:40,257
+Pick one in the comments!
+
+25
+00:00:40,477 --> 00:00:42,187
+Next time, finding files
+
+26
+00:00:42,187 --> 00:00:43,825
+with filepath dot Glob.
+
+27
+00:00:44,045 --> 00:00:45,549
+Follow CareerWithCode.
+
