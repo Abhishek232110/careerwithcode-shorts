@@ -2,7 +2,7 @@
  "_note": "Updated automatically after every post. Edit next_part to jump a series forward/back.",
  "series": {
   "go": {
-   "next_part": 57,
+   "next_part": 58,
    "posted": [
     "Part 1: Hello World and package main",
     "Part 2: Variables: var vs :=",
@@ -59,7 +59,8 @@
     "Part 53: Deleting and renaming files with os.Remove and os.Rename",
     "Part 54: Creating folders with os.Mkdir and os.MkdirAll",
     "Part 55: Listing files in a folder with os.ReadDir",
-    "Part 56: Walking a folder tree with filepath.WalkDir"
+    "Part 56: Walking a folder tree with filepath.WalkDir",
+    "Part 57: Building file paths with filepath.Join"
    ]
   },
   "python": {
@@ -148,37 +149,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-11-20",
-   "slot": "data_analytics",
-   "time": "22:00",
-   "title": "Data Analytics Part 9: SQL SELECT and WHERE #shorts",
-   "video": "2026-11-08_2200_data_analytics-p09-sql-select-where.mp4",
-   "spec": "specs/2026-11-08_2200_data_analytics-p09-sql-select-where.json",
-   "duration_s": 40.3,
-   "status": "not posted: Zapier task limit reached (failed at the YouTube channel check, 21:50 IST; not retried per runbook). Part 9 video ready (public URL OK); next_part left at 9.",
-   "youtube": "not posted: Zapier task limit reached",
-   "facebook": "not posted: Zapier task limit reached",
-   "instagram": "skipped",
-   "first_comments": "not posted"
-  },
-  {
-   "date": "2026-11-21",
-   "slot": "morning-qa",
-   "time": "09:00",
-   "title": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
-   "video": "2026-11-21_0900_morning-qa-defer-newrow-vlookup.mp4",
-   "spec": "specs/2026-11-21_0900_morning-qa-defer-newrow-vlookup.json",
-   "duration_s": 55.1,
-   "go_part": "Part 14: defer",
-   "da_part": "Part 3: Rows and columns (new row or new column)",
-   "interview": "VLOOKUP exact match: TRUE or FALSE?",
-   "status": "rendered, not posted: Zapier task limit reached at the YouTube channel check (08:38 and 09:00 IST). Video is ready in shorts/ to post as-is.",
-   "youtube": "not posted: Your Zapier account has reached its task limit for the current billing period.",
-   "facebook": "not posted: Your Zapier account has reached its task limit for the current billing period.",
-   "first_comments": "not posted",
-   "fb_first_comment": "no Zapier action"
-  },
   {
    "date": "2026-11-21",
    "slot": "go",
@@ -1657,6 +1627,25 @@
    "posted_ist": "09:00",
    "duration_s": 47.2,
    "youtube_unposted": true
+  },
+  {
+   "date": "2026-12-24",
+   "slot": "go",
+   "title": "Go Part 57: Build file paths with filepath.Join #shorts",
+   "tone": "Friendly teacher",
+   "hook_format": "common-mistake",
+   "video": "2026-12-24_2130_go-p57-filepath-join.mp4",
+   "spec": "specs/2026-12-24_2130_go-p57-filepath-join.json",
+   "status": "partial: facebook posted, youtube not posted",
+   "youtube_id": null,
+   "youtube_error": "Zapier upload_video: 'This action has been throttled without retry.' (2 tries at 21:30 IST; channel UCZ6m5Lh_vmFjOLL_RAHNTxw confirmed, search forMine checked, no duplicate)",
+   "facebook_id": "1747915090014954",
+   "yt_first_comment": null,
+   "fb_first_comment": "no Zapier action",
+   "posted_ist": "21:30",
+   "duration_s": 46.0,
+   "youtube_unposted": true,
+   "note": "curriculum go list ended at Part 57; appended Part 58 'Finding files with filepath.Glob'."
   }
  ],
  "inspiring": {
