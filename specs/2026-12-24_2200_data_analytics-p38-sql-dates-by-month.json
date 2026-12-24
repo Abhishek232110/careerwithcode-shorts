@@ -1,0 +1,49 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 4,
+ "scenes": [
+  {
+   "title": [{"text": "Which month won?", "box": "red"}, {"text": "Data Analytics 38", "box": "yellow"}],
+   "image": {"type": "table", "file": "sales", "cols": ["order_date", "amount"], "rows": [["2026-01-05", "200"], ["2026-01-20", "300"], ["2026-02-03", "150"], ["2026-02-14", "450"], ["2026-02-27", "100"], ["2026-03-09", "500"]]},
+   "face": "thinking", "palette": "blue",
+   "say": "Which month sold the most? This is Data Analytics, Part 38: SQL dates by month. Here are six orders, each with a date."
+  },
+  {
+   "title": [{"text": "The mistake", "box": "red"}, {"text": "GROUP BY date"}],
+   "image": {"type": "code", "file": "oops.sql", "lines": ["SELECT order_date,", "  SUM(amount)", "FROM sales", "GROUP BY order_date;"], "highlight": [3],
+     "output": ["2026-01-05 | 200", "2026-01-20 | 300", "2026-02-03 | 150", "... 6 rows, one per day"]},
+   "face": "worried", "palette": "orange",
+   "say": "If we group by the full date, every day becomes its own group. We get six rows, not months."
+  },
+  {
+   "title": [{"text": "strftime", "box": "yellow"}, {"text": "keep year + month"}],
+   "image": {"type": "code", "file": "month.sql", "lines": ["SELECT strftime(", "  '%Y-%m', '2026-02-14');"], "highlight": [1],
+     "output": ["2026-02"]},
+   "face": "thinking", "palette": "purple",
+   "say": "The fix is a date function. In SQLite, s t r f time with percent Y dash percent m keeps only the year and the month."
+  },
+  {
+   "title": [{"text": "The fix", "box": "yellow"}, {"text": "GROUP BY month"}],
+   "image": {"type": "code", "file": "by_month.sql", "lines": ["SELECT", "  strftime('%Y-%m', order_date)", "    AS month,", "  SUM(amount) AS total", "FROM sales", "GROUP BY month;"], "highlight": [5],
+     "output": ["2026-01 | 500", "2026-02 | 700", "2026-03 | 500"]},
+   "face": "happy", "palette": "blue",
+   "say": "Now group by that month. Six orders become three clean rows: January five hundred, February seven hundred, March five hundred."
+  },
+  {
+   "title": [{"text": "February wins!", "box": "yellow"}, {"text": "sales by month"}],
+   "image": {"type": "chart", "title": "Sales by month", "highlight": 1, "bars": [["Jan", 500], ["Feb", 700], ["Mar", 500]]},
+   "face": "happy", "palette": "orange",
+   "say": "Put it in a chart and the answer is clear. February wins. In Postgres, use date trunc for the same idea."
+  },
+  {
+   "title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 38", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check", "items": ["GROUP BY date = one row per day", "strftime('%Y-%m') keeps the month", "GROUP BY month = monthly totals", "Postgres: DATE_TRUNC('month')"]},
+   "banner": "Next: Part 39 - SQL HAVING",
+   "note": "Day or month?\nPick 1!",
+   "face": "happy", "palette": "purple",
+   "say": "To spot trends, do you group by day or month? Pick one in the comments! Follow CareerWithCode for Part 39."
+  }
+ ]
+}

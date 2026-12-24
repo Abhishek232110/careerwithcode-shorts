@@ -189,6 +189,7 @@
   "SQL CASE WHEN: turn numbers into labels",
   "SQL COALESCE: replace NULL with a default value",
   "SQL NULLIF: avoid divide-by-zero errors",
-  "SQL date functions: group sales by month"
+  "SQL date functions: group sales by month",
+  "SQL HAVING: filter groups after GROUP BY"
  ]
 }
