@@ -1,0 +1,116 @@
+1
+00:00:00,250 --> 00:00:01,731
+Which month sold the most?
+
+2
+00:00:01,951 --> 00:00:04,296
+This is Data Analytics, Part
+
+3
+00:00:04,296 --> 00:00:06,222
+38: SQL dates by month.
+
+4
+00:00:06,442 --> 00:00:07,650
+Here are six orders,
+
+5
+00:00:07,650 --> 00:00:08,677
+each with a date.
+
+6
+00:00:09,397 --> 00:00:10,538
+If we group by the
+
+7
+00:00:10,538 --> 00:00:12,312
+full date, every day becomes
+
+8
+00:00:12,312 --> 00:00:13,199
+its own group.
+
+9
+00:00:13,419 --> 00:00:14,086
+We get six
+
+10
+00:00:14,086 --> 00:00:15,219
+rows, not months.
+
+11
+00:00:15,939 --> 00:00:16,611
+The fix is
+
+12
+00:00:16,611 --> 00:00:17,687
+a date function.
+
+13
+00:00:17,907 --> 00:00:19,162
+In SQLite, s t r
+
+14
+00:00:19,162 --> 00:00:20,808
+f time with percent Y
+
+15
+00:00:20,808 --> 00:00:22,768
+dash percent m keeps only
+
+16
+00:00:22,768 --> 00:00:24,571
+the year and the month.
+
+17
+00:00:25,291 --> 00:00:26,789
+Now group by that month.
+
+18
+00:00:27,009 --> 00:00:29,160
+Six orders become three clean
+
+19
+00:00:29,160 --> 00:00:31,830
+rows: January five hundred, February
+
+20
+00:00:31,830 --> 00:00:34,352
+seven hundred, March five hundred.
+
+21
+00:00:35,072 --> 00:00:36,021
+Put it in a chart
+
+22
+00:00:36,021 --> 00:00:37,361
+and the answer is clear.
+
+23
+00:00:37,581 --> 00:00:38,727
+February wins.
+
+24
+00:00:38,947 --> 00:00:40,816
+In Postgres, use date trunc
+
+25
+00:00:40,816 --> 00:00:42,063
+for the same idea.
+
+26
+00:00:42,783 --> 00:00:44,227
+To spot trends, do you
+
+27
+00:00:44,227 --> 00:00:45,672
+group by day or month?
+
+28
+00:00:45,892 --> 00:00:47,271
+Pick one in the comments!
+
+29
+00:00:47,491 --> 00:00:50,072
+Follow CareerWithCode for Part 39.
+
