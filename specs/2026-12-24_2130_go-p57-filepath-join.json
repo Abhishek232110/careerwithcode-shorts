@@ -1,0 +1,26 @@
+{
+ "voice": "am_michael", "speed": 1.0, "theme": "light", "still_scene": 1,
+ "scenes": [
+  {"title": [{"text": "Stop using + !", "box": "red"}, {"text": "Go Part 57", "box": "yellow"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["// bad: breaks on Windows", "p := \"data\" + \"/\" + \"report.csv\"", "", "// good:", "p := filepath.Join(\"data\",", "    \"2026\", \"report.csv\")"], "highlight": [4]},
+   "face": "worried", "palette": "orange",
+   "say": "Stop gluing file paths with plus signs! This is Go, Part 57. Use filepath dot Join and pass each part of the path."},
+  {"title": [{"text": "Real output", "box": "yellow"}, {"text": "clean path"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["$ go run main.go"], "highlight": [0], "output": ["data/2026/report.csv"]},
+   "face": "happy", "palette": "blue",
+   "say": "Run it and you get data slash 2026 slash report dot csv. On Windows, Go uses backslashes for you."},
+  {"title": [{"text": "It cleans up", "box": "yellow"}, {"text": "extra slashes"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["filepath.Join(\"data/\", \"/logs\", \"app.log\")", "filepath.Join(\"a\", \"b\", \"..\", \"c\")"], "highlight": [1], "output": ["data/logs/app.log", "a/c"]},
+   "face": "thinking", "palette": "purple",
+   "say": "Join also cleans the path. Double slashes become one. And dot dot goes back one folder, so a, b, dot dot, c gives a slash c."},
+  {"title": [{"text": "Split it back", "box": "yellow"}, {"text": "Dir Base Ext"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["fmt.Println(filepath.Dir(p))", "fmt.Println(filepath.Base(p))", "fmt.Println(filepath.Ext(p))"], "highlight": [1], "output": ["data/2026", "report.csv", ".csv"]},
+   "face": "happy", "palette": "orange",
+   "say": "Need the pieces back? Dir gives the folder, Base gives the file name, and Ext gives the extension."},
+  {"title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 57", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check", "items": ["filepath.Join(parts...)", "right slash on every OS", "cleans // and ..", "Dir, Base, Ext split it"]},
+   "banner": "Next: Part 58 - find files with filepath.Glob", "note": "Join or + ?\nPick 1!",
+   "face": "happy", "palette": "blue",
+   "say": "To build a file path, Join or plus? Pick one in the comments! Next time, finding files with filepath dot Glob. Follow CareerWithCode."}
+ ]
+}
