@@ -1,0 +1,26 @@
+{
+ "voice": "am_michael", "speed": 1.0, "theme": "light", "still_scene": 1,
+ "scenes": [
+  {"title": [{"text": "Find all CSVs?", "box": "red"}, {"text": "Go Part 58", "box": "yellow"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["files, err := filepath.Glob(", "    \"data/*.csv\")", "if err != nil {", "    panic(err)", "}", "fmt.Println(files)"], "highlight": [1]},
+   "face": "thinking", "palette": "purple",
+   "say": "Find every CSV file in one line? This is Go, Part 58. Call filepath dot Glob with a pattern, like data slash star dot csv."},
+  {"title": [{"text": "Real output", "box": "yellow"}, {"text": "matching paths"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["$ go run main.go"], "highlight": [0], "output": ["[data/report.csv data/sales.csv]", "[data/logs/app.log data/logs/db.log]"]},
+   "face": "happy", "palette": "blue",
+   "say": "Run it and you get a slice with report dot csv and sales dot csv. The same trick with star dot log finds the log files."},
+  {"title": [{"text": "No match?", "box": "yellow"}, {"text": "no error!"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["none, err := filepath.Glob(\"data/*.pdf\")", "fmt.Println(none, len(none), err)", "_, err = filepath.Glob(\"data/[\")", "fmt.Println(err)"], "highlight": [0], "output": ["[] 0 <nil>", "syntax error in pattern"]},
+   "face": "worried", "palette": "orange",
+   "say": "Careful! No match is not an error. You just get an empty slice. You only get an error when the pattern itself is broken."},
+  {"title": [{"text": "Not recursive", "box": "red"}, {"text": "one level only"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["filepath.Glob(\"data/*.log\")", "filepath.Glob(\"data/*/*.log\")"], "highlight": [1], "output": ["[]", "[data/logs/app.log data/logs/db.log]"]},
+   "face": "thinking", "palette": "purple",
+   "say": "One more thing. Star does not go into sub folders. Add another star slash for one level, or use WalkDir from Part 56 for the whole tree."},
+  {"title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 58", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check", "items": ["filepath.Glob(pattern)", "* ? [abc] patterns", "no match = empty, no error", "one folder level only"]},
+   "banner": "Next: Part 59 - does a file exist? os.Stat", "note": "Glob or WalkDir?\nPick 1!",
+   "face": "happy", "palette": "blue",
+   "say": "For all CSVs in one folder, Glob or WalkDir? Pick one in the comments! Next time, checking if a file exists with o s dot Stat. Follow CareerWithCode."}
+ ]
+}
