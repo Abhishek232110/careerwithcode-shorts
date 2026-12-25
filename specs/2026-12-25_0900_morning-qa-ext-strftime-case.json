@@ -1,0 +1,53 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 1,
+ "title_yt": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+ "scenes": [
+  {
+   "title": [{"text": "3 questions", "box": "red"}, {"text": "Get all 3?"}, {"text": "Morning Quiz", "box": "yellow"}],
+   "image": {"type": "check", "kind": "steps", "items": ["Go: filepath.Ext", "Data: SQL strftime", "Interview: SQL keywords"]},
+   "face": "happy", "palette": "orange",
+   "say": "Three questions. Can you get all three? Morning quiz!"
+  },
+  {
+   "title": [{"text": "Q1 Go", "box": "yellow"}, {"text": "what prints?"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["p := \"backup.tar.gz\"", "", "fmt.Println(filepath.Ext(p))"], "highlight": [2], "output": ["???"]},
+   "face": "thinking", "palette": "blue",
+   "say": "Question one. File path dot Ext on backup dot tar dot g z. What prints? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 1", "box": "yellow"}, {"text": ".gz"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["$ go run main.go"], "output": [".gz"]},
+   "face": "happy", "palette": "purple",
+   "say": "Dot g z! Ext only gives the part after the last dot."
+  },
+  {
+   "title": [{"text": "Q2 Data", "box": "yellow"}, {"text": "what comes out?"}],
+   "image": {"type": "code", "file": "quiz.sql", "lines": ["SELECT strftime(", "  '%Y-%m', '2026-12-25');"], "highlight": [1], "output": ["?"]},
+   "face": "thinking", "palette": "orange",
+   "say": "Question two. S t r f time, percent Y dash percent m, on December twenty five. What comes out? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 2", "box": "yellow"}, {"text": "2026-12"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["sqlite> SELECT strftime(...);"], "output": ["2026-12"]},
+   "face": "happy", "palette": "blue",
+   "say": "Twenty twenty six dash twelve! Only the year and month stay, perfect for grouping by month."
+  },
+  {
+   "title": [{"text": "Q3 Interview", "box": "red"}, {"text": "yes or no?"}],
+   "image": {"type": "code", "file": "query.sql", "lines": ["select name from users;", "SELECT name FROM users;"], "highlight": [0]},
+   "face": "thinking", "palette": "purple",
+   "say": "Interview question. Are SQL keywords case sensitive? Yes or no? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 3", "box": "yellow"}, {"text": "NO"}],
+   "image": {"type": "check", "kind": "check", "items": ["Q1: .gz, last dot only", "Q2: 2026-12, year + month", "Q3: keywords not case sensitive", "CAPS just read better"]},
+   "banner": "Follow CareerWithCode",
+   "note": "How many?\n1, 2 or 3?",
+   "face": "happy", "palette": "orange",
+   "say": "No! Select and SELECT both work. Caps just read better. How many did you get? One, two or three? Follow CareerWithCode!"
+  }
+ ]
+}

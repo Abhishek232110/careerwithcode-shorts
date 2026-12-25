@@ -1653,6 +1653,20 @@
    "duration_s": 50.5,
    "youtube_unposted": true,
    "note": "curriculum data_analytics list ended at Part 38; appended Part 39 'SQL HAVING: filter groups after GROUP BY'."
+  },
+  {
+   "date": "2026-12-25",
+   "slot": "morning-qa",
+   "time_ist": "09:00",
+   "title": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+   "spec": "specs/2026-12-25_0900_morning-qa-ext-strftime-case.json",
+   "video": "shorts/2026-12-25_0900_morning-qa-ext-strftime-case.mp4",
+   "duration_s": 48.9,
+   "youtube_id": null,
+   "youtube_error": "8 upload_video tries 09:00-09:15 IST: 5x '429 Too Many Requests', 3x 'This action has been throttled without retry.'",
+   "facebook_id": "1153602127668541",
+   "yt_first_comment": "not posted (no YouTube video)",
+   "fb_first_comment": "no Zapier action"
   }
  ],
  "inspiring": {
@@ -1990,6 +2004,13 @@
     "da_part": "Part 37: SQL NULLIF: avoid divide-by-zero errors",
     "interview": "Does Go have classes: yes or no?",
     "status": "posted Facebook 09:00 IST; YouTube NOT posted: Zapier throttle on all 8 upload_video tries (09:00-09:15 IST)"
+   },
+   {
+    "date": "2026-12-25",
+    "go_part": "Part 57: Building file paths with filepath.Join",
+    "da_part": "Part 38: SQL date functions: group sales by month",
+    "interview": "Are SQL keywords case sensitive (select vs SELECT): yes or no?",
+    "status": "posted Facebook 09:00 IST; YouTube NOT posted: Zapier throttle on all 8 upload_video tries (09:00-09:15 IST: 5x 429, 3x throttled without retry)"
    }
   ],
   "interview_asked": [
@@ -2039,7 +2060,8 @@
    "CHAR vs VARCHAR: which is fixed length?",
    "Can a Go function return more than one value: yes or no?",
    "Can a primary key column hold NULL: yes or no?",
-   "Does Go have classes: yes or no?"
+   "Does Go have classes: yes or no?",
+   "Are SQL keywords case sensitive (select vs SELECT): yes or no?"
   ]
  }
 }
