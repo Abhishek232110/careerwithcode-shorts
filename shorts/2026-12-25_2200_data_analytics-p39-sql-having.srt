@@ -1,0 +1,120 @@
+1
+00:00:00,250 --> 00:00:01,842
+Can WHERE filter your totals?
+
+2
+00:00:02,062 --> 00:00:02,672
+Nope!
+
+3
+00:00:02,892 --> 00:00:04,894
+This is Data Analytics,
+
+4
+00:00:04,894 --> 00:00:06,635
+Part 39: SQL HAVING.
+
+5
+00:00:06,855 --> 00:00:08,085
+Here are seven orders
+
+6
+00:00:08,085 --> 00:00:09,140
+from three cities.
+
+7
+00:00:09,860 --> 00:00:11,339
+First, group by city and
+
+8
+00:00:11,339 --> 00:00:12,510
+add up the amounts.
+
+9
+00:00:12,730 --> 00:00:14,996
+Delhi six hundred, Mumbai seven
+
+10
+00:00:14,996 --> 00:00:16,604
+fifty, Pune two fifty.
+
+11
+00:00:17,324 --> 00:00:18,327
+Now we want only
+
+12
+00:00:18,327 --> 00:00:19,958
+cities above five hundred.
+
+13
+00:00:20,178 --> 00:00:21,721
+Most beginners write WHERE
+
+14
+00:00:21,721 --> 00:00:22,552
+sum of amount.
+
+15
+00:00:22,772 --> 00:00:23,643
+Boom, error!
+
+16
+00:00:24,363 --> 00:00:25,616
+Use HAVING instead.
+
+17
+00:00:25,836 --> 00:00:27,136
+It runs after GROUP
+
+18
+00:00:27,136 --> 00:00:28,026
+BY, so it can
+
+19
+00:00:28,026 --> 00:00:29,053
+see the totals.
+
+20
+00:00:29,273 --> 00:00:30,287
+Pune is gone.
+
+21
+00:00:30,507 --> 00:00:31,858
+Delhi and Mumbai stay.
+
+22
+00:00:32,578 --> 00:00:33,740
+Remember the order.
+
+23
+00:00:33,960 --> 00:00:35,199
+WHERE filters single
+
+24
+00:00:35,199 --> 00:00:36,501
+rows before grouping.
+
+25
+00:00:36,721 --> 00:00:37,885
+HAVING filters whole
+
+26
+00:00:37,885 --> 00:00:39,166
+groups after grouping.
+
+27
+00:00:39,886 --> 00:00:40,926
+To filter totals,
+
+28
+00:00:40,926 --> 00:00:41,905
+WHERE or HAVING?
+
+29
+00:00:42,125 --> 00:00:43,503
+Pick one in the comments!
+
+30
+00:00:43,723 --> 00:00:46,079
+Follow CareerWithCode for Part 40.
+

@@ -73,7 +73,7 @@
    ]
   },
   "data_analytics": {
-   "next_part": 39,
+   "next_part": 40,
    "posted": [
     "Part 1: What is Data Analytics? (the 4 steps)",
     "Part 2: Types of data: numbers, text, dates, categories",
@@ -112,7 +112,8 @@
     "Part 35: SQL CASE WHEN: turn numbers into labels",
     "Part 36: SQL COALESCE: replace NULL with a default value",
     "Part 37: SQL NULLIF: avoid divide-by-zero errors",
-    "Part 38: SQL date functions: group sales by month"
+    "Part 38: SQL date functions: group sales by month",
+    "Part 39: SQL HAVING: filter groups after GROUP BY"
    ]
   }
  },
@@ -151,19 +152,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-11-22",
-   "slot": "go",
-   "time": "21:30",
-   "title": "Go Part 28: Errors as values #shorts",
-   "video": "2026-11-09_2130_go-p28-errors-as-values.mp4",
-   "spec": "specs/2026-11-09_2130_go-p28-errors-as-values.json",
-   "status": "not posted: Zapier task limit reached (failed at the YouTube channel check, 21:17 IST; not retried per runbook). Part 28 video ready in shorts/; next_part left at 28.",
-   "youtube": "not posted: Zapier task limit reached",
-   "facebook": "not posted: Zapier task limit reached",
-   "instagram": "skipped",
-   "first_comments": "not posted"
-  },
   {
    "date": "2026-11-22",
    "slot": "data_analytics",
@@ -1656,6 +1644,25 @@
    "duration_s": 50.7,
    "youtube_unposted": true,
    "note": "curriculum go list ended at Part 58; appended Part 59 'Checking if a file exists with os.Stat'."
+  },
+  {
+   "date": "2026-12-25",
+   "slot": "data_analytics",
+   "title": "Data Analytics Part 39: SQL HAVING - Filter Groups #shorts",
+   "tone": "Friendly teacher",
+   "hook_format": "common-mistake",
+   "video": "2026-12-25_2200_data_analytics-p39-sql-having.mp4",
+   "spec": "specs/2026-12-25_2200_data_analytics-p39-sql-having.json",
+   "status": "partial: facebook posted, youtube not posted",
+   "youtube_id": null,
+   "youtube_error": "Zapier upload_video: 'This action has been throttled without retry.' (2 tries at 22:00-22:01 IST; channel UCZ6m5Lh_vmFjOLL_RAHNTxw confirmed, search forMine checked, no duplicate)",
+   "facebook_id": "1646912796622235",
+   "yt_first_comment": "not posted (no YouTube video)",
+   "fb_first_comment": "no Zapier action",
+   "posted_ist": "22:00",
+   "duration_s": 46.5,
+   "youtube_unposted": true,
+   "note": "curriculum data_analytics list ended at Part 39; appended Part 40 'SQL COUNT DISTINCT: count unique values'."
   }
  ],
  "inspiring": {

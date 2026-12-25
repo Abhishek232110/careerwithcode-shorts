@@ -1,0 +1,49 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 4,
+ "scenes": [
+  {
+   "title": [{"text": "WHERE fails here?", "box": "red"}, {"text": "Data Analytics 39", "box": "yellow"}],
+   "image": {"type": "table", "file": "orders", "cols": ["city", "amount"], "rows": [["Delhi", "300"], ["Mumbai", "400"], ["Pune", "150"], ["Delhi", "200"], ["Mumbai", "350"], ["Pune", "100"], ["Delhi", "100"]]},
+   "face": "thinking", "palette": "blue",
+   "say": "Can WHERE filter your totals? Nope! This is Data Analytics, Part 39: SQL HAVING. Here are seven orders from three cities."
+  },
+  {
+   "title": [{"text": "Step 1", "box": "yellow"}, {"text": "total per city"}],
+   "image": {"type": "code", "file": "totals.sql", "lines": ["SELECT city,", "  SUM(amount) AS total", "FROM orders", "GROUP BY city;"], "highlight": [3],
+     "output": ["Delhi  | 600", "Mumbai | 750", "Pune   | 250"]},
+   "face": "happy", "palette": "orange",
+   "say": "First, group by city and add up the amounts. Delhi six hundred, Mumbai seven fifty, Pune two fifty."
+  },
+  {
+   "title": [{"text": "The mistake", "box": "red"}, {"text": "WHERE + SUM"}],
+   "image": {"type": "code", "file": "oops.sql", "lines": ["SELECT city, SUM(amount)", "FROM orders", "WHERE SUM(amount) > 500", "GROUP BY city;"], "highlight": [2],
+     "output": ["Error: misuse of", "aggregate: sum()"]},
+   "face": "worried", "palette": "purple",
+   "say": "Now we want only cities above five hundred. Most beginners write WHERE sum of amount. Boom, error!"
+  },
+  {
+   "title": [{"text": "The fix", "box": "yellow"}, {"text": "HAVING"}],
+   "image": {"type": "code", "file": "having.sql", "lines": ["SELECT city,", "  SUM(amount) AS total", "FROM orders", "GROUP BY city", "HAVING SUM(amount) > 500;"], "highlight": [4],
+     "output": ["Delhi  | 600", "Mumbai | 750"]},
+   "face": "happy", "palette": "blue",
+   "say": "Use HAVING instead. It runs after GROUP BY, so it can see the totals. Pune is gone. Delhi and Mumbai stay."
+  },
+  {
+   "title": [{"text": "The order", "box": "yellow"}, {"text": "rows, then groups"}],
+   "image": {"type": "flow", "steps": [["FROM", "get the rows"], ["WHERE", "filter rows"], ["GROUP BY", "make groups"], ["HAVING", "filter groups"], ["SELECT", "show result"]]},
+   "face": "thinking", "palette": "orange",
+   "say": "Remember the order. WHERE filters single rows before grouping. HAVING filters whole groups after grouping."
+  },
+  {
+   "title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 39", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check", "items": ["GROUP BY makes groups", "WHERE filters rows", "WHERE SUM() = error", "HAVING filters groups"]},
+   "banner": "Next: Part 40 - SQL COUNT DISTINCT",
+   "note": "WHERE or HAVING?\nPick 1!",
+   "face": "happy", "palette": "purple",
+   "say": "To filter totals, WHERE or HAVING? Pick one in the comments! Follow CareerWithCode for Part 40."
+  }
+ ]
+}
