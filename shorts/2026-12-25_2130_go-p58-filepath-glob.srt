@@ -1,0 +1,136 @@
+1
+00:00:00,250 --> 00:00:01,729
+Find every CSV file
+
+2
+00:00:01,729 --> 00:00:02,663
+in one line?
+
+3
+00:00:02,883 --> 00:00:04,729
+This is Go, Part 58.
+
+4
+00:00:04,949 --> 00:00:07,016
+Call filepath dot Glob with
+
+5
+00:00:07,016 --> 00:00:09,007
+a pattern, like data slash
+
+6
+00:00:09,007 --> 00:00:10,002
+star dot csv.
+
+7
+00:00:10,722 --> 00:00:12,184
+Run it and you get
+
+8
+00:00:12,184 --> 00:00:14,052
+a slice with report dot
+
+9
+00:00:14,052 --> 00:00:15,840
+csv and sales dot csv.
+
+10
+00:00:16,060 --> 00:00:17,452
+The same trick with
+
+11
+00:00:17,452 --> 00:00:18,771
+star dot log finds
+
+12
+00:00:18,771 --> 00:00:19,796
+the log files.
+
+13
+00:00:20,516 --> 00:00:21,180
+Careful!
+
+14
+00:00:21,400 --> 00:00:22,127
+No match is
+
+15
+00:00:22,127 --> 00:00:22,986
+not an error.
+
+16
+00:00:23,206 --> 00:00:23,936
+You just get
+
+17
+00:00:23,936 --> 00:00:24,847
+an empty slice.
+
+18
+00:00:25,067 --> 00:00:25,950
+You only get an
+
+19
+00:00:25,950 --> 00:00:27,245
+error when the pattern
+
+20
+00:00:27,245 --> 00:00:28,245
+itself is broken.
+
+21
+00:00:28,965 --> 00:00:29,962
+One more thing.
+
+22
+00:00:30,182 --> 00:00:31,258
+Star does not go
+
+23
+00:00:31,258 --> 00:00:32,401
+into sub folders.
+
+24
+00:00:32,621 --> 00:00:34,522
+Add another star slash for
+
+25
+00:00:34,522 --> 00:00:36,350
+one level, or use WalkDir
+
+26
+00:00:36,350 --> 00:00:37,813
+from Part 56 for the
+
+27
+00:00:37,813 --> 00:00:38,617
+whole tree.
+
+28
+00:00:39,337 --> 00:00:41,004
+For all CSVs in one
+
+29
+00:00:41,004 --> 00:00:43,109
+folder, Glob or WalkDir?
+
+30
+00:00:43,329 --> 00:00:44,708
+Pick one in the comments!
+
+31
+00:00:44,928 --> 00:00:46,402
+Next time, checking if
+
+32
+00:00:46,402 --> 00:00:47,608
+a file exists with
+
+33
+00:00:47,608 --> 00:00:48,479
+o s dot Stat.
+
+34
+00:00:48,699 --> 00:00:50,202
+Follow CareerWithCode.
+
