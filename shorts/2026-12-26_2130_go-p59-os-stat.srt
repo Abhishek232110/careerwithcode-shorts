@@ -1,0 +1,116 @@
+1
+00:00:00,250 --> 00:00:01,709
+Is the file really there?
+
+2
+00:00:01,929 --> 00:00:03,828
+This is Go, Part 59.
+
+3
+00:00:04,048 --> 00:00:05,518
+Call o s dot Stat,
+
+4
+00:00:05,518 --> 00:00:07,560
+then check the error with
+
+5
+00:00:07,560 --> 00:00:09,112
+errors dot Is and f
+
+6
+00:00:09,112 --> 00:00:10,582
+s dot ErrNotExist.
+
+7
+00:00:11,302 --> 00:00:11,968
+Run it.
+
+8
+00:00:12,188 --> 00:00:13,928
+Sales dot csv is there,
+
+9
+00:00:13,928 --> 00:00:15,063
+so we get true.
+
+10
+00:00:15,283 --> 00:00:17,092
+Missing dot csv is not,
+
+11
+00:00:17,092 --> 00:00:18,350
+so we get false.
+
+12
+00:00:19,070 --> 00:00:20,233
+Stat also gives you
+
+13
+00:00:20,233 --> 00:00:21,396
+file info for free.
+
+14
+00:00:21,616 --> 00:00:22,749
+The name, the size
+
+15
+00:00:22,749 --> 00:00:23,756
+in bytes, and is
+
+16
+00:00:23,756 --> 00:00:24,512
+it a folder.
+
+17
+00:00:24,732 --> 00:00:26,431
+Our file is 29 bytes,
+
+18
+00:00:26,431 --> 00:00:28,130
+and data is a folder.
+
+19
+00:00:28,850 --> 00:00:29,513
+Careful!
+
+20
+00:00:29,733 --> 00:00:31,336
+Never throw the error away.
+
+21
+00:00:31,556 --> 00:00:33,200
+It tells you exactly what
+
+22
+00:00:33,200 --> 00:00:34,778
+went wrong, like no such
+
+23
+00:00:34,778 --> 00:00:35,962
+file or directory.
+
+24
+00:00:36,682 --> 00:00:37,693
+To check a file,
+
+25
+00:00:37,693 --> 00:00:38,514
+Stat or Open?
+
+26
+00:00:38,734 --> 00:00:40,113
+Pick one in the comments!
+
+27
+00:00:40,333 --> 00:00:42,137
+Next time, copying a file
+
+28
+00:00:42,137 --> 00:00:43,436
+with i o dot Copy.
+
+29
+00:00:43,656 --> 00:00:45,159
+Follow CareerWithCode.
+
