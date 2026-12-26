@@ -193,6 +193,7 @@
   "SQL NULLIF: avoid divide-by-zero errors",
   "SQL date functions: group sales by month",
   "SQL HAVING: filter groups after GROUP BY",
-  "SQL COUNT DISTINCT: count unique values"
+  "SQL COUNT DISTINCT: count unique values",
+  "SQL LEFT JOIN: find customers with no orders"
  ]
 }

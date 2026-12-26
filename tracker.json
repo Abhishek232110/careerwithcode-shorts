@@ -74,7 +74,7 @@
    ]
   },
   "data_analytics": {
-   "next_part": 40,
+   "next_part": 41,
    "posted": [
     "Part 1: What is Data Analytics? (the 4 steps)",
     "Part 2: Types of data: numbers, text, dates, categories",
@@ -114,7 +114,8 @@
     "Part 36: SQL COALESCE: replace NULL with a default value",
     "Part 37: SQL NULLIF: avoid divide-by-zero errors",
     "Part 38: SQL date functions: group sales by month",
-    "Part 39: SQL HAVING: filter groups after GROUP BY"
+    "Part 39: SQL HAVING: filter groups after GROUP BY",
+    "Part 40: SQL COUNT DISTINCT: count unique values"
    ]
   }
  },
@@ -153,20 +154,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-11-23",
-   "slot": "go",
-   "time": "21:30",
-   "title": "Go Part 28: Errors as values #shorts",
-   "video": "2026-11-09_2130_go-p28-errors-as-values.mp4",
-   "spec": "specs/2026-11-09_2130_go-p28-errors-as-values.json",
-   "duration_s": 44.2,
-   "status": "not posted: Zapier task limit reached (failed at the YouTube channel check, 21:18 IST; not retried per runbook). Part 28 video ready in shorts/ (reused, not re-rendered); next_part left at 28.",
-   "youtube": "not posted: Zapier task limit reached",
-   "facebook": "not posted: Zapier task limit reached",
-   "instagram": "skipped",
-   "first_comments": "not posted"
-  },
   {
    "date": "2026-11-23",
    "slot": "data_analytics",
@@ -1666,6 +1653,25 @@
    "duration_s": 45.6,
    "youtube_unposted": true,
    "note": "curriculum Part 59 repeats Part 52's os.Stat topic (teased last time), so this part adds FileInfo (Name, Size, IsDir) and error reading; appended Part 60 'Copying files with io.Copy'."
+  },
+  {
+   "date": "2026-12-26",
+   "slot": "data_analytics",
+   "title": "Data Analytics Part 40: SQL COUNT DISTINCT - Count Unique Values #shorts",
+   "tone": "Friendly teacher",
+   "hook_format": "myth-vs-fact",
+   "video": "2026-12-26_2200_data_analytics-p40-sql-count-distinct.mp4",
+   "spec": "specs/2026-12-26_2200_data_analytics-p40-sql-count-distinct.json",
+   "status": "partial: facebook posted, youtube not posted",
+   "youtube_id": null,
+   "youtube_error": "Zapier upload_video: 'This action has been throttled without retry.' (2 tries at 22:00-22:02 IST; channel UCZ6m5Lh_vmFjOLL_RAHNTxw confirmed, search forMine checked, no duplicate)",
+   "facebook_id": "1886867622356138",
+   "yt_first_comment": "not posted (no YouTube video)",
+   "fb_first_comment": "no Zapier action",
+   "posted_ist": "22:00",
+   "duration_s": 45.8,
+   "youtube_unposted": true,
+   "note": "curriculum data_analytics ended at Part 40; appended Part 41 'SQL LEFT JOIN: find customers with no orders'."
   }
  ],
  "inspiring": {

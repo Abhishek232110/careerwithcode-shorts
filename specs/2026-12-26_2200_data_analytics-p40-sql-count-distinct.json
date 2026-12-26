@@ -1,0 +1,50 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 3,
+ "scenes": [
+  {
+   "title": [{"text": "7 customers? No!", "box": "red"}, {"text": "Data Analytics 40", "box": "yellow"}],
+   "image": {"type": "table", "file": "orders", "cols": ["customer", "city"], "rows": [["Asha", "Delhi"], ["Ravi", "Mumbai"], ["Asha", "Delhi"], ["Neha", "Pune"], ["Ravi", "Mumbai"], ["Asha", "Delhi"], ["Kiran", "Delhi"]], "bad": [[2, -1], [4, -1], [5, -1]], "bad_label": "REPEAT"},
+   "face": "thinking", "palette": "blue",
+   "say": "Seven orders means seven customers? Nope! This is Data Analytics, Part 40: SQL COUNT DISTINCT. Look, Asha and Ravi ordered more than once."
+  },
+  {
+   "title": [{"text": "The mistake", "box": "red"}, {"text": "COUNT(*)"}],
+   "image": {"type": "code", "file": "count.sql", "lines": ["SELECT COUNT(*)", "FROM orders;"], "highlight": [0],
+     "output": ["7"]},
+   "face": "worried", "palette": "orange",
+   "say": "COUNT star counts every row. So it says seven. But that is orders, not people."
+  },
+  {
+   "title": [{"text": "The fix", "box": "yellow"}, {"text": "COUNT DISTINCT"}],
+   "image": {"type": "code", "file": "unique.sql", "lines": ["SELECT COUNT(DISTINCT customer)", "FROM orders;"], "highlight": [0],
+     "output": ["4"]},
+   "face": "happy", "palette": "purple",
+   "say": "Add DISTINCT inside COUNT. Now each name is counted only once. Asha, Ravi, Neha and Kiran. Four real customers."
+  },
+  {
+   "title": [{"text": "Per city", "box": "yellow"}, {"text": "with GROUP BY"}],
+   "image": {"type": "code", "file": "city.sql", "lines": ["SELECT city,", "  COUNT(*) AS orders,", "  COUNT(DISTINCT customer)", "    AS people", "FROM orders", "GROUP BY city;"], "highlight": [2],
+     "output": ["Delhi  | 4 | 2", "Mumbai | 2 | 1", "Pune   | 1 | 1"]},
+   "face": "happy", "palette": "blue",
+   "say": "It works with GROUP BY too. Delhi has four orders, but only two different people."
+  },
+  {
+   "title": [{"text": "Delhi", "box": "yellow"}, {"text": "orders vs people"}],
+   "image": {"type": "chart", "title": "Delhi", "highlight": 1,
+             "bars": [["Orders", 4], ["People", 2]]},
+   "face": "thinking", "palette": "orange",
+   "say": "So for Delhi, four orders came from just two people. That is a big difference in your report!"
+  },
+  {
+   "title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 40", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check", "items": ["COUNT(*) counts rows", "Repeats count again", "DISTINCT = once each", "Works with GROUP BY"]},
+   "banner": "Next: Part 41 - SQL LEFT JOIN",
+   "note": "Orders or people?\nPick 1!",
+   "face": "happy", "palette": "purple",
+   "say": "COUNT DISTINCT customer counts what, orders or people? Pick one in the comments! Follow CareerWithCode for Part 41."
+  }
+ ]
+}
