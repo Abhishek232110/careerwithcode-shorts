@@ -1663,6 +1663,20 @@
    "duration_s": 46.5,
    "youtube_unposted": true,
    "note": "curriculum data_analytics list ended at Part 39; appended Part 40 'SQL COUNT DISTINCT: count unique values'."
+  },
+  {
+   "date": "2026-12-26",
+   "slot": "morning-qa",
+   "time_ist": "09:00",
+   "title": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+   "spec": "specs/2026-12-26_0900_morning-qa-glob-having-defaults.json",
+   "video": "shorts/2026-12-26_0900_morning-qa-glob-having-defaults.mp4",
+   "duration_s": 45.8,
+   "youtube_id": null,
+   "youtube_error": "8 upload_video tries 09:00-09:15 IST: 5x '429 Too Many Requests', 3x 'This action has been throttled without retry.' (channel UCZ6m5Lh_vmFjOLL_RAHNTxw confirmed)",
+   "facebook_id": "1156936213876179",
+   "yt_first_comment": "not posted (no YouTube video)",
+   "fb_first_comment": "no Zapier action"
   }
  ],
  "inspiring": {
@@ -2007,6 +2021,13 @@
     "da_part": "Part 38: SQL date functions: group sales by month",
     "interview": "Are SQL keywords case sensitive (select vs SELECT): yes or no?",
     "status": "posted Facebook 09:00 IST; YouTube NOT posted: Zapier throttle on all 8 upload_video tries (09:00-09:15 IST: 5x 429, 3x throttled without retry)"
+   },
+   {
+    "date": "2026-12-26",
+    "go_part": "Part 58: Finding files with filepath.Glob",
+    "da_part": "Part 39: SQL HAVING: filter groups after GROUP BY",
+    "interview": "Does Go support default parameter values: yes or no?",
+    "status": "posted Facebook 09:00 IST; YouTube NOT posted: Zapier throttle on all 8 upload_video tries (09:00-09:15 IST: 5x 429, 3x throttled without retry)"
    }
   ],
   "interview_asked": [
@@ -2057,7 +2078,8 @@
    "Can a Go function return more than one value: yes or no?",
    "Can a primary key column hold NULL: yes or no?",
    "Does Go have classes: yes or no?",
-   "Are SQL keywords case sensitive (select vs SELECT): yes or no?"
+   "Are SQL keywords case sensitive (select vs SELECT): yes or no?",
+   "Does Go support default parameter values: yes or no?"
   ]
  }
 }
