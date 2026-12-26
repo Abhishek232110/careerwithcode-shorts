@@ -1,0 +1,108 @@
+1
+00:00:00,250 --> 00:00:02,512
+Seven orders means seven customers?
+
+2
+00:00:02,732 --> 00:00:03,341
+Nope!
+
+3
+00:00:03,561 --> 00:00:05,866
+This is Data Analytics, Part
+
+4
+00:00:05,866 --> 00:00:07,759
+40: SQL COUNT DISTINCT.
+
+5
+00:00:07,979 --> 00:00:09,100
+Look, Asha and Ravi
+
+6
+00:00:09,100 --> 00:00:10,459
+ordered more than once.
+
+7
+00:00:11,179 --> 00:00:12,899
+COUNT star counts every row.
+
+8
+00:00:13,119 --> 00:00:14,210
+So it says seven.
+
+9
+00:00:14,430 --> 00:00:15,065
+But that is
+
+10
+00:00:15,065 --> 00:00:16,162
+orders, not people.
+
+11
+00:00:16,882 --> 00:00:18,659
+Add DISTINCT inside COUNT.
+
+12
+00:00:18,879 --> 00:00:19,966
+Now each name is
+
+13
+00:00:19,966 --> 00:00:21,189
+counted only once.
+
+14
+00:00:21,409 --> 00:00:23,266
+Asha, Ravi, Neha and Kiran.
+
+15
+00:00:23,486 --> 00:00:24,917
+Four real customers.
+
+16
+00:00:25,637 --> 00:00:26,420
+It works with
+
+17
+00:00:26,420 --> 00:00:27,204
+GROUP BY too.
+
+18
+00:00:27,424 --> 00:00:29,111
+Delhi has four orders, but
+
+19
+00:00:29,111 --> 00:00:30,799
+only two different people.
+
+20
+00:00:31,519 --> 00:00:33,093
+So for Delhi, four orders
+
+21
+00:00:33,093 --> 00:00:34,729
+came from just two people.
+
+22
+00:00:34,949 --> 00:00:35,636
+That is a big
+
+23
+00:00:35,636 --> 00:00:37,011
+difference in your report!
+
+24
+00:00:37,731 --> 00:00:39,587
+COUNT DISTINCT customer counts
+
+25
+00:00:39,587 --> 00:00:41,011
+what, orders or people?
+
+26
+00:00:41,231 --> 00:00:42,610
+Pick one in the comments!
+
+27
+00:00:42,830 --> 00:00:45,376
+Follow CareerWithCode for Part 41.
+
