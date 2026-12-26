@@ -59,7 +59,8 @@
   "Walking a folder tree with filepath.WalkDir",
   "Building file paths with filepath.Join",
   "Finding files with filepath.Glob",
-  "Checking if a file exists with os.Stat"
+  "Checking if a file exists with os.Stat",
+  "Copying files with io.Copy"
  ],
  "python": [
   "print and f-strings",

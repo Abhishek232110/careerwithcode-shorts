@@ -1,0 +1,154 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 1,
+ "scenes": [
+  {
+   "title": [
+    {
+     "text": "Is the file there?",
+     "box": "red"
+    },
+    {
+     "text": "Go Part 59",
+     "box": "yellow"
+    }
+   ],
+   "image": {
+    "type": "code",
+    "file": "main.go",
+    "lines": [
+     "func exists(path string) bool {",
+     "    _, err := os.Stat(path)",
+     "    return !errors.Is(err,",
+     "        fs.ErrNotExist)",
+     "}"
+    ],
+    "highlight": [
+     1
+    ]
+   },
+   "face": "thinking",
+   "palette": "blue",
+   "say": "Is the file really there? This is Go, Part 59. Call o s dot Stat, then check the error with errors dot Is and f s dot ErrNotExist."
+  },
+  {
+   "title": [
+    {
+     "text": "Real output",
+     "box": "yellow"
+    },
+    {
+     "text": "true / false"
+    }
+   ],
+   "image": {
+    "type": "code",
+    "file": "terminal",
+    "lines": [
+     "exists(\"data/sales.csv\")",
+     "exists(\"data/missing.csv\")"
+    ],
+    "highlight": [
+     0
+    ],
+    "output": [
+     "true",
+     "false"
+    ]
+   },
+   "face": "happy",
+   "palette": "purple",
+   "say": "Run it. Sales dot csv is there, so we get true. Missing dot csv is not, so we get false."
+  },
+  {
+   "title": [
+    {
+     "text": "Bonus info",
+     "box": "yellow"
+    },
+    {
+     "text": "FileInfo"
+    }
+   ],
+   "image": {
+    "type": "code",
+    "file": "main.go",
+    "lines": [
+     "info, err := os.Stat(\"data/sales.csv\")",
+     "fmt.Println(info.Name(),",
+     "    info.Size(), info.IsDir())",
+     "dir, _ := os.Stat(\"data\")",
+     "fmt.Println(dir.IsDir())"
+    ],
+    "highlight": [
+     0
+    ],
+    "output": [
+     "sales.csv 29 false",
+     "true"
+    ]
+   },
+   "face": "happy",
+   "palette": "orange",
+   "say": "Stat also gives you file info for free. The name, the size in bytes, and is it a folder. Our file is 29 bytes, and data is a folder."
+  },
+  {
+   "title": [
+    {
+     "text": "Read the error",
+     "box": "red"
+    },
+    {
+     "text": "do not ignore it"
+    }
+   ],
+   "image": {
+    "type": "code",
+    "file": "main.go",
+    "lines": [
+     "_, err := os.Stat(\"nope.csv\")",
+     "fmt.Println(err)"
+    ],
+    "highlight": [
+     1
+    ],
+    "output": [
+     "stat nope.csv: no such file",
+     "or directory"
+    ]
+   },
+   "face": "worried",
+   "palette": "purple",
+   "say": "Careful! Never throw the error away. It tells you exactly what went wrong, like no such file or directory."
+  },
+  {
+   "title": [
+    {
+     "text": "Recap",
+     "box": "yellow"
+    },
+    {
+     "text": "Part 59",
+     "color": "yellow"
+    }
+   ],
+   "image": {
+    "type": "check",
+    "kind": "check",
+    "items": [
+     "os.Stat(path)",
+     "errors.Is(err, fs.ErrNotExist)",
+     "Name, Size, IsDir",
+     "read the error"
+    ]
+   },
+   "banner": "Next: Part 60 - copy a file with io.Copy",
+   "note": "Stat or Open?\nPick 1!",
+   "face": "happy",
+   "palette": "blue",
+   "say": "To check a file, Stat or Open? Pick one in the comments! Next time, copying a file with i o dot Copy. Follow CareerWithCode."
+  }
+ ]
+}
