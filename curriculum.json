@@ -60,7 +60,8 @@
   "Building file paths with filepath.Join",
   "Finding files with filepath.Glob",
   "Checking if a file exists with os.Stat",
-  "Copying files with io.Copy"
+  "Copying files with io.Copy",
+  "Temporary files with os.CreateTemp"
  ],
  "python": [
   "print and f-strings",

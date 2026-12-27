@@ -1,0 +1,30 @@
+{
+ "voice": "am_michael", "speed": 1.0, "theme": "light", "still_scene": 1,
+ "scenes": [
+  {"title": [{"text": "One call copies!", "box": "red"}, {"text": "Go Part 60", "box": "yellow"}],
+   "image": {"type": "check", "kind": "steps", "items": ["Open the source file", "Create the new file", "io.Copy(out, in)"]},
+   "face": "happy", "palette": "blue",
+   "say": "One call copies any file! This is Go, Part 60. Open the source, create the new file, then let i o dot Copy move the bytes."},
+  {"title": [{"text": "copyFile", "box": "yellow"}, {"text": "Open, Create, Copy"}],
+   "image": {"type": "code", "file": "main.go",
+             "lines": ["in, err := os.Open(src)", "defer in.Close()", "out, err := os.Create(dst)", "defer out.Close()", "return io.Copy(out, in)"],
+             "highlight": [4]},
+   "face": "thinking", "palette": "orange",
+   "say": "o s dot Open reads the source. o s dot Create makes the new file. Defer closes both. Then i o dot Copy, out first, then in."},
+  {"title": [{"text": "Real output", "box": "yellow"}, {"text": "30 bytes"}],
+   "image": {"type": "code", "file": "main.go",
+             "lines": ["n, err := copyFile(\"data/sales.csv\",", "    \"data/backup.csv\")", "fmt.Println(n, err)"],
+             "highlight": [2], "output": ["30 <nil>"]},
+   "face": "happy", "palette": "purple",
+   "say": "Run it. It copied 30 bytes, and the error is nil. The backup file is ready."},
+  {"title": [{"text": "Watch out!", "box": "red"}, {"text": "dst comes first"}],
+   "image": {"type": "check", "kind": "cross", "items": ["io.Copy(in, out) is wrong", "Ignoring the error", "Forgetting Close"]},
+   "face": "worried", "palette": "blue",
+   "say": "Careful! Destination comes first, source second. Always check the error, and always close your files."},
+  {"title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 60", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check", "items": ["os.Open the source", "os.Create the copy", "io.Copy(dst, src)", "check err, Close"]},
+   "banner": "Next: Part 61 - temp files", "note": "Copy or Rename?\nPick 1!",
+   "face": "happy", "palette": "orange",
+   "say": "To back up a file, Copy or Rename? Pick one in the comments! Next time, temporary files with o s dot CreateTemp. Follow CareerWithCode."}
+ ]
+}
