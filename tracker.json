@@ -1672,6 +1672,20 @@
    "duration_s": 45.8,
    "youtube_unposted": true,
    "note": "curriculum data_analytics ended at Part 40; appended Part 41 'SQL LEFT JOIN: find customers with no orders'."
+  },
+  {
+   "date": "2026-12-27",
+   "slot": "morning-qa",
+   "time_ist": "09:00",
+   "title": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+   "spec": "specs/2026-12-27_0900_morning-qa-stat-distinct-foreignkeys.json",
+   "video": "shorts/2026-12-27_0900_morning-qa-stat-distinct-foreignkeys.mp4",
+   "duration_s": 42.7,
+   "youtube_id": null,
+   "youtube_error": "8 upload_video tries 09:00-09:16 IST: 5x '429 Too Many Requests', 3x 'This action has been throttled without retry.' (channel UCZ6m5Lh_vmFjOLL_RAHNTxw confirmed, search forMine checked, no duplicate)",
+   "facebook_id": "1504853738444363",
+   "yt_first_comment": "not posted (no YouTube video)",
+   "fb_first_comment": "no Zapier action"
   }
  ],
  "inspiring": {
@@ -2023,6 +2037,13 @@
     "da_part": "Part 39: SQL HAVING: filter groups after GROUP BY",
     "interview": "Does Go support default parameter values: yes or no?",
     "status": "posted Facebook 09:00 IST; YouTube NOT posted: Zapier throttle on all 8 upload_video tries (09:00-09:15 IST: 5x 429, 3x throttled without retry)"
+   },
+   {
+    "date": "2026-12-27",
+    "go_part": "Part 59: Checking if a file exists with os.Stat",
+    "da_part": "Part 40: SQL COUNT DISTINCT: count unique values",
+    "interview": "Can one SQL table have more than one foreign key: yes or no?",
+    "status": "posted Facebook 09:00 IST; YouTube NOT posted: Zapier throttle on all 8 upload_video tries (09:00-09:16 IST: 5x 429, 3x throttled without retry)"
    }
   ],
   "interview_asked": [
@@ -2074,7 +2095,8 @@
    "Can a primary key column hold NULL: yes or no?",
    "Does Go have classes: yes or no?",
    "Are SQL keywords case sensitive (select vs SELECT): yes or no?",
-   "Does Go support default parameter values: yes or no?"
+   "Does Go support default parameter values: yes or no?",
+   "Can one SQL table have more than one foreign key: yes or no?"
   ]
  }
 }

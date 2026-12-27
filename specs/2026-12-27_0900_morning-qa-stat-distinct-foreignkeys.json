@@ -1,0 +1,53 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 1,
+ "title_yt": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+ "scenes": [
+  {
+   "title": [{"text": "3 questions", "box": "red"}, {"text": "Get all 3?"}, {"text": "Morning Quiz", "box": "yellow"}],
+   "image": {"type": "check", "kind": "steps", "items": ["Go: os.Stat", "Data: COUNT DISTINCT", "Interview: foreign keys"]},
+   "face": "happy", "palette": "orange",
+   "say": "Three questions. Can you get all three? Morning quiz!"
+  },
+  {
+   "title": [{"text": "Q1 Go", "box": "yellow"}, {"text": "file missing. what prints?"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["// notes.txt does not exist", "_, err := os.Stat(\"notes.txt\")", "fmt.Println(err == nil,", "    errors.Is(err, os.ErrNotExist))"], "highlight": [1], "output": ["???"]},
+   "face": "thinking", "palette": "blue",
+   "say": "Question one. The file is missing. What prints? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 1", "box": "yellow"}, {"text": "false true"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["$ go run main.go"], "output": ["false true"]},
+   "face": "happy", "palette": "purple",
+   "say": "False, true! The error is not nil, and it is the not exist error."
+  },
+  {
+   "title": [{"text": "Q2 Data", "box": "yellow"}, {"text": "what number?"}],
+   "image": {"type": "code", "file": "quiz.sql", "lines": ["-- customer: Ravi, Asha, Ravi,", "--           Neha, Asha, Ravi", "SELECT COUNT(DISTINCT customer)", "FROM orders;"], "highlight": [2], "output": ["?"]},
+   "face": "thinking", "palette": "orange",
+   "say": "Question two. Six orders from these customers. What number comes back? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 2", "box": "yellow"}, {"text": "3"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["sqlite> SELECT COUNT(DISTINCT customer) ..."], "output": ["3"]},
+   "face": "happy", "palette": "blue",
+   "say": "Three! Ravi, Asha and Neha. Distinct counts each name once."
+  },
+  {
+   "title": [{"text": "Q3 Interview", "box": "red"}, {"text": "yes or no?"}],
+   "image": {"type": "code", "file": "orders.sql", "lines": ["CREATE TABLE orders (", "  id INT PRIMARY KEY,", "  customer_id INT REFERENCES customers(id),", "  product_id INT REFERENCES products(id)", ");"], "highlight": [2, 3]},
+   "face": "thinking", "palette": "purple",
+   "say": "Interview question. Can one table have more than one foreign key? Yes or no? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 3", "box": "yellow"}, {"text": "YES"}],
+   "image": {"type": "check", "kind": "check", "items": ["Q1: false true", "Q2: 3 customers", "Q3: yes, many foreign keys", "orders links customers + products"]},
+   "banner": "Follow CareerWithCode",
+   "note": "How many?\n1, 2 or 3?",
+   "face": "happy", "palette": "orange",
+   "say": "Yes! Orders can link to customers and products. How many did you get? One, two or three? Follow CareerWithCode!"
+  }
+ ]
+}
