@@ -1,0 +1,50 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 3,
+ "scenes": [
+  {
+   "title": [{"text": "Who never ordered?", "box": "red"}, {"text": "Data Analytics 41", "box": "yellow"}],
+   "image": {"type": "table", "file": "customers", "cols": ["id", "name"], "rows": [["1", "Asha"], ["2", "Ravi"], ["3", "Neha"], ["4", "Kiran"]], "bad": [[2, -1], [3, -1]], "bad_label": "NO ORDER"},
+   "face": "thinking", "palette": "blue",
+   "say": "Who never placed an order? Let's find out! This is Data Analytics, Part 41: SQL LEFT JOIN. We have four customers."
+  },
+  {
+   "title": [{"text": "Normal JOIN", "box": "red"}, {"text": "drops people"}],
+   "image": {"type": "code", "file": "join.sql", "lines": ["SELECT c.name, o.amount", "FROM customers c", "JOIN orders o", "  ON o.customer_id = c.id;"], "highlight": [2],
+     "output": ["Asha | 200", "Asha | 500", "Ravi | 300"]},
+   "face": "worried", "palette": "orange",
+   "say": "A normal JOIN only keeps matches. Neha and Kiran have no orders, so they just disappear."
+  },
+  {
+   "title": [{"text": "LEFT JOIN", "box": "yellow"}, {"text": "keeps everyone"}],
+   "image": {"type": "code", "file": "left.sql", "lines": ["SELECT c.name, o.amount", "FROM customers c", "LEFT JOIN orders o", "  ON o.customer_id = c.id;"], "highlight": [2],
+     "output": ["Asha  | 200", "Asha  | 500", "Ravi  | 300", "Neha  | NULL", "Kiran | NULL"]},
+   "face": "happy", "palette": "purple",
+   "say": "LEFT JOIN keeps every customer from the left table. No order? You get NULL instead."
+  },
+  {
+   "title": [{"text": "The trick", "box": "yellow"}, {"text": "IS NULL"}],
+   "image": {"type": "code", "file": "no_orders.sql", "lines": ["SELECT c.name", "FROM customers c", "LEFT JOIN orders o", "  ON o.customer_id = c.id", "WHERE o.id IS NULL;"], "highlight": [4],
+     "output": ["Neha", "Kiran"]},
+   "face": "happy", "palette": "blue",
+   "say": "Now add WHERE order id IS NULL. Boom! Neha and Kiran, the customers with no orders."
+  },
+  {
+   "title": [{"text": "4 customers", "box": "yellow"}, {"text": "who ordered?"}],
+   "image": {"type": "chart", "title": "Customers", "highlight": 1,
+             "bars": [["Ordered", 2], ["No orders", 2]]},
+   "face": "thinking", "palette": "orange",
+   "say": "Two bought, two never did. Send those two a discount!"
+  },
+  {
+   "title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 41", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check", "items": ["JOIN keeps matches only", "LEFT JOIN keeps all left", "No match = NULL", "IS NULL finds missing"]},
+   "banner": "Next: Part 42 - SQL CASE WHEN",
+   "note": "LEFT or INNER?\nPick 1!",
+   "face": "happy", "palette": "purple",
+   "say": "Which JOIN keeps every customer, LEFT or INNER? Pick one in the comments! Follow CareerWithCode for Part 42."
+  }
+ ]
+}

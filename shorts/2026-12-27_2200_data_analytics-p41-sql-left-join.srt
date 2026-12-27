@@ -1,0 +1,96 @@
+1
+00:00:00,250 --> 00:00:01,678
+Who never placed an order?
+
+2
+00:00:01,898 --> 00:00:02,899
+Let's find out!
+
+3
+00:00:03,119 --> 00:00:05,594
+This is Data Analytics, Part
+
+4
+00:00:05,594 --> 00:00:07,185
+41: SQL LEFT JOIN.
+
+5
+00:00:07,405 --> 00:00:08,829
+We have four customers.
+
+6
+00:00:09,549 --> 00:00:10,501
+A normal JOIN
+
+7
+00:00:10,501 --> 00:00:11,892
+only keeps matches.
+
+8
+00:00:12,112 --> 00:00:13,572
+Neha and Kiran have no
+
+9
+00:00:13,572 --> 00:00:15,630
+orders, so they just disappear.
+
+10
+00:00:16,350 --> 00:00:18,108
+LEFT JOIN keeps every customer
+
+11
+00:00:18,108 --> 00:00:19,280
+from the left table.
+
+12
+00:00:19,500 --> 00:00:20,380
+No order?
+
+13
+00:00:20,600 --> 00:00:21,895
+You get NULL instead.
+
+14
+00:00:22,615 --> 00:00:23,840
+Now add WHERE order
+
+15
+00:00:23,840 --> 00:00:24,549
+id IS NULL.
+
+16
+00:00:24,769 --> 00:00:25,381
+Boom!
+
+17
+00:00:25,601 --> 00:00:26,939
+Neha and Kiran, the
+
+18
+00:00:26,939 --> 00:00:28,699
+customers with no orders.
+
+19
+00:00:29,419 --> 00:00:30,879
+Two bought, two never did.
+
+20
+00:00:31,099 --> 00:00:32,467
+Send those two a discount!
+
+21
+00:00:33,419 --> 00:00:34,805
+Which JOIN keeps every
+
+22
+00:00:34,805 --> 00:00:36,317
+customer, LEFT or INNER?
+
+23
+00:00:36,537 --> 00:00:37,916
+Pick one in the comments!
+
+24
+00:00:38,136 --> 00:00:40,665
+Follow CareerWithCode for Part 42.
+
