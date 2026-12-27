@@ -1,0 +1,108 @@
+1
+00:00:00,250 --> 00:00:01,904
+One call copies any file!
+
+2
+00:00:02,124 --> 00:00:03,772
+This is Go, Part 60.
+
+3
+00:00:03,992 --> 00:00:05,593
+Open the source, create
+
+4
+00:00:05,593 --> 00:00:06,847
+the new file, then
+
+5
+00:00:06,847 --> 00:00:07,612
+let i o dot
+
+6
+00:00:07,612 --> 00:00:09,005
+Copy move the bytes.
+
+7
+00:00:09,725 --> 00:00:10,607
+o s dot Open
+
+8
+00:00:10,607 --> 00:00:11,857
+reads the source.
+
+9
+00:00:12,077 --> 00:00:13,019
+o s dot Create
+
+10
+00:00:13,019 --> 00:00:14,297
+makes the new file.
+
+11
+00:00:14,517 --> 00:00:15,869
+Defer closes both.
+
+12
+00:00:16,089 --> 00:00:17,354
+Then i o dot Copy,
+
+13
+00:00:17,354 --> 00:00:18,691
+out first, then in.
+
+14
+00:00:19,411 --> 00:00:20,077
+Run it.
+
+15
+00:00:20,297 --> 00:00:21,843
+It copied 30 bytes, and
+
+16
+00:00:21,843 --> 00:00:22,986
+the error is nil.
+
+17
+00:00:23,206 --> 00:00:24,712
+The backup file is ready.
+
+18
+00:00:25,432 --> 00:00:26,095
+Careful!
+
+19
+00:00:26,315 --> 00:00:28,780
+Destination comes first, source second.
+
+20
+00:00:29,000 --> 00:00:30,690
+Always check the error, and
+
+21
+00:00:30,690 --> 00:00:32,192
+always close your files.
+
+22
+00:00:32,912 --> 00:00:33,665
+To back up a
+
+23
+00:00:33,665 --> 00:00:34,984
+file, Copy or Rename?
+
+24
+00:00:35,204 --> 00:00:36,582
+Pick one in the comments!
+
+25
+00:00:36,802 --> 00:00:39,177
+Next time, temporary files with
+
+26
+00:00:39,177 --> 00:00:40,632
+o s dot CreateTemp.
+
+27
+00:00:40,852 --> 00:00:42,355
+Follow CareerWithCode.
+
