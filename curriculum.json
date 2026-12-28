@@ -61,7 +61,8 @@
     "Finding files with filepath.Glob",
     "Checking if a file exists with os.Stat",
     "Copying files with io.Copy",
-    "Temporary files with os.CreateTemp"
+    "Temporary files with os.CreateTemp",
+    "Temporary folders with os.MkdirTemp"
   ],
   "python": [
     "print and f-strings",

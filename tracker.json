@@ -2,7 +2,7 @@
   "_note": "Updated automatically after every post. Edit next_part to jump a series forward/back.",
   "series": {
     "go": {
-      "next_part": 61,
+      "next_part": 62,
       "posted": [
         "Part 1: Hello World and package main",
         "Part 2: Variables: var vs :=",
@@ -63,7 +63,8 @@
         "Part 57: Building file paths with filepath.Join",
         "Part 58: Finding files with filepath.Glob",
         "Part 59: Checking if a file exists with os.Stat",
-        "Part 60: Copying files with io.Copy"
+        "Part 60: Copying files with io.Copy",
+        "Part 61: Temporary files with os.CreateTemp"
       ]
     },
     "python": {
@@ -156,35 +157,6 @@
     ]
   },
   "log": [
-    {
-      "date": "2026-11-24",
-      "slot": "data_analytics",
-      "time": "22:00",
-      "title": "Data Analytics Part 9: SQL for analysts: SELECT and WHERE #shorts",
-      "video": "2026-11-08_2200_data_analytics-p09-sql-select-where.mp4",
-      "spec": "specs/2026-11-08_2200_data_analytics-p09-sql-select-where.json",
-      "status": "not posted: Zapier task limit reached (failed at the YouTube channel check, 21:48 IST; not retried per runbook). Part 9 video ready in shorts/ (reused, not re-rendered); next_part left at 9.",
-      "youtube": "not posted: Zapier task limit reached",
-      "facebook": "not posted: Zapier task limit reached",
-      "instagram": "skipped",
-      "first_comments": "not posted"
-    },
-    {
-      "date": "2026-11-25",
-      "slot": "morning-qa",
-      "time": "09:00",
-      "title": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
-      "video": "2026-11-25_0900_morning-qa-switch-pivotrows-absref.mp4",
-      "spec": "specs/2026-11-25_0900_morning-qa-switch-pivotrows-absref.json",
-      "duration_s": 57.8,
-      "go_part": "Part 10: Switch without break",
-      "da_part": "Part 7: Pivot tables (rows per unique region)",
-      "interview": "Excel A1 vs $A$1: which stays fixed when copied?",
-      "status": "Facebook posted 09:00 IST. YouTube not posted: 2 tries returned Zapier 429 Too Many Requests (09:00, 09:02); a 3rd retry at 09:04 was blocked by the session's safety check. Uploads list checked: no duplicate. Zapier task limit is lifted (channel check worked 08:37).",
-      "youtube": "not posted: Zapier 429 Too Many Requests (x2), retry blocked",
-      "facebook": "1485646346999468",
-      "first_comments": "youtube: none (no video); fb first comment: no Zapier action"
-    },
     {
       "date": "2026-11-25",
       "slot": "go",
@@ -1697,6 +1669,25 @@
       "posted_ist": "09:00",
       "duration_s": 38.5,
       "youtube_unposted": true
+    },
+    {
+      "date": "2026-12-28",
+      "slot": "go",
+      "title": "Go Part 61: Temp Files with os.CreateTemp #shorts",
+      "tone": "Friendly teacher",
+      "hook_format": "quiz",
+      "video": "2026-12-28_2130_go-p61-os-createtemp.mp4",
+      "spec": "specs/2026-12-28_2130_go-p61-os-createtemp.json",
+      "status": "partial: facebook posted, youtube not posted",
+      "youtube_id": null,
+      "youtube_error": "Zapier upload_video: 'This action has been throttled without retry.' (2 tries at 21:30-21:32 IST; channel UCZ6m5Lh_vmFjOLL_RAHNTxw confirmed, search forMine checked, no duplicate; 4th Go slot in a row)",
+      "facebook_id": "1537142275014260",
+      "yt_first_comment": "not posted (no YouTube video)",
+      "fb_first_comment": "no Zapier action",
+      "posted_ist": "21:30",
+      "duration_s": 45.2,
+      "youtube_unposted": true,
+      "note": "appended Part 62 'Temporary folders with os.MkdirTemp' to curriculum (list had run out)."
     }
   ],
   "inspiring": {
