@@ -1,0 +1,50 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 3,
+ "scenes": [
+  {
+   "title": [{"text": "2 totals, 1 query?", "box": "red"}, {"text": "Data Analytics 42", "box": "yellow"}],
+   "image": {"type": "table", "file": "orders", "cols": ["id", "amount", "status"], "rows": [["1", "200", "paid"], ["2", "500", "paid"], ["3", "300", "refunded"], ["4", "400", "paid"], ["5", "100", "refunded"]], "bad": [[2, 2], [4, 2]], "blank_label": ""},
+   "face": "thinking", "palette": "blue",
+   "say": "Two totals with just one query? Yes! This is Data Analytics, Part 42: CASE WHEN inside SUM. Here are five orders."
+  },
+  {
+   "title": [{"text": "Plain SUM", "box": "red"}, {"text": "mixes it all"}],
+   "image": {"type": "code", "file": "total.sql", "lines": ["SELECT SUM(amount)", "FROM orders;"], "highlight": [0],
+     "output": ["1500"]},
+   "face": "worried", "palette": "orange",
+   "say": "A plain SUM gives fifteen hundred. But that mixes paid orders and refunds together."
+  },
+  {
+   "title": [{"text": "CASE in SUM", "box": "yellow"}, {"text": "split it"}],
+   "image": {"type": "code", "file": "split.sql", "lines": ["SELECT", " SUM(CASE WHEN status = 'paid'", "     THEN amount ELSE 0 END) AS paid,", " SUM(CASE WHEN status = 'refunded'", "     THEN amount ELSE 0 END) AS refunded", "FROM orders;"], "highlight": [1, 3],
+     "output": ["paid | refunded", "1100 | 400"]},
+   "face": "happy", "palette": "purple",
+   "say": "Put CASE WHEN inside SUM. Paid rows add their amount, other rows add zero. So paid is eleven hundred, and refunded is four hundred."
+  },
+  {
+   "title": [{"text": "Paid vs refund", "box": "yellow"}],
+   "image": {"type": "chart", "title": "Order amount", "highlight": 1,
+             "bars": [["Paid", 1100], ["Refunded", 400]]},
+   "face": "happy", "palette": "blue",
+   "say": "Now the chart is clear. Eleven hundred paid, four hundred refunded."
+  },
+  {
+   "title": [{"text": "Bonus", "box": "yellow"}, {"text": "count with it"}],
+   "image": {"type": "code", "file": "count.sql", "lines": ["SELECT", " SUM(CASE WHEN status = 'paid'", "     THEN 1 ELSE 0 END) AS paid_orders,", " COUNT(*) AS all_orders", "FROM orders;"], "highlight": [1],
+     "output": ["paid_orders | all_orders", "3 | 5"]},
+   "face": "thinking", "palette": "orange",
+   "say": "Bonus trick: use THEN one to count. Three paid orders out of five."
+  },
+  {
+   "title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 42", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check", "items": ["Plain SUM mixes all rows", "CASE WHEN picks the rows", "ELSE 0 skips the rest", "THEN 1 counts rows"]},
+   "banner": "Next: Part 43 - SQL percent of total",
+   "note": "CASE or WHERE?\nPick 1!",
+   "face": "happy", "palette": "purple",
+   "say": "Both totals in one query: CASE or WHERE? Pick one in the comments! Follow CareerWithCode for Part 43."
+  }
+ ]
+}
