@@ -1,0 +1,116 @@
+1
+00:00:00,250 --> 00:00:00,958
+Where does a
+
+2
+00:00:00,958 --> 00:00:01,726
+temp file go?
+
+3
+00:00:01,946 --> 00:00:03,858
+This is Go, Part 61.
+
+4
+00:00:04,078 --> 00:00:05,765
+o s dot CreateTemp makes
+
+5
+00:00:05,765 --> 00:00:07,242
+a brand new file with
+
+6
+00:00:07,242 --> 00:00:08,718
+a unique name, in the
+
+7
+00:00:08,718 --> 00:00:09,562
+temp folder.
+
+8
+00:00:10,282 --> 00:00:11,587
+Empty quotes mean the
+
+9
+00:00:11,587 --> 00:00:12,769
+system temp folder.
+
+10
+00:00:12,989 --> 00:00:15,057
+The star becomes random digits.
+
+11
+00:00:15,277 --> 00:00:17,269
+Defer Remove deletes the file,
+
+12
+00:00:17,269 --> 00:00:18,996
+and defer Close closes it.
+
+13
+00:00:19,716 --> 00:00:20,382
+Run it.
+
+14
+00:00:20,602 --> 00:00:21,974
+The file lands in
+
+15
+00:00:21,974 --> 00:00:23,426
+slash tmp, and the
+
+16
+00:00:23,426 --> 00:00:25,523
+star became random digits.
+
+17
+00:00:25,743 --> 00:00:26,751
+Run again and you
+
+18
+00:00:26,751 --> 00:00:27,639
+get a new name.
+
+19
+00:00:28,359 --> 00:00:29,023
+Careful!
+
+20
+00:00:29,243 --> 00:00:30,389
+Temp files are not
+
+21
+00:00:30,389 --> 00:00:31,409
+deleted for you.
+
+22
+00:00:31,629 --> 00:00:33,005
+Always remove them, and
+
+23
+00:00:33,005 --> 00:00:34,381
+always check the error.
+
+24
+00:00:35,101 --> 00:00:36,284
+For a scratch file,
+
+25
+00:00:36,284 --> 00:00:37,219
+Temp or Create?
+
+26
+00:00:37,439 --> 00:00:38,818
+Pick one in the comments!
+
+27
+00:00:39,038 --> 00:00:41,443
+Next time, temp folders with
+
+28
+00:00:41,443 --> 00:00:42,989
+o s dot MkdirTemp.
+
+29
+00:00:43,209 --> 00:00:44,712
+Follow CareerWithCode.
+
