@@ -1,0 +1,104 @@
+1
+00:00:00,250 --> 00:00:01,210
+Two totals with
+
+2
+00:00:01,210 --> 00:00:02,171
+just one query?
+
+3
+00:00:02,391 --> 00:00:03,003
+Yes!
+
+4
+00:00:03,223 --> 00:00:05,380
+This is Data Analytics, Part
+
+5
+00:00:05,380 --> 00:00:07,307
+42: CASE WHEN inside SUM.
+
+6
+00:00:07,527 --> 00:00:08,836
+Here are five orders.
+
+7
+00:00:09,556 --> 00:00:10,349
+A plain SUM
+
+8
+00:00:10,349 --> 00:00:11,935
+gives fifteen hundred.
+
+9
+00:00:12,155 --> 00:00:13,319
+But that mixes paid
+
+10
+00:00:13,319 --> 00:00:15,034
+orders and refunds together.
+
+11
+00:00:15,754 --> 00:00:17,376
+Put CASE WHEN inside SUM.
+
+12
+00:00:17,596 --> 00:00:19,460
+Paid rows add their amount,
+
+13
+00:00:19,460 --> 00:00:20,840
+other rows add zero.
+
+14
+00:00:21,060 --> 00:00:22,908
+So paid is eleven hundred,
+
+15
+00:00:22,908 --> 00:00:24,970
+and refunded is four hundred.
+
+16
+00:00:25,690 --> 00:00:27,083
+Now the chart is clear.
+
+17
+00:00:27,303 --> 00:00:28,715
+Eleven hundred paid,
+
+18
+00:00:28,715 --> 00:00:30,269
+four hundred refunded.
+
+19
+00:00:30,989 --> 00:00:32,494
+Bonus trick: use THEN
+
+20
+00:00:32,494 --> 00:00:33,425
+one to count.
+
+21
+00:00:33,645 --> 00:00:34,683
+Three paid orders
+
+22
+00:00:34,683 --> 00:00:35,415
+out of five.
+
+23
+00:00:36,135 --> 00:00:37,496
+Both totals in one
+
+24
+00:00:37,496 --> 00:00:39,083
+query: CASE or WHERE?
+
+25
+00:00:39,303 --> 00:00:40,682
+Pick one in the comments!
+
+26
+00:00:40,902 --> 00:00:43,503
+Follow CareerWithCode for Part 43.
+
