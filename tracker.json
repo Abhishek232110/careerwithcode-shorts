@@ -77,7 +77,7 @@
    ]
   },
   "data_analytics": {
-   "next_part": 43,
+   "next_part": 44,
    "posted": [
     "Part 1: What is Data Analytics? (the 4 steps)",
     "Part 2: Types of data: numbers, text, dates, categories",
@@ -120,7 +120,8 @@
     "Part 39: SQL HAVING: filter groups after GROUP BY",
     "Part 40: SQL COUNT DISTINCT: count unique values",
     "Part 41: SQL LEFT JOIN: find customers with no orders",
-    "Part 42: SQL CASE WHEN inside SUM: conditional totals in one query"
+    "Part 42: SQL CASE WHEN inside SUM: conditional totals in one query",
+    "Part 43: SQL percent of total: each group's share with SUM() OVER ()"
    ]
   }
  },
@@ -159,22 +160,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-11-26",
-   "slot": "go",
-   "time": "21:30",
-   "title": "Go Part 29: Custom errors and errors.Is #shorts",
-   "tone": "friendly teacher",
-   "hook_format": "myth-vs-fact",
-   "video": "2026-11-26_2130_go-p29-custom-errors-errors-is.mp4",
-   "spec": "specs/2026-11-26_2130_go-p29-custom-errors-errors-is.json",
-   "duration_s": 48.8,
-   "status": "partial: Facebook video posted 21:30 IST (page 926523670552408). YouTube NOT posted: upload_video 'throttled without retry' at 21:30 IST (channel UCZ6m5Lh_vmFjOLL_RAHNTxw verified); the one retry was blocked by the session's permission check. Uploads checked after: no Part 29 on YouTube, no duplicate. next_part moved to 30 so Facebook doesn't get Part 29 twice; Part 29 YouTube upload still pending (video in shorts/).",
-   "youtube": "not posted: Zapier throttled (pending)",
-   "facebook": "1546184410903479",
-   "instagram": "skipped",
-   "first_comments": "youtube: none (not uploaded); fb first comment: no Zapier action"
-  },
   {
    "date": "2026-11-26",
    "slot": "data_analytics",
@@ -1695,6 +1680,25 @@
    "duration_s": 48.6,
    "youtube_unposted": true,
    "note": "appended Part 63 'Environment variables with os.Getenv and os.LookupEnv' to curriculum (list had run out)."
+  },
+  {
+   "date": "2026-12-29",
+   "slot": "data_analytics",
+   "title": "Data Analytics Part 43: SQL Percent of Total with SUM() OVER () #shorts",
+   "tone": "Friendly teacher",
+   "hook_format": "question",
+   "video": "2026-12-29_2200_data_analytics-p43-sql-percent-of-total.mp4",
+   "spec": "specs/2026-12-29_2200_data_analytics-p43-sql-percent-of-total.json",
+   "status": "partial: facebook posted, youtube not posted",
+   "youtube_id": null,
+   "youtube_error": "Zapier upload_video: 'This action has been throttled without retry.' (2 tries at 22:00-22:02 IST; channel UCZ6m5Lh_vmFjOLL_RAHNTxw confirmed, search forMine checked, no duplicate; last successful YouTube upload 2026-12-21)",
+   "facebook_id": "1591101187413185",
+   "yt_first_comment": "not posted (no YouTube video)",
+   "fb_first_comment": "no Zapier action",
+   "posted_ist": "22:00",
+   "duration_s": 40.4,
+   "youtube_unposted": true,
+   "note": "appended Part 44 'SQL running total: SUM() OVER (ORDER BY)' to curriculum (list had run out)."
   }
  ],
  "inspiring": {

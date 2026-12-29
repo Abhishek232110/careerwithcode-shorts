@@ -1,0 +1,43 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 3,
+ "scenes": [
+  {
+   "title": [{"text": "South's share?", "box": "red"}, {"text": "Data Analytics 43", "box": "yellow"}],
+   "image": {"type": "table", "file": "sales", "cols": ["region", "total"], "rows": [["North", "400"], ["South", "1000"], ["East", "200"], ["West", "400"]], "bad": [], "blank_label": ""},
+   "face": "thinking", "palette": "blue",
+   "say": "What percent of sales is South? This is Data Analytics, Part 43: percent of total in SQL. Here are four regions."
+  },
+  {
+   "title": [{"text": "Plain SUM", "box": "red"}, {"text": "one row only"}],
+   "image": {"type": "code", "file": "wrong.sql", "lines": ["SELECT region,", " 100 * total / SUM(total) AS pct", "FROM sales;"], "highlight": [1],
+     "output": ["region | pct", "North | 20"]},
+   "face": "worried", "palette": "orange",
+   "say": "A plain SUM squashes everything into one row. We only get North. The other regions are gone."
+  },
+  {
+   "title": [{"text": "SUM OVER ()", "box": "yellow"}, {"text": "keeps every row"}],
+   "image": {"type": "code", "file": "share.sql", "lines": ["SELECT region,", " ROUND(100.0 * total", "   / SUM(total) OVER (), 1) AS pct", "FROM sales", "ORDER BY pct DESC;"], "highlight": [2],
+     "output": ["region | pct", "South | 50.0", "North | 20.0", "West | 20.0", "East | 10.0"]},
+   "face": "happy", "palette": "purple",
+   "say": "Add OVER with empty brackets. Now SUM is the grand total, two thousand, on every row. So South is fifty percent."
+  },
+  {
+   "title": [{"text": "Share of sales", "box": "yellow"}],
+   "image": {"type": "chart", "title": "Percent of total", "highlight": 0,
+             "bars": [["South", 50], ["North", 20], ["West", 20], ["East", 10]]},
+   "face": "happy", "palette": "blue",
+   "say": "Now the chart is easy. South fifty, North and West twenty, East ten. It adds up to one hundred."
+  },
+  {
+   "title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 43", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check", "items": ["Plain SUM gives one row", "SUM() OVER () keeps all rows", "Divide by the grand total", "Use 100.0 for decimals"]},
+   "banner": "Next: Part 44 - SQL running total",
+   "note": "OVER or GROUP BY?\nPick 1!",
+   "face": "happy", "palette": "purple",
+   "say": "Grand total on every row: OVER or GROUP BY? Pick one in the comments! Follow CareerWithCode for Part 44."
+  }
+ ]
+}
