@@ -1,0 +1,55 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 1,
+ "scenes": [
+  {
+   "title": [{"text": "Need a scratch folder?", "box": "red"}, {"text": "Go Part 62", "box": "yellow"}],
+   "image": {"type": "check", "kind": "steps", "items": ["os.MkdirTemp(dir, pattern)", "Go picks a unique name", "os.RemoveAll when done"]},
+   "face": "thinking",
+   "palette": "blue",
+   "say": "Need a scratch folder for a minute? This is Go, Part 62. o s dot MkdirTemp makes a brand new folder with a unique name."
+  },
+  {
+   "title": [{"text": "MkdirTemp", "box": "yellow"}, {"text": "make, use, clean"}],
+   "image": {"type": "code", "file": "main.go", "lines": [
+     "dir, err := os.MkdirTemp(",
+     "    \"\", \"build-*\")",
+     "defer os.RemoveAll(dir)",
+     "p := filepath.Join(dir, \"a.txt\")",
+     "os.WriteFile(p, []byte(\"hi\"), 0644)",
+     "fmt.Println(dir)"], "highlight": [0, 1, 2]},
+   "face": "happy",
+   "palette": "orange",
+   "say": "Empty quotes mean the system temp folder. The star becomes random digits. Then we write a file inside it, and defer RemoveAll cleans everything up."
+  },
+  {
+   "title": [{"text": "Real output", "box": "yellow"}, {"text": "new name each run"}],
+   "image": {"type": "code", "file": "main.go", "lines": [
+     "fmt.Println(dir)",
+     "files, _ := os.ReadDir(dir)",
+     "fmt.Println(len(files), \"file inside\")"], "highlight": [0],
+     "output": ["/tmp/build-406678068", "1 file inside"]},
+   "face": "happy",
+   "palette": "purple",
+   "say": "Run it. The folder is slash tmp slash build, plus random digits, and it has one file inside. Run again and you get a new name."
+  },
+  {
+   "title": [{"text": "Remove vs", "box": "red"}, {"text": "RemoveAll"}],
+   "image": {"type": "check", "kind": "cross", "items": ["os.Remove fails if not empty", "Forgetting to clean up", "Ignoring the error"]},
+   "face": "worried",
+   "palette": "blue",
+   "say": "Careful! Plain Remove fails on a folder that still has files. Use RemoveAll, and always check the error."
+  },
+  {
+   "title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 62", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check", "items": ["os.MkdirTemp(\"\", \"x-*\")", "* = random digits", "filepath.Join for files", "defer os.RemoveAll"]},
+   "banner": "Next: Part 63 - env variables",
+   "note": "Remove or RemoveAll?\nPick 1!",
+   "face": "happy",
+   "palette": "orange",
+   "say": "To delete a full folder, Remove or RemoveAll? Pick one in the comments! Next time, environment variables with o s dot Getenv. Follow CareerWithCode."
+  }
+ ]
+}

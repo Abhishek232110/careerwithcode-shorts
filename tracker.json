@@ -2,7 +2,7 @@
  "_note": "Updated automatically after every post. Edit next_part to jump a series forward/back.",
  "series": {
   "go": {
-   "next_part": 62,
+   "next_part": 63,
    "posted": [
     "Part 1: Hello World and package main",
     "Part 2: Variables: var vs :=",
@@ -64,7 +64,8 @@
     "Part 58: Finding files with filepath.Glob",
     "Part 59: Checking if a file exists with os.Stat",
     "Part 60: Copying files with io.Copy",
-    "Part 61: Temporary files with os.CreateTemp"
+    "Part 61: Temporary files with os.CreateTemp",
+    "Part 62: Temporary folders with os.MkdirTemp"
    ]
   },
   "python": {
@@ -158,39 +159,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-11-25",
-   "slot": "data_analytics",
-   "time": "22:00",
-   "title": "Data Analytics Part 9: SQL SELECT and WHERE #shorts",
-   "tone": "friendly teacher",
-   "hook_format": "question",
-   "video": "2026-11-08_2200_data_analytics-p09-sql-select-where.mp4",
-   "spec": "specs/2026-11-08_2200_data_analytics-p09-sql-select-where.json",
-   "duration_s": 40.3,
-   "status": "Facebook posted (reel/video) at 22:00 IST; YouTube NOT posted: upload_video throttled by Zapier ('throttled without retry'), the one retry was blocked by the session's permission check. Checked the channel's uploads: no Part 9 on YouTube. next_part moved to 10 so Facebook doesn't get Part 9 twice; Part 9 YouTube upload still pending.",
-   "youtube": "not posted: Zapier throttled (pending)",
-   "facebook": "1832951531123549",
-   "instagram": "skipped",
-   "first_comments": "youtube: none (no video); fb first comment: no Zapier action"
-  },
-  {
-   "date": "2026-11-26",
-   "slot": "morning-qa",
-   "time": "09:00",
-   "title": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
-   "video": "2026-11-26_0900_morning-qa-errnil-where100-exported.mp4",
-   "spec": "specs/2026-11-26_0900_morning-qa-errnil-where100-exported.json",
-   "duration_s": 54.5,
-   "go_part": "Part 28: Errors as values (divide(8, 2) prints 4 <nil>)",
-   "da_part": "Part 9: SQL SELECT and WHERE (WHERE sales > 100 returns 3 names)",
-   "interview": "getName vs GetName: capital letter = exported",
-   "status": "Facebook reel posted 09:00 IST. YouTube not posted: 8 upload_video tries 09:00-09:16 IST all failed, tries 1-5 '429 (Too Many Requests)', tries 6-8 'This action has been throttled without retry.' Uploads playlist checked before every retry: no duplicate. Channel GET calls worked fine.",
-   "youtube": "not posted: Zapier 429 / throttled without retry (x8)",
-   "facebook": "1470985904529082",
-   "instagram": "skipped",
-   "first_comments": "youtube: none (no video); fb first comment: no Zapier action"
-  },
   {
    "date": "2026-11-26",
    "slot": "go",
@@ -1708,6 +1676,25 @@
    "posted_ist": "09:00",
    "duration_s": 41.3,
    "youtube_unposted": true
+  },
+  {
+   "date": "2026-12-29",
+   "slot": "go",
+   "title": "Go Part 62: Temp Folders with os.MkdirTemp #shorts",
+   "tone": "Friendly teacher",
+   "hook_format": "comparison",
+   "video": "2026-12-29_2130_go-p62-os-mkdirtemp.mp4",
+   "spec": "specs/2026-12-29_2130_go-p62-os-mkdirtemp.json",
+   "status": "partial: facebook posted, youtube not posted",
+   "youtube_id": null,
+   "youtube_error": "Zapier upload_video: 'This action has been throttled without retry.' (2 tries at 21:30-21:31 IST; channel UCZ6m5Lh_vmFjOLL_RAHNTxw confirmed, search forMine checked, no duplicate; 5th Go slot in a row, last successful YouTube upload 2026-12-21)",
+   "facebook_id": "1488290433473201",
+   "yt_first_comment": "not posted (no YouTube video)",
+   "fb_first_comment": "no Zapier action",
+   "posted_ist": "21:30",
+   "duration_s": 48.6,
+   "youtube_unposted": true,
+   "note": "appended Part 63 'Environment variables with os.Getenv and os.LookupEnv' to curriculum (list had run out)."
   }
  ],
  "inspiring": {

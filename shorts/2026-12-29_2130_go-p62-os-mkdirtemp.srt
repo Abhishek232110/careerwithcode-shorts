@@ -1,0 +1,120 @@
+1
+00:00:00,250 --> 00:00:01,292
+Need a scratch folder
+
+2
+00:00:01,292 --> 00:00:01,938
+for a minute?
+
+3
+00:00:02,158 --> 00:00:04,048
+This is Go, Part 62.
+
+4
+00:00:04,268 --> 00:00:06,071
+o s dot MkdirTemp makes
+
+5
+00:00:06,071 --> 00:00:07,875
+a brand new folder with
+
+6
+00:00:07,875 --> 00:00:08,973
+a unique name.
+
+7
+00:00:09,693 --> 00:00:10,998
+Empty quotes mean the
+
+8
+00:00:10,998 --> 00:00:12,180
+system temp folder.
+
+9
+00:00:12,400 --> 00:00:14,468
+The star becomes random digits.
+
+10
+00:00:14,688 --> 00:00:16,016
+Then we write a file
+
+11
+00:00:16,016 --> 00:00:18,007
+inside it, and defer RemoveAll
+
+12
+00:00:18,007 --> 00:00:19,401
+cleans everything up.
+
+13
+00:00:20,121 --> 00:00:20,788
+Run it.
+
+14
+00:00:21,008 --> 00:00:22,465
+The folder is slash
+
+15
+00:00:22,465 --> 00:00:24,076
+tmp slash build, plus
+
+16
+00:00:24,076 --> 00:00:25,686
+random digits, and it
+
+17
+00:00:25,686 --> 00:00:27,220
+has one file inside.
+
+18
+00:00:27,440 --> 00:00:28,447
+Run again and you
+
+19
+00:00:28,447 --> 00:00:29,336
+get a new name.
+
+20
+00:00:30,056 --> 00:00:30,719
+Careful!
+
+21
+00:00:30,939 --> 00:00:32,410
+Plain Remove fails on a
+
+22
+00:00:32,410 --> 00:00:34,201
+folder that still has files.
+
+23
+00:00:34,421 --> 00:00:35,958
+Use RemoveAll, and always
+
+24
+00:00:35,958 --> 00:00:36,942
+check the error.
+
+25
+00:00:37,662 --> 00:00:38,758
+To delete a full
+
+26
+00:00:38,758 --> 00:00:40,676
+folder, Remove or RemoveAll?
+
+27
+00:00:40,896 --> 00:00:42,275
+Pick one in the comments!
+
+28
+00:00:42,495 --> 00:00:45,251
+Next time, environment variables with
+
+29
+00:00:45,251 --> 00:00:46,368
+o s dot Getenv.
+
+30
+00:00:46,588 --> 00:00:48,091
+Follow CareerWithCode.
+
