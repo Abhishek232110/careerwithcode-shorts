@@ -1692,6 +1692,22 @@
    "duration_s": 44.0,
    "youtube_unposted": true,
    "note": "appended Part 43 'SQL percent of total' to curriculum (list had run out)."
+  },
+  {
+   "date": "2026-12-29",
+   "slot": "morning-qa",
+   "title": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+   "video": "2026-12-29_0900_morning-qa-createtemp-casesum-orderbyalias.mp4",
+   "spec": "specs/2026-12-29_0900_morning-qa-createtemp-casesum-orderbyalias.json",
+   "status": "partial: facebook posted, youtube not posted",
+   "youtube_id": null,
+   "youtube_error": "Zapier upload_video: 8 tries 09:00-09:16 IST all failed (5x '429 Too Many Requests', 3x 'This action has been throttled without retry.'); channel UCZ6m5Lh_vmFjOLL_RAHNTxw confirmed, search forMine checked, no duplicate",
+   "facebook_id": "1656101612367486",
+   "yt_first_comment": "not posted (no YouTube video)",
+   "fb_first_comment": "no Zapier action",
+   "posted_ist": "09:00",
+   "duration_s": 41.3,
+   "youtube_unposted": true
   }
  ],
  "inspiring": {
@@ -2057,6 +2073,13 @@
     "da_part": "Part 41: SQL LEFT JOIN: find customers with no orders",
     "interview": "Does Go have a ternary operator (a ? b : c): yes or no?",
     "status": "posted Facebook 09:00 IST; YouTube NOT posted: Zapier throttle on all 8 upload_video tries (09:00-09:16 IST: 5x 429, 3x throttled without retry)"
+   },
+   {
+    "date": "2026-12-29",
+    "go_part": "Part 61: Temporary files with os.CreateTemp",
+    "da_part": "Part 42: SQL CASE WHEN inside SUM: conditional totals in one query",
+    "interview": "Can ORDER BY use a column alias: yes or no?",
+    "status": "posted Facebook 09:00 IST; YouTube NOT posted: Zapier throttle on all 8 upload_video tries (09:00-09:16 IST: 5x 429, 3x throttled without retry)"
    }
   ],
   "interview_asked": [
@@ -2110,7 +2133,8 @@
    "Are SQL keywords case sensitive (select vs SELECT): yes or no?",
    "Does Go support default parameter values: yes or no?",
    "Can one SQL table have more than one foreign key: yes or no?",
-   "Does Go have a ternary operator (a ? b : c): yes or no?"
+   "Does Go have a ternary operator (a ? b : c): yes or no?",
+   "Can ORDER BY use a column alias: yes or no?"
   ]
  }
 }

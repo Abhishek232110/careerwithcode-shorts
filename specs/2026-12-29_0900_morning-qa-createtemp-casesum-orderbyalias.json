@@ -1,0 +1,53 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 1,
+ "title_yt": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+ "scenes": [
+  {
+   "title": [{"text": "3 questions", "box": "red"}, {"text": "Get all 3?"}, {"text": "Morning Quiz", "box": "yellow"}],
+   "image": {"type": "check", "kind": "steps", "items": ["Go: os.CreateTemp", "Data: CASE WHEN in SUM", "Interview: ORDER BY alias"]},
+   "face": "happy", "palette": "orange",
+   "say": "Three questions. Can you get all three? Morning quiz!"
+  },
+  {
+   "title": [{"text": "Q1 Go", "box": "yellow"}, {"text": "what prints?"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["f, _ := os.CreateTemp(\"\", \"report-*.txt\")", "defer os.Remove(f.Name())", "name := f.Name()", "fmt.Println(strings.HasSuffix(name, \".txt\"),", "    strings.Contains(name, \"*\"))"], "highlight": [0], "output": ["???"]},
+   "face": "thinking", "palette": "blue",
+   "say": "Question one. What does this print? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 1", "box": "yellow"}, {"text": "true false"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["$ go run main.go"], "output": ["true false"]},
+   "face": "happy", "palette": "purple",
+   "say": "True, false! The name keeps dot t x t, but the star becomes random digits."
+  },
+  {
+   "title": [{"text": "Q2 Data", "box": "yellow"}, {"text": "what number?"}],
+   "image": {"type": "code", "file": "quiz.sql", "lines": ["-- status: paid, paid, refunded,", "--         paid, refunded", "SELECT SUM(CASE WHEN status = 'refunded'", "           THEN 1 ELSE 0 END)", "FROM orders;"], "highlight": [2, 3], "output": ["?"]},
+   "face": "thinking", "palette": "orange",
+   "say": "Question two. What number comes back? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 2", "box": "yellow"}, {"text": "2"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["sqlite> SELECT SUM(CASE ... END) FROM orders;"], "output": ["2"]},
+   "face": "happy", "palette": "blue",
+   "say": "Two! Each refunded row adds one, every other row adds zero."
+  },
+  {
+   "title": [{"text": "Q3 Interview", "box": "red"}, {"text": "yes or no?"}],
+   "image": {"type": "code", "file": "query.sql", "lines": ["SELECT name,", "       price * 2 AS double_price", "FROM products", "ORDER BY double_price DESC;"], "highlight": [3], "output": ["???"]},
+   "face": "thinking", "palette": "purple",
+   "say": "Interview question. Can ORDER BY use a column alias? Yes or no? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 3", "box": "yellow"}, {"text": "YES"}],
+   "image": {"type": "check", "kind": "check", "items": ["Q1: true false", "Q2: 2", "Q3: yes, ORDER BY alias works", "ORDER BY runs after SELECT"]},
+   "banner": "Follow CareerWithCode",
+   "note": "How many?\n1, 2 or 3?",
+   "face": "happy", "palette": "orange",
+   "say": "Yes! ORDER BY runs after SELECT, so it knows the alias. How many did you get? One, two or three? Follow CareerWithCode!"
+  }
+ ]
+}
