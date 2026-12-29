@@ -1,0 +1,96 @@
+1
+00:00:00,250 --> 00:00:01,082
+What percent of
+
+2
+00:00:01,082 --> 00:00:01,913
+sales is South?
+
+3
+00:00:02,133 --> 00:00:04,102
+This is Data Analytics,
+
+4
+00:00:04,102 --> 00:00:05,729
+Part 43: percent of
+
+5
+00:00:05,729 --> 00:00:06,842
+total in SQL.
+
+6
+00:00:07,062 --> 00:00:08,496
+Here are four regions.
+
+7
+00:00:09,216 --> 00:00:10,711
+A plain SUM squashes
+
+8
+00:00:10,711 --> 00:00:12,505
+everything into one row.
+
+9
+00:00:12,725 --> 00:00:14,060
+We only get North.
+
+10
+00:00:14,280 --> 00:00:15,866
+The other regions are gone.
+
+11
+00:00:16,586 --> 00:00:18,430
+Add OVER with empty brackets.
+
+12
+00:00:18,650 --> 00:00:19,699
+Now SUM is the
+
+13
+00:00:19,699 --> 00:00:21,647
+grand total, two thousand,
+
+14
+00:00:21,647 --> 00:00:22,621
+on every row.
+
+15
+00:00:22,841 --> 00:00:24,474
+So South is fifty percent.
+
+16
+00:00:25,194 --> 00:00:26,635
+Now the chart is easy.
+
+17
+00:00:26,855 --> 00:00:28,325
+South fifty, North and
+
+18
+00:00:28,325 --> 00:00:29,795
+West twenty, East ten.
+
+19
+00:00:30,015 --> 00:00:30,689
+It adds up
+
+20
+00:00:30,689 --> 00:00:31,701
+to one hundred.
+
+21
+00:00:32,421 --> 00:00:34,253
+Grand total on every row:
+
+22
+00:00:34,253 --> 00:00:35,498
+OVER or GROUP BY?
+
+23
+00:00:35,718 --> 00:00:37,097
+Pick one in the comments!
+
+24
+00:00:37,317 --> 00:00:39,968
+Follow CareerWithCode for Part 44.
+
