@@ -201,6 +201,7 @@
   "SQL LEFT JOIN: find customers with no orders",
   "SQL CASE WHEN inside SUM: conditional totals in one query",
   "SQL percent of total: each group's share with SUM() OVER ()",
-  "SQL running total: SUM() OVER (ORDER BY)"
+  "SQL running total: SUM() OVER (ORDER BY)",
+  "SQL moving average: AVG() OVER with ROWS BETWEEN"
  ]
 }

@@ -1,0 +1,43 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 2,
+ "scenes": [
+  {
+   "title": [{"text": "Totals mixed up?", "box": "red"}, {"text": "Data Analytics 44", "box": "yellow"}],
+   "image": {"type": "table", "file": "sales", "cols": ["region", "day", "amount"], "rows": [["North", "1", "100"], ["North", "2", "50"], ["North", "3", "150"], ["South", "1", "200"], ["South", "2", "100"], ["South", "3", "100"]], "bad": [], "blank_label": ""},
+   "face": "thinking", "palette": "blue",
+   "say": "Is your running total mixing two regions? This is Data Analytics, Part 44: running totals in SQL. Here are three days of sales for North and South."
+  },
+  {
+   "title": [{"text": "ORDER BY only", "box": "red"}, {"text": "never restarts"}],
+   "image": {"type": "code", "file": "wrong.sql", "lines": ["SELECT region, day,", " SUM(amount) OVER (", "  ORDER BY region, day", " ) AS so_far", "FROM sales;"], "highlight": [2],
+     "output": ["region | day | so_far", "North | 1 | 100", "North | 2 | 150", "North | 3 | 300", "South | 1 | 500", "South | 2 | 600", "South | 3 | 700"]},
+   "face": "worried", "palette": "orange",
+   "say": "With only order by, the total never stops. South starts at five hundred, because it carries North's sales. That's wrong."
+  },
+  {
+   "title": [{"text": "PARTITION BY", "box": "yellow"}, {"text": "restart per region"}],
+   "image": {"type": "code", "file": "running.sql", "lines": ["SELECT region, day,", " SUM(amount) OVER (", "  PARTITION BY region", "  ORDER BY day", " ) AS so_far", "FROM sales;"], "highlight": [2],
+     "output": ["region | day | so_far", "North | 1 | 100", "North | 2 | 150", "North | 3 | 300", "South | 1 | 200", "South | 2 | 300", "South | 3 | 400"]},
+   "face": "happy", "palette": "purple",
+   "say": "Add partition by region. Now the total restarts for each region. South goes two hundred, three hundred, four hundred."
+  },
+  {
+   "title": [{"text": "Day 3 totals", "box": "yellow"}],
+   "image": {"type": "chart", "title": "Running total on day 3", "highlight": 1,
+             "bars": [["North", 300], ["South", 400]]},
+   "face": "happy", "palette": "blue",
+   "say": "On day three, North has three hundred and South has four hundred. Together that's seven hundred, the same as the wrong query's last row."
+  },
+  {
+   "title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 44", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check", "items": ["SUM() OVER (ORDER BY) runs", "PARTITION BY restarts it", "One total per region", "Every row stays"]},
+   "banner": "Next: Part 45 - SQL moving average",
+   "note": "PARTITION BY or\nGROUP BY? Pick 1!",
+   "face": "happy", "palette": "purple",
+   "say": "To restart a running total for each region: partition by or group by? Pick one in the comments! Follow CareerWithCode for Part 45."
+  }
+ ]
+}

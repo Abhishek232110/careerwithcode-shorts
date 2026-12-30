@@ -1,0 +1,108 @@
+1
+00:00:00,250 --> 00:00:01,552
+Is your running total
+
+2
+00:00:01,552 --> 00:00:02,730
+mixing two regions?
+
+3
+00:00:02,950 --> 00:00:05,377
+This is Data Analytics, Part
+
+4
+00:00:05,377 --> 00:00:07,630
+44: running totals in SQL.
+
+5
+00:00:07,850 --> 00:00:08,980
+Here are three days of
+
+6
+00:00:08,980 --> 00:00:10,316
+sales for North and South.
+
+7
+00:00:11,036 --> 00:00:12,331
+With only order by,
+
+8
+00:00:12,331 --> 00:00:13,832
+the total never stops.
+
+9
+00:00:14,052 --> 00:00:15,764
+South starts at five hundred,
+
+10
+00:00:15,764 --> 00:00:17,712
+because it carries North's sales.
+
+11
+00:00:17,932 --> 00:00:18,772
+That's wrong.
+
+12
+00:00:19,492 --> 00:00:21,101
+Add partition by region.
+
+13
+00:00:21,321 --> 00:00:22,762
+Now the total restarts
+
+14
+00:00:22,762 --> 00:00:23,809
+for each region.
+
+15
+00:00:24,029 --> 00:00:25,382
+South goes two hundred,
+
+16
+00:00:25,382 --> 00:00:27,028
+three hundred, four hundred.
+
+17
+00:00:27,748 --> 00:00:28,870
+On day three, North
+
+18
+00:00:28,870 --> 00:00:30,110
+has three hundred and
+
+19
+00:00:30,110 --> 00:00:31,469
+South has four hundred.
+
+20
+00:00:31,689 --> 00:00:33,579
+Together that's seven hundred,
+
+21
+00:00:33,579 --> 00:00:34,525
+the same as the
+
+22
+00:00:34,525 --> 00:00:35,975
+wrong query's last row.
+
+23
+00:00:36,695 --> 00:00:38,599
+To restart a running total
+
+24
+00:00:38,599 --> 00:00:40,723
+for each region: partition by
+
+25
+00:00:40,723 --> 00:00:41,602
+or group by?
+
+26
+00:00:41,822 --> 00:00:43,201
+Pick one in the comments!
+
+27
+00:00:43,421 --> 00:00:45,990
+Follow CareerWithCode for Part 45.
+
