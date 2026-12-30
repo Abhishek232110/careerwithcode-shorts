@@ -1,0 +1,58 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 1,
+ "scenes": [
+  {
+   "title": [{"text": "Empty or missing?", "box": "red"}, {"text": "Go Part 63", "box": "yellow"}],
+   "image": {"type": "check", "kind": "steps", "items": ["os.Getenv(\"KEY\") - value", "os.LookupEnv(\"KEY\") - value, ok", "Config without hardcoding"]},
+   "face": "thinking",
+   "palette": "blue",
+   "say": "Empty or missing? Getenv can't tell! This is Go, Part 63. Today, environment variables."
+  },
+  {
+   "title": [{"text": "os.Getenv", "box": "yellow"}, {"text": "read a setting"}],
+   "image": {"type": "code", "file": "main.go", "lines": [
+     "os.Setenv(\"APP_PORT\", \"8080\")",
+     "port := os.Getenv(\"APP_PORT\")",
+     "fmt.Println(\"port:\", port)",
+     "",
+     "missing := os.Getenv(\"NOPE\")",
+     "fmt.Printf(\"missing: %q\\n\", missing)"], "highlight": [1, 4],
+     "output": ["port: 8080", "missing: \"\""]},
+   "face": "happy",
+   "palette": "orange",
+   "say": "o s dot Getenv reads a variable by name. APP PORT gives eight zero eight zero. But a missing variable just gives an empty string."
+  },
+  {
+   "title": [{"text": "os.LookupEnv", "box": "yellow"}, {"text": "value + ok"}],
+   "image": {"type": "code", "file": "main.go", "lines": [
+     "os.Setenv(\"DEBUG\", \"\")",
+     "v, ok := os.LookupEnv(\"DEBUG\")",
+     "fmt.Printf(\"DEBUG: %q %v\\n\", v, ok)",
+     "v, ok = os.LookupEnv(\"NOPE\")",
+     "fmt.Printf(\"NOPE: %q %v\\n\", v, ok)"], "highlight": [1, 3],
+     "output": ["DEBUG: \"\" true", "NOPE: \"\" false"]},
+   "face": "happy",
+   "palette": "purple",
+   "say": "LookupEnv also returns ok. DEBUG is set but empty, so ok is true. NOPE is not set at all, so ok is false."
+  },
+  {
+   "title": [{"text": "Watch out", "box": "red"}, {"text": "common mistakes"}],
+   "image": {"type": "check", "kind": "cross", "items": ["Treating \"\" as not set", "Hardcoding secrets in code", "Forgetting a default value"]},
+   "face": "worried",
+   "palette": "blue",
+   "say": "Careful! Empty does not always mean missing. Keep secrets out of your code, and give a default when a variable is not set."
+  },
+  {
+   "title": [{"text": "Recap", "box": "yellow"}, {"text": "Part 63", "color": "yellow"}],
+   "image": {"type": "check", "kind": "check", "items": ["os.Getenv - value or \"\"", "os.LookupEnv - value, ok", "ok tells set or not", "Use defaults"]},
+   "banner": "Next: Part 64 - command-line flags",
+   "note": "Getenv or LookupEnv?\nPick 1!",
+   "face": "happy",
+   "palette": "orange",
+   "say": "To know if a variable is really set, Getenv or LookupEnv? Pick one in the comments! Next time, command line flags. Follow CareerWithCode."
+  }
+ ]
+}

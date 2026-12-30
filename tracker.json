@@ -2,7 +2,7 @@
  "_note": "Updated automatically after every post. Edit next_part to jump a series forward/back.",
  "series": {
   "go": {
-   "next_part": 63,
+   "next_part": 64,
    "posted": [
     "Part 1: Hello World and package main",
     "Part 2: Variables: var vs :=",
@@ -65,7 +65,8 @@
     "Part 59: Checking if a file exists with os.Stat",
     "Part 60: Copying files with io.Copy",
     "Part 61: Temporary files with os.CreateTemp",
-    "Part 62: Temporary folders with os.MkdirTemp"
+    "Part 62: Temporary folders with os.MkdirTemp",
+    "Part 63: Environment variables with os.Getenv and os.LookupEnv"
    ]
   },
   "python": {
@@ -160,39 +161,6 @@
   ]
  },
  "log": [
-  {
-   "date": "2026-11-26",
-   "slot": "data_analytics",
-   "time": "22:00",
-   "title": "Data Analytics Part 10: SQL GROUP BY #shorts",
-   "tone": "friendly teacher",
-   "hook_format": "question",
-   "video": "2026-11-26_2200_data_analytics-p10-sql-group-by.mp4",
-   "spec": "specs/2026-11-26_2200_data_analytics-p10-sql-group-by.json",
-   "duration_s": 42.2,
-   "status": "Facebook posted (video/reel) at 22:00 IST. YouTube NOT posted: upload_video was throttled by Zapier ('throttled without retry'), and the session's permission check blocked the one retry. Checked uploads at 22:02 IST: no Part 10 on YouTube. YouTube uploads for Part 9 and Part 10 are still pending.",
-   "youtube": "not posted: Zapier throttled (pending)",
-   "facebook": "1461692388685006",
-   "instagram": "skipped",
-   "first_comments": "youtube: none (no video); fb first comment: no Zapier action"
-  },
-  {
-   "date": "2026-11-27",
-   "slot": "morning-qa",
-   "time": "09:00",
-   "title": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
-   "video": "2026-11-27_0900_morning-qa-errorsis-countcity-counta.mp4",
-   "spec": "specs/2026-11-27_0900_morning-qa-errorsis-countcity-counta.json",
-   "duration_s": 57.1,
-   "go_part": "Part 29: Custom errors and errors.Is (wrapped err: == false, errors.Is true)",
-   "da_part": "Part 10: SQL GROUP BY (COUNT(*) by city: Delhi = 2)",
-   "interview": "COUNT vs COUNTA: COUNTA counts text too (4 vs 2)",
-   "status": "posted 09:00 IST on YouTube and Facebook (first try each)",
-   "youtube": "oDGVyBT_C7s",
-   "facebook": "29274421898894839",
-   "instagram": "skipped",
-   "first_comments": "youtube: UgwUn1lQhPLD1ppClih4AaABAg; fb first comment: no Zapier action"
-  },
   {
    "date": "2026-11-27",
    "slot": "go",
@@ -1714,6 +1682,23 @@
    "posted_ist": "09:00",
    "duration_s": 41.5,
    "note": "YouTube upload worked first try at 09:00 IST, first success since 2026-12-21."
+  },
+  {
+   "date": "2026-12-30",
+   "slot": "go",
+   "title": "Go Part 63: Environment Variables - Getenv vs LookupEnv #shorts",
+   "tone": "Friendly teacher",
+   "hook_format": "common-mistake",
+   "video": "2026-12-30_2130_go-p63-env-variables.mp4",
+   "spec": "specs/2026-12-30_2130_go-p63-env-variables.json",
+   "status": "posted",
+   "youtube_id": "nOgSHqcAwv0",
+   "facebook_id": "1495540642095618",
+   "yt_first_comment": "UgxErmYrJnom6mFTopN4AaABAg",
+   "fb_first_comment": "no Zapier action",
+   "posted_ist": "21:30",
+   "duration_s": 44.7,
+   "note": "appended Part 64 'Command-line flags with the flag package' to curriculum (list had run out)."
   }
  ],
  "inspiring": {

@@ -63,7 +63,8 @@
   "Copying files with io.Copy",
   "Temporary files with os.CreateTemp",
   "Temporary folders with os.MkdirTemp",
-  "Environment variables with os.Getenv and os.LookupEnv"
+  "Environment variables with os.Getenv and os.LookupEnv",
+  "Command-line flags with the flag package"
  ],
  "python": [
   "print and f-strings",
