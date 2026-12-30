@@ -1,0 +1,112 @@
+1
+00:00:00,250 --> 00:00:01,431
+Empty or missing?
+
+2
+00:00:01,651 --> 00:00:02,886
+Getenv can't tell!
+
+3
+00:00:03,106 --> 00:00:05,096
+This is Go, Part 63.
+
+4
+00:00:05,316 --> 00:00:07,317
+Today, environment variables.
+
+5
+00:00:08,037 --> 00:00:09,604
+o s dot Getenv reads
+
+6
+00:00:09,604 --> 00:00:11,092
+a variable by name.
+
+7
+00:00:11,312 --> 00:00:12,823
+APP PORT gives eight
+
+8
+00:00:12,823 --> 00:00:14,032
+zero eight zero.
+
+9
+00:00:14,252 --> 00:00:15,768
+But a missing variable just
+
+10
+00:00:15,768 --> 00:00:17,004
+gives an empty string.
+
+11
+00:00:17,724 --> 00:00:19,808
+LookupEnv also returns ok.
+
+12
+00:00:20,028 --> 00:00:21,841
+DEBUG is set but empty,
+
+13
+00:00:21,841 --> 00:00:22,944
+so ok is true.
+
+14
+00:00:23,164 --> 00:00:24,460
+NOPE is not set at
+
+15
+00:00:24,460 --> 00:00:25,900
+all, so ok is false.
+
+16
+00:00:26,620 --> 00:00:27,283
+Careful!
+
+17
+00:00:27,503 --> 00:00:28,354
+Empty does not
+
+18
+00:00:28,354 --> 00:00:29,568
+always mean missing.
+
+19
+00:00:29,788 --> 00:00:30,918
+Keep secrets out of
+
+20
+00:00:30,918 --> 00:00:32,048
+your code, and give
+
+21
+00:00:32,048 --> 00:00:32,999
+a default when a
+
+22
+00:00:32,999 --> 00:00:34,188
+variable is not set.
+
+23
+00:00:34,908 --> 00:00:35,742
+To know if a
+
+24
+00:00:35,742 --> 00:00:37,339
+variable is really set,
+
+25
+00:00:37,339 --> 00:00:38,728
+Getenv or LookupEnv?
+
+26
+00:00:38,948 --> 00:00:40,327
+Pick one in the comments!
+
+27
+00:00:40,547 --> 00:00:42,541
+Next time, command line flags.
+
+28
+00:00:42,761 --> 00:00:44,264
+Follow CareerWithCode.
+
