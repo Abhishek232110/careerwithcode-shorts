@@ -1,0 +1,144 @@
+1
+00:00:00,250 --> 00:00:01,067
+Save this!
+
+2
+00:00:01,287 --> 00:00:02,914
+Five tools every beginner
+
+3
+00:00:02,914 --> 00:00:04,476
+developer needs, and all
+
+4
+00:00:04,476 --> 00:00:05,582
+of them are free.
+
+5
+00:00:06,302 --> 00:00:06,848
+One.
+
+6
+00:00:07,068 --> 00:00:08,727
+VS Code, a free editor
+
+7
+00:00:08,727 --> 00:00:10,687
+for almost every language.
+
+8
+00:00:10,907 --> 00:00:12,522
+Add the Python and Prettier
+
+9
+00:00:12,522 --> 00:00:14,796
+extensions, and press control backtick
+
+10
+00:00:14,796 --> 00:00:15,813
+for the terminal.
+
+11
+00:00:16,533 --> 00:00:17,036
+Two.
+
+12
+00:00:17,256 --> 00:00:18,625
+Git saves every version
+
+13
+00:00:18,625 --> 00:00:19,398
+of your code.
+
+14
+00:00:19,618 --> 00:00:21,222
+Three commands, and one
+
+15
+00:00:21,222 --> 00:00:22,617
+bad change can never
+
+16
+00:00:22,617 --> 00:00:23,872
+ruin your project.
+
+17
+00:00:24,592 --> 00:00:25,196
+Three.
+
+18
+00:00:25,416 --> 00:00:26,217
+GitHub.
+
+19
+00:00:26,437 --> 00:00:28,015
+Push your projects there and
+
+20
+00:00:28,015 --> 00:00:29,141
+pin your best three.
+
+21
+00:00:29,361 --> 00:00:30,963
+Recruiters open that link,
+
+22
+00:00:30,963 --> 00:00:32,195
+and students get the
+
+23
+00:00:32,195 --> 00:00:33,920
+free Student Developer Pack.
+
+24
+00:00:34,640 --> 00:00:35,251
+Four.
+
+25
+00:00:35,471 --> 00:00:37,140
+Postman tests any API
+
+26
+00:00:37,140 --> 00:00:38,810
+without writing code.
+
+27
+00:00:39,030 --> 00:00:39,698
+Five.
+
+28
+00:00:39,918 --> 00:00:40,786
+An AI helper
+
+29
+00:00:40,786 --> 00:00:42,089
+to explain errors.
+
+30
+00:00:42,309 --> 00:00:43,629
+Always ask why, not
+
+31
+00:00:43,629 --> 00:00:44,811
+just for the fix.
+
+32
+00:00:45,531 --> 00:00:46,491
+Save this and share
+
+33
+00:00:46,491 --> 00:00:47,350
+it with a friend.
+
+34
+00:00:47,570 --> 00:00:49,371
+Quick question: Git or GitHub,
+
+35
+00:00:49,371 --> 00:00:50,933
+which did you learn first?
+
+36
+00:00:51,153 --> 00:00:51,833
+Pick one!
+
