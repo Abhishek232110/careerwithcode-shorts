@@ -1,0 +1,53 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 1,
+ "title_yt": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+ "scenes": [
+  {
+   "title": [{"text": "3 questions", "box": "red"}, {"text": "Get all 3?"}, {"text": "Morning Quiz", "box": "yellow"}],
+   "image": {"type": "check", "kind": "steps", "items": ["Go: os.LookupEnv", "Data: running total", "Interview: primary keys"]},
+   "face": "happy", "palette": "purple",
+   "say": "Three questions. Can you get all three? Last morning quiz of the year!"
+  },
+  {
+   "title": [{"text": "Q1 Go", "box": "yellow"}, {"text": "what prints?"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["os.Setenv(\"MODE\", \"\")", "v, ok := os.LookupEnv(\"MODE\")", "fmt.Println(v == \"\", ok)"], "highlight": [1], "output": ["???"]},
+   "face": "thinking", "palette": "blue",
+   "say": "Question one. MODE is set, but empty. What prints? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 1", "box": "yellow"}, {"text": "true true"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["$ go run main.go"], "output": ["true true"]},
+   "face": "happy", "palette": "orange",
+   "say": "True, true! The value is empty, but ok is true, because MODE is set."
+  },
+  {
+   "title": [{"text": "Q2 Data", "box": "yellow"}, {"text": "B day 2 = ?"}],
+   "image": {"type": "code", "file": "quiz.sql", "lines": ["-- A: 10, 20   B: 5, 15", "SELECT team, day,", " SUM(amount) OVER (", "  PARTITION BY team", "  ORDER BY day) AS so_far", "FROM sales;"], "highlight": [3], "output": ["B | 2 | ?"]},
+   "face": "thinking", "palette": "purple",
+   "say": "Question two. What is the running total for team B on day two? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 2", "box": "yellow"}, {"text": "20"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["sqlite> SELECT team, day, SUM ..."], "output": ["A | 1 | 10", "A | 2 | 30", "B | 1 | 5", "B | 2 | 20"]},
+   "face": "happy", "palette": "blue",
+   "say": "Twenty! Partition by restarts the total for B. Five plus fifteen."
+  },
+  {
+   "title": [{"text": "Q3 Interview", "box": "red"}, {"text": "yes or no?"}],
+   "image": {"type": "code", "file": "users.sql", "lines": ["CREATE TABLE users (", "  id INT PRIMARY KEY,", "  email TEXT PRIMARY KEY", ");"], "highlight": [2], "output": ["???"]},
+   "face": "thinking", "palette": "orange",
+   "say": "Interview question. Can one table have two primary keys? Yes or no? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 3", "box": "yellow"}, {"text": "NO"}],
+   "image": {"type": "check", "kind": "check", "items": ["Q1: true true", "Q2: 20", "Q3: only one primary key", "Use UNIQUE for email"]},
+   "banner": "Follow CareerWithCode",
+   "note": "How many?\n1, 2 or 3?",
+   "face": "happy", "palette": "purple",
+   "say": "No! Only one primary key. Make email unique instead. How many did you get? One, two or three? Follow CareerWithCode!"
+  }
+ ]
+}

@@ -163,22 +163,6 @@
  },
  "log": [
   {
-   "date": "2026-11-27",
-   "slot": "data_analytics",
-   "time": "22:00",
-   "title": "Data Analytics Part 11: SQL JOIN basics #shorts",
-   "tone": "friendly teacher",
-   "hook_format": "mini-story",
-   "video": "2026-11-27_2200_data_analytics-p11-sql-join-basics.mp4",
-   "spec": "specs/2026-11-27_2200_data_analytics-p11-sql-join-basics.json",
-   "duration_s": 52.5,
-   "status": "posted at 22:00 IST: YouTube + Facebook video/reel",
-   "youtube": "e2pVhrU48-g",
-   "facebook": "1888804008955281",
-   "instagram": "skipped",
-   "first_comments": "youtube: UgwT24G1RrKU1guQCIR4AaABAg; fb first comment: no Zapier action"
-  },
-  {
    "date": "2026-11-28",
    "slot": "morning-qa",
    "time": "09:00",
@@ -1701,6 +1685,20 @@
    "posted_ist": "22:00",
    "duration_s": 46.5,
    "note": "Running totals basics were already Part 32, so Part 44 covers running totals per group with PARTITION BY. Appended Part 45 'SQL moving average: AVG() OVER with ROWS BETWEEN' to curriculum (list had run out)."
+  },
+  {
+   "date": "2026-12-31",
+   "slot": "morning-qa",
+   "title": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
+   "video": "2026-12-31_0900_morning-qa-lookupenv-runningtotal-twopk.mp4",
+   "spec": "specs/2026-12-31_0900_morning-qa-lookupenv-runningtotal-twopk.json",
+   "status": "posted",
+   "youtube_id": "ESGeYqtftOo",
+   "facebook_id": "1499463391611047",
+   "yt_first_comment": "Ugxby_4_WvIquSLhqNR4AaABAg",
+   "fb_first_comment": "no Zapier action",
+   "posted_ist": "09:00",
+   "duration_s": 44.4
   }
  ],
  "inspiring": {
@@ -2080,6 +2078,13 @@
     "da_part": "Part 43: SQL percent of total: each group's share with SUM() OVER ()",
     "interview": "Does Go support function overloading: yes or no?",
     "status": "posted YouTube + Facebook 09:00 IST"
+   },
+   {
+    "date": "2026-12-31",
+    "go_part": "Part 63: Environment variables with os.Getenv and os.LookupEnv",
+    "da_part": "Part 44: SQL running total: SUM() OVER (ORDER BY)",
+    "interview": "Can one SQL table have two primary keys: yes or no?",
+    "status": "posted YouTube + Facebook 09:00 IST"
    }
   ],
   "interview_asked": [
@@ -2135,7 +2140,8 @@
    "Can one SQL table have more than one foreign key: yes or no?",
    "Does Go have a ternary operator (a ? b : c): yes or no?",
    "Can ORDER BY use a column alias: yes or no?",
-   "Does Go support function overloading: yes or no?"
+   "Does Go support function overloading: yes or no?",
+   "Can one SQL table have two primary keys: yes or no?"
   ]
  }
 }
