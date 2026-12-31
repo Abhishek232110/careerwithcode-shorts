@@ -13,9 +13,9 @@ Abhishek (Nov 1 2026): CareerWithCode posts only in the night shift (8-9 PM IST)
 and only as series in order (no random one-off topics). The other slots below are retired.
 
 
-**SWITCH TO HIGH-VIEW TOPICS (Abhishek, 31 Dec 2026):** the 21:30 and 22:00 slots no longer post the Go and
-Data Analytics series. 21:30 = `tech` and 22:00 = `data` topics from `high_view_topics.json` (first topic not yet
-in that slot's `posted`). Series parts stay in `curriculum.json`/`tracker.json` but are paused. Formats that get
+**SWITCH TO HIGH-VIEW TOPICS (Abhishek, 31 Dec 2026):** ONE high-quality, high-view post each evening at 21:30
+IST replaces the Go and Data Analytics series; the 22:00 slot is paused. It alternates `tech` and `data` topics
+from `high_view_topics.json` (first topic not yet in that list's `posted`). Series parts stay in `curriculum.json`/`tracker.json` but are paused. Formats that get
 shared: save-worthy lists, this-or-that, myth vs fact, interview questions, relatable humour. Scene 1 hook says
 "Save this" or asks a question; no "Part N". The scheduled-task prompts carry the exact steps.
 

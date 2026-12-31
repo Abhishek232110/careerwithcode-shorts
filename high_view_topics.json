@@ -1,11 +1,11 @@
 {
- "_note": "Abhishek (31 Dec 2026): the 9:30 PM and 10 PM slots switched from the Go / Data Analytics series to high-view topics. Take the first topic in the slot's list that is not in that slot's 'posted'. When a list runs out, add new topics of the same kind (save-worthy lists, this-or-that, myth vs fact, interview questions, relatable humour) and keep going.",
+ "_note": "Abhishek (31 Dec 2026): ONE high-quality, high-view post each evening at 21:30 IST replaces the Go and Data Analytics series (the 22:00 slot is paused). Alternate the lists night by night: tech, data, tech, data... (look at the last entry of 'log'). Take the first topic in that list not yet in its 'posted'. When a list runs out, add new topics of the same kind (save-worthy lists, this-or-that, myth vs fact, interview questions, relatable humour) and keep going.",
  "already_posted_specials": [
   "2027 coding roadmap: tech job in 12 months (31 Dec, FB only)",
   "5 resume mistakes that get freshers rejected (31 Dec, FB only)"
  ],
  "tech": {
-  "slot": "21:30 IST",
+  "slot": "21:30 IST, alternating with data",
   "topics": [
    "5 free tools every beginner developer needs (VS Code, Git, GitHub, Postman, an AI assistant)",
    "Python or Go in 2027? A this-or-that comparison for beginners",
@@ -36,7 +36,7 @@
   "posted": []
  },
  "data": {
-  "slot": "22:00 IST",
+  "slot": "21:30 IST, alternating with tech",
   "topics": [
    "10 SQL interview questions freshers get asked (show the top 5)",
    "5 Excel shortcuts that make you look like a pro",
@@ -65,5 +65,6 @@
    "Data analyst resume: 5 lines that must be on it"
   ],
   "posted": []
- }
+ },
+ "log": []
 }
