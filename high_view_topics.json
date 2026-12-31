@@ -33,7 +33,9 @@
    "Internship vs freelancing: which is better for freshers?",
    "Rubber duck debugging: the silly trick that works"
   ],
-  "posted": []
+  "posted": [
+   "5 free tools every beginner developer needs (VS Code, Git, GitHub, Postman, an AI assistant)"
+  ]
  },
  "data": {
   "slot": "21:30 IST, alternating with tech",
@@ -66,5 +68,14 @@
   ],
   "posted": []
  },
- "log": []
+ "log": [
+  {
+   "date": "2026-12-31",
+   "list": "tech",
+   "topic": "5 free tools every beginner developer needs (VS Code, Git, GitHub, Postman, an AI assistant)",
+   "video": "2026-12-31_2130_highview-5-free-dev-tools.mp4",
+   "youtube_id": "pSg3d-ZY9Bc",
+   "facebook_id": "1565340945499049"
+  }
+ ]
 }

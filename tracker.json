@@ -164,23 +164,6 @@
  "log": [
   {
    "date": "2026-11-28",
-   "slot": "morning-qa",
-   "time": "09:00",
-   "title": "Morning Quiz: Go + Data Analytics + 1 Interview Question #shorts",
-   "video": "2026-11-28_0900_morning-qa-recover-join-defer.mp4",
-   "spec": "specs/2026-11-28_0900_morning-qa-recover-join-defer.json",
-   "duration_s": 52.7,
-   "go_part": "Part 30: panic and recover (deferred recover: prints recovered, done)",
-   "da_part": "Part 11: SQL JOIN basics (orders 1,3,3,5 JOIN customers 1-3: 3 rows)",
-   "interview": "defer order: B before A (LIFO)",
-   "status": "posted 09:00 IST on YouTube and Facebook (first try each)",
-   "youtube": "OAuaEcbCmkw",
-   "facebook": "28437002962640092",
-   "instagram": "skipped",
-   "first_comments": "youtube: UgykquO4houwtAfVWw94AaABAg; fb first comment: no Zapier action"
-  },
-  {
-   "date": "2026-11-28",
    "slot": "go",
    "time": "21:30",
    "title": "Go Part 31: Goroutines #shorts",
@@ -1699,6 +1682,18 @@
    "fb_first_comment": "no Zapier action",
    "posted_ist": "09:00",
    "duration_s": 44.4
+  },
+  {
+   "date": "2026-12-31",
+   "slot": "highview",
+   "title": "Save this! 5 FREE tools every beginner developer needs",
+   "topic": "5 free tools every beginner developer needs (VS Code, Git, GitHub, Postman, an AI assistant)",
+   "video": "2026-12-31_2130_highview-5-free-dev-tools.mp4",
+   "youtube_id": "pSg3d-ZY9Bc",
+   "facebook_id": "1565340945499049",
+   "yt_first_comment": "UgyB-_EO91g1yNWs3oZ4AaABAg",
+   "fb_first_comment": "no Zapier action",
+   "status": "posted"
   }
  ],
  "inspiring": {

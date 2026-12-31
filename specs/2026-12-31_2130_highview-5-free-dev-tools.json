@@ -1,0 +1,48 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 0,
+ "scenes": [
+  {
+   "title": [{"text": "Save this!", "box": "red"}, {"text": "5 FREE dev tools", "box": "yellow"}],
+   "image": {"type": "table", "file": "free_tools.csv", "cols": ["Tool", "Use it for", "Cost"], "widths": [1.1, 1.6, 0.6],
+     "rows": [["VS Code", "Write code", "Free"], ["Git", "Save versions", "Free"], ["GitHub", "Portfolio", "Free"], ["Postman", "Test APIs", "Free"], ["AI helper", "Explain errors", "Free"]]},
+   "face": "happy", "palette": "blue",
+   "say": "Save this! Five tools every beginner developer needs, and all of them are free."
+  },
+  {
+   "title": [{"text": "1. VS Code", "box": "yellow"}, {"text": "your editor"}],
+   "image": {"type": "check", "kind": "check", "items": ["Free, Windows/Mac/Linux", "Python, Java, JS, Go...", "Add Python + Prettier", "Ctrl + ` = terminal"]},
+   "face": "happy", "palette": "orange",
+   "say": "One. VS Code, a free editor for almost every language. Add the Python and Prettier extensions, and press control backtick for the terminal."
+  },
+  {
+   "title": [{"text": "2. Git", "box": "yellow"}, {"text": "undo button"}],
+   "image": {"type": "code", "file": "terminal", "lines": ["git init", "git add .", "git commit -m \"first commit\""], "highlight": [2],
+     "output": ["[main (root-commit) a1f405a]", "  first commit", " 1 file changed,", " 1 insertion(+)"]},
+   "face": "thinking", "palette": "purple",
+   "say": "Two. Git saves every version of your code. Three commands, and one bad change can never ruin your project."
+  },
+  {
+   "title": [{"text": "3. GitHub", "box": "yellow"}, {"text": "your portfolio"}],
+   "image": {"type": "check", "kind": "check", "items": ["Free public + private repos", "Recruiters open this link", "Pin your 3 best projects", "Student Pack: free tools"]},
+   "face": "happy", "palette": "blue",
+   "say": "Three. GitHub. Push your projects there and pin your best three. Recruiters open that link, and students get the free Student Developer Pack."
+  },
+  {
+   "title": [{"text": "4. Postman", "box": "yellow"}, {"text": "5. AI helper", "box": "red"}],
+   "image": {"type": "check", "kind": "steps", "items": ["Postman: send a GET request", "See the JSON reply, no code", "AI: paste the error message", "Ask WHY, not just the fix"]},
+   "face": "thinking", "palette": "orange",
+   "say": "Four. Postman tests any API without writing code. Five. An AI helper to explain errors. Always ask why, not just for the fix."
+  },
+  {
+   "title": [{"text": "Recap", "box": "yellow"}, {"text": "save this!", "color": "yellow"}],
+   "image": {"type": "check", "kind": "steps", "items": ["VS Code", "Git", "GitHub", "Postman", "AI helper"]},
+   "banner": "Follow CareerWithCode",
+   "note": "Git or GitHub first?\nPick 1!",
+   "face": "happy", "palette": "purple",
+   "say": "Save this and share it with a friend. Quick question: Git or GitHub, which did you learn first? Pick one!"
+  }
+ ]
+}
