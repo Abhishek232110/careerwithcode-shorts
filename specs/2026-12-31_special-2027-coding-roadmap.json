@@ -1,0 +1,40 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 0,
+ "scenes": [
+  {
+   "title": [{"text": "Tech job in 2027?", "box": "red"}, {"text": "Save this map!", "box": "yellow"}],
+   "image": {"type": "flow", "steps": [["Jan-Mar", "1 language + Git"], ["Apr-Jun", "SQL + backend"], ["Jul-Sep", "3 real projects"], ["Oct-Dec", "Prep + apply"]]},
+   "face": "happy", "palette": "blue",
+   "say": "Want a tech job in 2027? Save this map! Twelve months, four steps, one hour a day."
+  },
+  {
+   "title": [{"text": "Jan to March", "box": "yellow"}, {"text": "pick ONE language"}],
+   "image": {"type": "check", "kind": "check", "items": ["Python or Go, not both", "Git + GitHub daily", "1 hour every day", "Push code every week"]},
+   "face": "thinking", "palette": "orange",
+   "say": "January to March. Pick one language, Python or Go, not both. Learn Git and push code to GitHub every week."
+  },
+  {
+   "title": [{"text": "April to June", "box": "yellow"}, {"text": "data + backend"}],
+   "image": {"type": "check", "kind": "check", "items": ["SQL: SELECT to JOIN", "Build a small REST API", "Save data in a database", "Read error messages!"]},
+   "face": "happy", "palette": "purple",
+   "say": "April to June. Learn SQL, from select to joins. Then build a small API that saves data in a database."
+  },
+  {
+   "title": [{"text": "July to Sept", "box": "red"}, {"text": "3 REAL projects"}],
+   "image": {"type": "check", "kind": "cross", "items": ["Titanic notebook", "To-do app copy", "Calculator clone"]},
+   "face": "worried", "palette": "orange",
+   "say": "July to September. Skip the projects every recruiter has seen. Build three real ones that solve a problem you actually have."
+  },
+  {
+   "title": [{"text": "Oct to Dec", "box": "yellow"}, {"text": "prep + apply"}],
+   "image": {"type": "check", "kind": "steps", "items": ["One-page resume", "50 easy coding questions", "2 mock interviews", "Apply to 5 jobs a week"]},
+   "banner": "Follow CareerWithCode for 2027",
+   "note": "Python or Go?\nPick 1!",
+   "face": "happy", "palette": "blue",
+   "say": "October to December. Make a one page resume, practice fifty easy questions, and apply to five jobs a week. Python or Go for 2027? Pick one in the comments!"
+  }
+ ]
+}
