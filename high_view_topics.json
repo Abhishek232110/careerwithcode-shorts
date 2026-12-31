@@ -1,0 +1,69 @@
+{
+ "_note": "Abhishek (31 Dec 2026): the 9:30 PM and 10 PM slots switched from the Go / Data Analytics series to high-view topics. Take the first topic in the slot's list that is not in that slot's 'posted'. When a list runs out, add new topics of the same kind (save-worthy lists, this-or-that, myth vs fact, interview questions, relatable humour) and keep going.",
+ "already_posted_specials": [
+  "2027 coding roadmap: tech job in 12 months (31 Dec, FB only)",
+  "5 resume mistakes that get freshers rejected (31 Dec, FB only)"
+ ],
+ "tech": {
+  "slot": "21:30 IST",
+  "topics": [
+   "5 free tools every beginner developer needs (VS Code, Git, GitHub, Postman, an AI assistant)",
+   "Python or Go in 2027? A this-or-that comparison for beginners",
+   "AI won't take your coding job, but this will (myth vs fact)",
+   "Coder humour: my code at 2 AM vs my code at 10 AM",
+   "7 VS Code shortcuts that save you an hour a day",
+   "5 Git commands you will use every single day",
+   "Non-CS student? Your 6-month path into tech",
+   "5 GitHub profile mistakes recruiters notice",
+   "Frontend vs backend vs data: which one is for you?",
+   "5 free websites to practise coding",
+   "How to answer 'Tell me about yourself' in a tech interview",
+   "Stop watching tutorials: the 3-project rule",
+   "5 signs you are ready to apply for developer jobs",
+   "5 mistakes beginners make when learning to code",
+   "AI for coding: 3 good uses and 3 bad uses",
+   "What happens when you type a URL and press Enter (simple version)",
+   "5 terminal commands every developer should know",
+   "LinkedIn for freshers: 5 quick fixes",
+   "An API explained with a restaurant waiter",
+   "How I would learn coding if I started again in 2027",
+   "5 smart questions to ask at the end of an interview",
+   "Fake job offers: 5 red flags every fresher should know",
+   "The 20-minute rule for getting unstuck while coding",
+   "Internship vs freelancing: which is better for freshers?",
+   "Rubber duck debugging: the silly trick that works"
+  ],
+  "posted": []
+ },
+ "data": {
+  "slot": "22:00 IST",
+  "topics": [
+   "10 SQL interview questions freshers get asked (show the top 5)",
+   "5 Excel shortcuts that make you look like a pro",
+   "Excel vs SQL vs Python: when to use which",
+   "XLOOKUP vs VLOOKUP: stop using the old one",
+   "5 portfolio projects that get data analyst interviews",
+   "What a data analyst actually does all day",
+   "SQL order of execution: the one everyone gets wrong",
+   "5 chart mistakes that confuse your boss",
+   "Power BI vs Tableau vs Excel for freshers",
+   "Pivot table in 30 seconds",
+   "3 Excel formulas every office job needs (SUMIF, COUNTIF, IF)",
+   "Interview classic: find the second highest salary in SQL",
+   "Mean vs median: why 'average salary' can lie",
+   "5 free places to get practice datasets",
+   "Correlation is not causation (ice cream and sunburn)",
+   "Data cleaning checklist in 5 steps",
+   "SQL JOINs explained with a wedding guest list",
+   "WHERE vs HAVING: the classic SQL mistake",
+   "How to explain your data project in an interview (STAR method)",
+   "5 KPIs every business tracks",
+   "Excel conditional formatting: spot problems in 1 second",
+   "Google Sheets vs Excel: which do jobs want?",
+   "4 rules for a dashboard people actually read",
+   "Remove duplicates in Excel and SQL: 3 ways",
+   "Data analyst resume: 5 lines that must be on it"
+  ],
+  "posted": []
+ }
+}
