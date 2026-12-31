@@ -1,0 +1,42 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 0,
+ "scenes": [
+  {
+   "title": [{"text": "Rejected in 6 sec?", "box": "red"}, {"text": "5 resume mistakes", "box": "yellow"}],
+   "image": {"type": "check", "kind": "cross", "items": ["2-page fresher resume", "\"Objective: hardworking\"", "Skills with no proof", "Only tutorial projects", "No numbers anywhere"]},
+   "face": "worried", "palette": "orange",
+   "say": "Rejected in six seconds? A recruiter looks at your resume for about six seconds. These five mistakes get freshers rejected."
+  },
+  {
+   "title": [{"text": "Fix 1 + 2", "box": "yellow"}, {"text": "short and clear"}],
+   "image": {"type": "check", "kind": "check", "items": ["ONE page only", "Delete the Objective line", "3-line summary instead", "GitHub + LinkedIn links on top"]},
+   "face": "happy", "palette": "blue",
+   "say": "As a fresher, keep it to one page. Delete the objective line, and write a three line summary with your GitHub link on top."
+  },
+  {
+   "title": [{"text": "Fix 3", "box": "yellow"}, {"text": "prove every skill"}],
+   "image": {"type": "code", "file": "resume.txt", "lines": ["Skills: Python, SQL,", "  Excel, Go, Java,", "  React, AWS, ML..."], "highlight": [0],
+     "output": ["Python: built a bot that", "  sends 200 daily alerts", "SQL: cleaned 50k rows", "  of college fee data"]},
+   "face": "thinking", "palette": "purple",
+   "say": "Don't list ten skills you can't prove. For each skill, add one line that shows what you built with it."
+  },
+  {
+   "title": [{"text": "Fix 4 + 5", "box": "red"}, {"text": "use NUMBERS"}],
+   "image": {"type": "code", "file": "resume.txt", "lines": ["- Made a weather app", "  (followed a tutorial)", "- Made the site faster"], "highlight": [2],
+     "output": ["- Built an expense app,", "  40 friends use it", "- Cut page load from", "  4s to 1.2s"]},
+   "face": "happy", "palette": "orange",
+   "say": "Swap tutorial projects for your own idea, and add numbers. Forty users, or four seconds down to one point two, gets noticed."
+  },
+  {
+   "title": [{"text": "Recap", "box": "yellow"}, {"text": "save this!", "color": "yellow"}],
+   "image": {"type": "check", "kind": "steps", "items": ["One page", "Summary, not Objective", "Proof for every skill", "Your own projects", "Numbers everywhere"]},
+   "banner": "Follow CareerWithCode",
+   "note": "1 page or 2?\nPick 1!",
+   "face": "happy", "palette": "blue",
+   "say": "Save this and fix your resume today. Quick question: one page or two for freshers? Pick one in the comments!"
+  }
+ ]
+}
