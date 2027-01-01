@@ -164,22 +164,6 @@
  "log": [
   {
    "date": "2026-11-28",
-   "slot": "go",
-   "time": "21:30",
-   "title": "Go Part 31: Goroutines #shorts",
-   "tone": "friendly teacher",
-   "hook_format": "question",
-   "video": "2026-11-28_2130_go-p31-goroutines.mp4",
-   "spec": "specs/2026-11-28_2130_go-p31-goroutines.json",
-   "duration_s": 44.3,
-   "status": "posted 21:30 IST",
-   "youtube": "K0mqGSJKdB0",
-   "facebook": "1928195655255804",
-   "instagram": "skipped",
-   "first_comments": "youtube: UgzxDa3sxUMs5nbk5eF4AaABAg; fb first comment: no Zapier action"
-  },
-  {
-   "date": "2026-11-28",
    "slot": "data_analytics",
    "time": "22:00",
    "title": "Data Analytics Part 12: pandas read_csv and head() #shorts",
@@ -1694,6 +1678,21 @@
    "yt_first_comment": "UgyB-_EO91g1yNWs3oZ4AaABAg",
    "fb_first_comment": "no Zapier action",
    "status": "posted"
+  },
+  {
+   "date": "2027-01-01",
+   "slot": "morning-qa",
+   "title": "Morning Quiz: 3 questions, can you get all 3? #shorts",
+   "video": "2027-01-01_0900_morning-qa-git-countif-gc.mp4",
+   "spec": "specs/2027-01-01_0900_morning-qa-git-countif-gc.json",
+   "status": "posted",
+   "youtube_id": "B-cq0mk-gkw",
+   "facebook_id": "29621911280836720",
+   "yt_first_comment": "UgzXACy8Cwm7SGVWKdN4AaABAg",
+   "fb_first_comment": "no Zapier action",
+   "posted_ist": "09:00",
+   "duration_s": 45.2,
+   "note": "Facebook id as returned by Zapier (17 digits, may be rounded)."
   }
  ],
  "inspiring": {
@@ -2080,6 +2079,13 @@
     "da_part": "Part 44: SQL running total: SUM() OVER (ORDER BY)",
     "interview": "Can one SQL table have two primary keys: yes or no?",
     "status": "posted YouTube + Facebook 09:00 IST"
+   },
+   {
+    "date": "2027-01-01",
+    "q1": "Last night's high-view post (5 free dev tools): which tool saves every version of your code? (Git)",
+    "q2": "Excel =COUNTIF(A2:A6,\">50\") on 45, 80, 50, 92, 61 (3)",
+    "interview": "Does Go have garbage collection: yes or no?",
+    "status": "posted YouTube + Facebook 09:00 IST"
    }
   ],
   "interview_asked": [
@@ -2136,7 +2142,8 @@
    "Does Go have a ternary operator (a ? b : c): yes or no?",
    "Can ORDER BY use a column alias: yes or no?",
    "Does Go support function overloading: yes or no?",
-   "Can one SQL table have two primary keys: yes or no?"
+   "Can one SQL table have two primary keys: yes or no?",
+   "Does Go have garbage collection: yes or no?"
   ]
  }
 }
