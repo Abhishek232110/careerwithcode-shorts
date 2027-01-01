@@ -1,0 +1,128 @@
+1
+00:00:00,250 --> 00:00:02,032
+SQL interview coming up?
+
+2
+00:00:02,252 --> 00:00:03,068
+Save this!
+
+3
+00:00:03,288 --> 00:00:04,992
+These five questions come up
+
+4
+00:00:04,992 --> 00:00:06,756
+again and again for freshers.
+
+5
+00:00:07,476 --> 00:00:08,022
+One.
+
+6
+00:00:08,242 --> 00:00:09,832
+Delete removes the rows you
+
+7
+00:00:09,832 --> 00:00:11,305
+pick with a where clause.
+
+8
+00:00:11,525 --> 00:00:13,026
+Truncate empties every
+
+9
+00:00:13,026 --> 00:00:13,844
+row at once.
+
+10
+00:00:14,064 --> 00:00:15,781
+Drop deletes the whole table.
+
+11
+00:00:16,501 --> 00:00:17,004
+Two.
+
+12
+00:00:17,224 --> 00:00:18,718
+Count star counts every
+
+13
+00:00:18,718 --> 00:00:19,562
+row, so four.
+
+14
+00:00:19,782 --> 00:00:21,244
+Count phone skips nulls,
+
+15
+00:00:21,244 --> 00:00:21,975
+so only two.
+
+16
+00:00:22,695 --> 00:00:23,299
+Three.
+
+17
+00:00:23,519 --> 00:00:25,647
+To find duplicate emails, group
+
+18
+00:00:25,647 --> 00:00:27,294
+by email and keep groups
+
+19
+00:00:27,294 --> 00:00:29,010
+having a count above one.
+
+20
+00:00:29,730 --> 00:00:30,340
+Four.
+
+21
+00:00:30,560 --> 00:00:31,621
+A table has one
+
+22
+00:00:31,621 --> 00:00:33,317
+primary key, never null.
+
+23
+00:00:33,537 --> 00:00:35,034
+Unique keys can be many.
+
+24
+00:00:35,254 --> 00:00:35,921
+Five.
+
+25
+00:00:36,141 --> 00:00:37,957
+Union removes duplicates.
+
+26
+00:00:38,177 --> 00:00:39,516
+Union all keeps them,
+
+27
+00:00:39,516 --> 00:00:40,409
+and is faster.
+
+28
+00:00:41,129 --> 00:00:42,089
+Save this and share
+
+29
+00:00:42,089 --> 00:00:42,948
+it with a friend.
+
+30
+00:00:43,168 --> 00:00:43,853
+Which one is
+
+31
+00:00:43,853 --> 00:00:44,766
+hardest for you?
+
+32
+00:00:44,986 --> 00:00:46,174
+Pick one to five!
+
