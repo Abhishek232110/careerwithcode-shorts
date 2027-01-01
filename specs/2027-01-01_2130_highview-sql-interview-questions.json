@@ -1,0 +1,49 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 0,
+ "scenes": [
+  {
+   "title": [{"text": "SQL interview?", "box": "red"}, {"text": "Save this!", "box": "yellow"}],
+   "image": {"type": "check", "kind": "steps", "items": ["DELETE vs TRUNCATE vs DROP", "COUNT(*) vs COUNT(col)", "Find duplicate rows", "PRIMARY KEY vs UNIQUE", "UNION vs UNION ALL"]},
+   "face": "worried", "palette": "orange",
+   "say": "SQL interview coming up? Save this! These five questions come up again and again for freshers."
+  },
+  {
+   "title": [{"text": "Q1", "box": "yellow"}, {"text": "remove data"}],
+   "image": {"type": "table", "file": "commands.csv", "cols": ["Command", "Removes", "Table?"], "widths": [1.2, 1.3, 0.8],
+     "rows": [["DELETE", "rows (WHERE)", "stays"], ["TRUNCATE", "all rows", "stays"], ["DROP", "whole table", "gone"]]},
+   "face": "thinking", "palette": "blue",
+   "say": "One. Delete removes the rows you pick with a where clause. Truncate empties every row at once. Drop deletes the whole table."
+  },
+  {
+   "title": [{"text": "Q2", "box": "yellow"}, {"text": "NULL trap!", "box": "red"}],
+   "image": {"type": "code", "file": "query.sql", "lines": ["-- 4 users, 2 phones NULL", "SELECT COUNT(*),", "       COUNT(phone)", "FROM users;"], "highlight": [2],
+     "output": ["COUNT(*) | COUNT(phone)", "       4 |            2"]},
+   "face": "worried", "palette": "purple",
+   "say": "Two. Count star counts every row, so four. Count phone skips nulls, so only two."
+  },
+  {
+   "title": [{"text": "Q3", "box": "yellow"}, {"text": "find duplicates"}],
+   "image": {"type": "code", "file": "query.sql", "lines": ["SELECT email, COUNT(*)", "FROM users", "GROUP BY email", "HAVING COUNT(*) > 1;"], "highlight": [3],
+     "output": ["email         | COUNT(*)", "ravi@mail.com |        2"]},
+   "face": "happy", "palette": "orange",
+   "say": "Three. To find duplicate emails, group by email and keep groups having a count above one."
+  },
+  {
+   "title": [{"text": "Q4 + Q5", "box": "yellow"}, {"text": "quick wins"}],
+   "image": {"type": "check", "kind": "check", "items": ["PRIMARY KEY: 1 per table", "PRIMARY KEY: no NULLs", "UNIQUE: many, allows NULL", "UNION: removes duplicates", "UNION ALL: keeps them, faster"]},
+   "face": "happy", "palette": "blue",
+   "say": "Four. A table has one primary key, never null. Unique keys can be many. Five. Union removes duplicates. Union all keeps them, and is faster."
+  },
+  {
+   "title": [{"text": "Recap", "box": "yellow"}, {"text": "save this!", "color": "yellow"}],
+   "image": {"type": "check", "kind": "steps", "items": ["DELETE / TRUNCATE / DROP", "COUNT(col) skips NULL", "GROUP BY + HAVING", "1 PRIMARY KEY per table", "UNION vs UNION ALL"]},
+   "banner": "Follow CareerWithCode",
+   "note": "Hardest one?\nPick 1 to 5!",
+   "face": "happy", "palette": "purple",
+   "say": "Save this and share it with a friend. Which one is hardest for you? Pick one to five!"
+  }
+ ]
+}

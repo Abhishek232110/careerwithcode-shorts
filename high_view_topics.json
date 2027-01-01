@@ -66,7 +66,9 @@
    "Remove duplicates in Excel and SQL: 3 ways",
    "Data analyst resume: 5 lines that must be on it"
   ],
-  "posted": []
+  "posted": [
+   "10 SQL interview questions freshers get asked (show the top 5)"
+  ]
  },
  "log": [
   {
@@ -76,6 +78,14 @@
    "video": "2026-12-31_2130_highview-5-free-dev-tools.mp4",
    "youtube_id": "pSg3d-ZY9Bc",
    "facebook_id": "1565340945499049"
+  },
+  {
+   "date": "2027-01-01",
+   "list": "data",
+   "topic": "10 SQL interview questions freshers get asked (show the top 5)",
+   "video": "2027-01-01_2130_highview-sql-interview-questions.mp4",
+   "youtube_id": "AjHy-ei0un0",
+   "facebook_id": "1826958768847001"
   }
  ]
 }
