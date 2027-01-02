@@ -1,0 +1,55 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 1,
+ "title_yt": "Morning Quiz: 3 questions, can you get all 3? #shorts",
+ "scenes": [
+  {
+   "title": [{"text": "3 questions", "box": "red"}, {"text": "Get all 3?"}, {"text": "Morning Quiz", "box": "yellow"}],
+   "image": {"type": "check", "kind": "steps", "items": ["SQL: COUNT trap", "Excel: LEFT", "Interview: WHERE vs GROUP BY"]},
+   "face": "happy", "palette": "purple",
+   "say": "Three questions. Can you get all three? Morning quiz time!"
+  },
+  {
+   "title": [{"text": "Q1 SQL", "box": "yellow"}, {"text": "result = ?"}],
+   "image": {"type": "code", "file": "query.sql", "lines": ["-- 5 users, Ravi's city is NULL", "SELECT COUNT(city)", "FROM users;"], "highlight": [1], "output": ["???"]},
+   "face": "thinking", "palette": "blue",
+   "say": "Question one, from last night's SQL interview post. Five users, one city is null. What does count city return? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 1", "box": "yellow"}, {"text": "4"}],
+   "image": {"type": "code", "file": "query.sql", "lines": ["-- 5 users, Ravi's city is NULL", "SELECT COUNT(city)", "FROM users;"], "highlight": [1], "output": ["COUNT(city)", "          4"]},
+   "face": "happy", "palette": "orange",
+   "say": "Four! Count of a column skips nulls."
+  },
+  {
+   "title": [{"text": "Q2 Excel", "box": "yellow"}, {"text": "result = ?"}],
+   "image": {"type": "table", "file": "names.xlsx", "cols": ["Cell", "Value"], "widths": [1, 1.6],
+     "rows": [["A1", "CareerWithCode"], ["B1", "=LEFT(A1, 6)"]]},
+   "face": "thinking", "palette": "purple",
+   "say": "Question two. What does LEFT of A1, six, return? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 2", "box": "yellow"}, {"text": "Career"}],
+   "image": {"type": "table", "file": "names.xlsx", "cols": ["Cell", "Value"], "widths": [1, 1.6],
+     "rows": [["A1", "CareerWithCode"], ["B1", "Career"]], "good_rows": [1]},
+   "face": "happy", "palette": "blue",
+   "say": "Career! LEFT takes the first six letters."
+  },
+  {
+   "title": [{"text": "Q3 Interview", "box": "red"}, {"text": "yes or no?"}],
+   "image": {"type": "code", "file": "query.sql", "lines": ["SELECT city, SUM(amount)", "FROM sales", "WHERE amount > 100", "GROUP BY city;"], "highlight": [2], "output": ["WHERE first? ???"]},
+   "face": "thinking", "palette": "orange",
+   "say": "Interview question. Does WHERE run before GROUP BY? Yes or no? Pause and answer."
+  },
+  {
+   "title": [{"text": "Answer 3", "box": "yellow"}, {"text": "YES"}],
+   "image": {"type": "check", "kind": "check", "items": ["Q1: 4, NULL skipped", "Q2: Career", "Q3: yes, WHERE first", "HAVING filters groups"]},
+   "banner": "Follow CareerWithCode",
+   "note": "How many?\n1, 2 or 3?",
+   "face": "happy", "palette": "purple",
+   "say": "Yes! WHERE filters rows first, then GROUP BY groups them. HAVING filters the groups. How many did you get? One, two or three? Follow CareerWithCode!"
+  }
+ ]
+}

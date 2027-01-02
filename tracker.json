@@ -1694,6 +1694,20 @@
    "posted_ist": "21:30",
    "duration_s": 46.6,
    "note": "First YouTube upload attempt was rejected (description had a > sign); retry succeeded, no duplicate."
+  },
+  {
+   "date": "2027-01-02",
+   "slot": "morning-qa",
+   "title": "Morning Quiz: 3 questions, can you get all 3? #shorts",
+   "video": "2027-01-02_0900_morning-qa-count-left-where.mp4",
+   "spec": "specs/2027-01-02_0900_morning-qa-count-left-where.json",
+   "status": "posted",
+   "youtube_id": "_vlSlIsb1mg",
+   "facebook_id": "1046743895160923",
+   "yt_first_comment": "Ugy4ZdIepEOE9Wojq_54AaABAg",
+   "fb_first_comment": "no Zapier action",
+   "posted_ist": "09:00",
+   "duration_s": 45.2
   }
  ],
  "inspiring": {
@@ -2087,6 +2101,13 @@
     "q2": "Excel =COUNTIF(A2:A6,\">50\") on 45, 80, 50, 92, 61 (3)",
     "interview": "Does Go have garbage collection: yes or no?",
     "status": "posted YouTube + Facebook 09:00 IST"
+   },
+   {
+    "date": "2027-01-02",
+    "q1": "Last night's high-view post (SQL interview): SELECT COUNT(city) on 5 users, one city NULL (4)",
+    "q2": "Excel =LEFT(\"CareerWithCode\", 6) (Career)",
+    "interview": "Does WHERE run before GROUP BY: yes or no?",
+    "status": "posted YouTube + Facebook 09:00 IST"
    }
   ],
   "interview_asked": [
@@ -2144,7 +2165,8 @@
    "Can ORDER BY use a column alias: yes or no?",
    "Does Go support function overloading: yes or no?",
    "Can one SQL table have two primary keys: yes or no?",
-   "Does Go have garbage collection: yes or no?"
+   "Does Go have garbage collection: yes or no?",
+   "Does WHERE run before GROUP BY: yes or no?"
   ]
  }
 }
