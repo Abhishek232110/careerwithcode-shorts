@@ -34,7 +34,8 @@
    "Rubber duck debugging: the silly trick that works"
   ],
   "posted": [
-   "5 free tools every beginner developer needs (VS Code, Git, GitHub, Postman, an AI assistant)"
+   "5 free tools every beginner developer needs (VS Code, Git, GitHub, Postman, an AI assistant)",
+   "Python or Go in 2027? A this-or-that comparison for beginners"
   ]
  },
  "data": {
@@ -86,6 +87,14 @@
    "video": "2027-01-01_2130_highview-sql-interview-questions.mp4",
    "youtube_id": "AjHy-ei0un0",
    "facebook_id": "1826958768847001"
+  },
+  {
+   "date": "2027-01-02",
+   "list": "tech",
+   "topic": "Python or Go in 2027? A this-or-that comparison for beginners",
+   "video": "2027-01-02_2130_highview-python-or-go.mp4",
+   "youtube_id": "MYMRAbeXLMI",
+   "facebook_id": "1035275165835855"
   }
  ]
 }

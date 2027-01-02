@@ -1708,6 +1708,20 @@
    "fb_first_comment": "no Zapier action",
    "posted_ist": "09:00",
    "duration_s": 45.2
+  },
+  {
+   "date": "2027-01-02",
+   "slot": "highview",
+   "title": "Python or Go in 2027? Which one should beginners learn first? #shorts",
+   "video": "2027-01-02_2130_highview-python-or-go.mp4",
+   "spec": "specs/2027-01-02_2130_highview-python-or-go.json",
+   "status": "posted",
+   "youtube_id": "MYMRAbeXLMI",
+   "facebook_id": "1035275165835855",
+   "yt_first_comment": "UgzTjsBGisGN6xIPoox4AaABAg",
+   "fb_first_comment": "no Zapier action",
+   "posted_ist": "21:30",
+   "duration_s": 40.1
   }
  ],
  "inspiring": {

@@ -1,0 +1,43 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "theme": "light",
+ "still_scene": 3,
+ "scenes": [
+  {
+   "title": [{"text": "Python or Go?", "box": "red"}, {"text": "Save this!", "box": "yellow"}],
+   "image": {"type": "check", "kind": "steps", "items": ["Same task in both", "Which is easier?", "Which is faster?", "Where is each used?", "Which to learn first?"]},
+   "face": "thinking", "palette": "orange",
+   "say": "Python or Go in 2027? Save this! Here is the honest answer for beginners."
+  },
+  {
+   "title": [{"text": "Python", "box": "yellow"}, {"text": "2 lines"}],
+   "image": {"type": "code", "file": "total.py", "lines": ["marks = [78, 92, 85]", "print(\"Total:\", sum(marks))"], "highlight": [1],
+     "output": ["Total: 255"]},
+   "face": "happy", "palette": "blue",
+   "say": "Same task in both: add three marks. Python does it in two lines, and reads almost like English."
+  },
+  {
+   "title": [{"text": "Go", "box": "yellow"}, {"text": "more lines"}],
+   "image": {"type": "code", "file": "main.go", "lines": ["package main", "import \"fmt\"", "func main() {", "  marks := []int{78, 92, 85}", "  total := 0", "  for _, m := range marks {", "    total += m", "  }", "  fmt.Println(\"Total:\", total)", "}"], "highlight": [5],
+     "output": ["Total: 255"]},
+   "face": "thinking", "palette": "purple",
+   "say": "Go needs about ten lines. More typing, but the compiler catches type mistakes before your code even runs."
+  },
+  {
+   "title": [{"text": "Side by side", "box": "yellow"}],
+   "image": {"type": "table", "file": "compare.csv", "cols": ["", "Python", "Go"], "widths": [1.0, 1.1, 1.3],
+     "rows": [["Learning", "easiest", "medium"], ["Speed", "slower", "much faster"], ["Best for", "data, AI", "APIs, cloud"], ["Used in", "Instagram", "Docker"]]},
+   "face": "happy", "palette": "orange",
+   "say": "Python wins for data, AI and automation. Go is much faster, and it powers backend and cloud tools like Docker."
+  },
+  {
+   "title": [{"text": "My advice", "box": "red"}, {"text": "for freshers"}],
+   "image": {"type": "check", "kind": "check", "items": ["First language? Python", "Data or AI job? Python", "Backend or cloud? Add Go", "Pick one, build 3 projects"]},
+   "banner": "Follow CareerWithCode",
+   "note": "Python or Go?\nPick 1!",
+   "face": "happy", "palette": "blue",
+   "say": "Brand new? Start with Python, then add Go for backend jobs. Follow for more. Python or Go? Pick one in the comments!"
+  }
+ ]
+}
